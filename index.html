@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Rejebiň 1-nji gijesi</title>
-<meta name="claude:search" content="Rejep aýynyň birinji gijesi üçin okalýan doga we namazlaryň tertibi: arapça tekst, okalyşy we manysy, zikirmatik, rekagat sanawjy. Okalan kartoçka ýitýär, okalanlar ýokarda görünýär. Ýaşyl-ak, telefon üçin.">
+<title>Rejep gijeleri</title>
+<meta name="claude:search" content="Rejep aýynyň aýratyn gijeleri üçin okalýan doga we namazlaryň tertibi: arapça tekst, okalyşy we manysy, zikirmatik, rekagat sanawjy. Gijeler ok bilen çalşylýar, okalan kartoçka ýitýär. Ýaşyl-ak, telefon üçin.">
 <link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0f4a3c">
@@ -82,14 +82,33 @@ body.okm .ar{display:none}body:not(.okm) .ok{display:none}
 .foot{font-size:13px;color:var(--mut);margin-top:24px}
 button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.cd,.prog .tr i{transition:none}}
+.nav{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:start;gap:6px}
+.arw{display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:#f4efe0;padding:0;cursor:pointer;font:inherit}
+.arw .k{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.13);font-size:24px;line-height:1;display:flex;align-items:center;justify-content:center}
+.arw small{font-size:12px;line-height:1.25;color:#cfe0d6;text-align:center}
+.arw:disabled{opacity:.3;cursor:default}
+.nt{text-align:center;padding-top:2px}
+.nt h1{font-size:22px;line-height:1.2;margin:0;font-weight:700;text-wrap:balance}
+.nt p{margin:4px 0 0;font-size:14px;color:#cfe0d6}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:10px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3)}
+.dots i.on{background:var(--gold)}
+.hint{margin:8px 0 0;font-size:13px;font-style:italic;color:#cfe0d6;text-align:center}
+.box{background:var(--soft);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14px}
+.box .ar{font-size:calc(21px*var(--z,1));margin:4px 0}
+.box .plab{margin-bottom:2px}
 </style>
 </head>
 <body>
 <header class="top"><div class="in">
-  <h1>Rejebiň 1-nji gijesi</h1>
-  <p class="sub">Çarşenbe, 9-njy dekabr agşamy · Aşgabat</p>
-  <p class="sub" style="font-style:italic">💡 Yslam güni agşamda başlaýar: gijäniň ybadatlary öňki günüň agşamynda okalýar.</p>
-  <button class="prog" id="prog" aria-expanded="false"><span class="tr"><i id="pbar"></i></span><span id="ptxt">0 / 9 okaldy</span><span aria-hidden="true">›</span></button>
+  <div class="nav">
+    <button class="arw" id="pv" aria-label="Öňki gije"><span class="k">‹</span><small id="pvl"></small></button>
+    <div class="nt"><h1 id="nT">Rejep gijeleri</h1><p id="nS"></p></div>
+    <button class="arw" id="nx" aria-label="Indiki gije"><span class="k">›</span><small id="nxl"></small></button>
+  </div>
+  <div class="dots" id="dots"></div>
+  <p class="hint">💡 Yslam güni agşamda başlaýar: gijäniň ybadatlary öňki günüň agşamynda okalýar.</p>
+  <button class="prog" id="prog" aria-expanded="false"><span class="tr"><i id="pbar"></i></span><span id="ptxt"></span><span aria-hidden="true">›</span></button>
   <div class="done" id="done" hidden></div>
 </div></header>
 
@@ -104,136 +123,96 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 </div></div>
 
 <main><div class="in">
-  <div id="W"></div>
+  <div id="W"><div class="cd empty">Ýüklenýär…</div></div>
   <div id="G" hidden></div>
   <p class="foot">Tekstler: Evrâd-ı Mahmûdiyye, «Recep Ayı Mecmûası». Bellikler diňe şu telefonda saklanýar.</p>
 </div></main>
 
 <script>
 {
-/* ---------- maglumat ---------- */
-const SAL={ar:['اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ'],ok:'Allahumme salli ala seýýidina Muhammedin we ala äli seýýidina Muhammed'};
-const ITEMS=[
-{id:'giris',sec:'A0',t:'Rejep aýyna giriş dogasy',pill:'3 gezek',
- ar:['اَللّٰهُمَّ بَارِكْ لَنَا ف۪ي رَجَبَ وَشَعْبَانَ','وَبَلِّغْنَا رَمَضَانَ'],
- ok:'Allahumme bärik lenä fi Rejebe we Şagbane, we belligna Ramazan.',
- mn:'Eý Allah! Rejep we Şagban aýlarynda bize bereket ber we bizi Remezana ýetir.',
- parts:[{t:'c',n:3}]},
-{id:'aly',sec:'A1',t:'Hezreti Alynyň gije dogasy',pill:'1 gezek',note:'Agşam namazynyň tesbihatyndan soň.',
- ar:['اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَاٰلِهِ مَصَاب۪يحِ الْحِكْمَةِ','وَمَوَالِي النِّعْمَةِ وَمَعَادِنِ الْعِصْمَةِ','وَاعْصِمْن۪ي بِهِمْ مِنْ كُلِّ سُوءٍ','وَلَا تَأْخُذْن۪ي عَلٰى غِرَّةٍ وَلَا عَلٰى غَفْلَةٍ','وَلَا تَجْعَلْ عَوَاقِبَ أَمْر۪ي حَسْرَةً وَنَدَامَةً وَارْضَ عَنّ۪ي','فَإِنَّ مَغْفِرَتَكَ لِلظَّالِم۪ينَ وَأَنَا مِنَ الظَّالِم۪ينَ','اَللّٰهُمَّ اغْفِرْ ل۪ي مَا لَا يَضُرُّكَ وَأَعْطِن۪ي مَا لَا يَنْفَعُكَ','فَإِنَّكَ الْوَاسِعَةُ رَحْمَتُهُ الْبَد۪يعَةُ حِكْمَتُهُ','فَأَعْطِنِي السَّعَةَ وَالدَّعَةَ وَالْأَمْنَ وَالصِّحَّةَ','وَالشُّكْرَ وَالْمُعَافَاةَ وَالتَّقْوٰى وَالصَّبْرَ','وَالصِّدْقَ عَلَيْكَ وَعَلٰى أَوْلِيَائِكَ','وَأَعْطِنِي الْيُسْرَ مَعَ الْعُسْرِ','وَاعْمُمْ بِذٰلِكَ أَهْل۪ي وَوَلَد۪ي وَإِخْوَان۪ي ف۪يكَ','وَمَنْ وَلَدَن۪ي مِنَ الْمُسْلِم۪ينَ وَالْمُسْلِمَاتِ','وَالْمُؤْمِن۪ينَ وَالْمُؤْمِنَاتِ ۞ اٰم۪ينَ'],
- ok:'Allahumme salli ala seýýidina Muhammedin we älihi mesabihil-hikmeti we mewalin-nygmeti we megadinil-ismeti, wagsimni bihim min kulli suin, we la tehuzni ala girretin we la ala gafletin, we la tejgal awakibe emri hasraten we nedameten werda anni. Fe inne magfirateke liz-zalimine we ene minez-zalimin. Allahummagfir li ma la ýadurruke we agtini ma la ýenfeguke, fe innekel-wasigatu rahmetuhul-bedigatu hikmetuhu, fe agtinis-segate wed-degate wel-emne wes-syhhate weş-şukra wel-mugafate wet-takwa wes-sabra wes-sydka aleýke we ala ewliýaike, we agtinil-ýusra megal-usri, wagmum bi zälike ehli we weledi we ihwani fike we men weledeni minel-muslimine wel-muslimati wel-muminine wel-muminat. Amin.',
- mn:'Eý Allah! Hikmet çyralary, nygmat eýeleri we günäden goraglylyk käni bolan Seýidimiz Muhammede we onuň maşgalasyna salawat aýt. Olaryň hormatyna meni her hili ýamanlykdan gora. Meni gapyllykda tutma, işlerimiň soňuny ökünç etme, menden razy bol. Seniň bagyşlamagyň zulum edenler üçindir, men hem olardandyryn. Eý Allah! Saňa zyýan bermeýän zady (günälerimi) bagyşla, Saňa peýda bermeýän zady (sogaby) maňa ber. Sen rahmeti giň, hikmeti täsin Allahsyň. Maňa giňlik, rahatlyk, howpsuzlyk, saglyk, şükür, afyýet, takwa, sabyr, Saňa we dostlaryňa dogruçyllyk ber. Kynçylyk bilen bile aňsatlyk ber. Muny maşgalama, çagalaryma, Seniň ýoluňdaky doganlaryma, meni dogranlara we ähli musulman we mömin erkeklere we aýallara ýetir. Amin!',
- parts:[{t:'x',lab:'Okadym'}]},
-{id:'n20',sec:'A1',t:'20 rekagat namaz',pill:'10 salam',note:'Agşam bilen ýassynyň arasynda. Her 2 rekagatda salam berilýär.',
- rk:[['Her rekagatda',[['Fatiha',1],['Yhlas',3]]]],
- parts:[{t:'b',n:10,step:2,lab:'Her salamdan soň basyň'}]},
-{id:'geylani',sec:'A1',t:'Abdulkadir Geýlany dogasy',pill:'1 gezek',note:'20 rekagatdan soň. Öňünden we soňundan salawat aýdylýar.',sal:true,
- ar:['إِلٰه۪ي تَعَرَّضَ لَكَ ف۪ي هٰذِهِ اللَّيْلَةِ الْمُتَعَرِّضُونَ','وَقَصَدَكَ الْقَاصِدُونَ','وَأَمَّلَ فَضْلَكَ وَمَعْرُوفَكَ الطَّالِبُونَ','وَلَكَ ف۪ي هٰذِهِ اللَّيْلَةِ نَفَحَاتٌ وَجَوَائِزُ وَعَطَايَا وَمَوَاهِبُ','تَمُنُّ بِهَا عَلٰى مَنْ تَشَاءُ مِنْ عِبَادِكَ','وَتَمْنَعُهَا مِمَّنْ لَمْ تَسْبِقْ لَهُ الْعِنَايَةُ مِنْكَ','وَهَا أَنَا عَبْدُكَ الْفَق۪يرُ إِلَيْكَ الْمُؤَمِّلُ فَضْلَكَ وَمَعْرُوفَكَ','فَإِنْ كُنْتَ يَا مَوْلَايَ تَفَضَّلْتَ ف۪ي هٰذِهِ اللَّيْلَةِ عَلٰى أَحَدٍ مِنْ خَلْقِكَ','وَجُدْتَ عَلَيْهِ بِعَائِدَةٍ مِنْ عَطْفِكَ','فَصَلِّ عَلٰى مُحَمَّدٍ وَاٰلِهِ','وَجُدْ عَلَيَّ بِطَوْلِكَ وَمَعْرُوفِكَ يَا رَبَّ الْعَالَم۪ينَ ۞ اٰم۪ينَ'],
- ok:'Ilähi, tearrada leke fi häzihil-leýletil-mutearridun, we kasadekel-kasidun, we emmele fadleke we magrufeket-talibun. We leke fi häzihil-leýleti nefehatun we jewaizu we ataýa we mewahibu, temunnu biha ala men teşaü min ibadike, we temnaguha mimmen lem tesbik lehul-inaýetu minke. We hä ene abdukel-fakiru ileýke, el-muemmilu fadleke we magrufeke. Fe in kunte ýä mewlaýe tefaddalte fi häzihil-leýleti ala ehadin min halkike, we judte aleýhi bi aidetin min atfike, fe salli ala Muhammedin we älihi, we jud aleýýe bi tawlike we magrufike, ýä Rabbel-älemin. Amin.',
- mn:'Eý Ilähim! Bu gije Saňa ýüzlenýänler ýüzlendi, Seni gözleýänler gözledi, Seniň merhemetiňe we ýagşylygyňa umyt baglaýanlar umyt bagladylar. Bu gijede Seniň rehmet şemallaryň, sowgatlaryň, bagyşlaryň we peşgeşleriň bar: olary bendeleriňden isleýäniňe berýärsiň, Seniň iltifatyň ýetmedik kişilerden bolsa saklaýarsyň. Ine, men Saňa mätäç, merhemetiňe we ýagşylygyňa umyt baglan guluň. Eý Mewlam! Eger bu gije ýaradanlaryňdan birine merhemet etjek bolsaň we rehmetiň bilen sahylyk etjek bolsaň, Muhammede we onuň maşgalasyna salawat aýt we baýlygyň we ýagşylygyň bilen maňa-da sahylyk et, eý älemleriň Rebbi! Amin!',
- parts:[{t:'x',lab:'Okadym'}]},
-{id:'n2a',sec:'A1',t:'2 rekagat namaz',pill:'1 salam',note:'Rejebiň ilkinji gijesi, agşamdan soň.',
- rk:[['Her rekagatda',[['Fatiha',1],['Aýatul-Kürsi',1],['Kadr (Inna enzelnahu)',1],['Yhlas',1],['Felak',1],['Nas',1]]]],
- parts:[{t:'b',n:1,step:2,lab:'Salamdan soň basyň'}]},
-{id:'n24',sec:'Y',t:'2 rekagat · günäleriň bagyşlanmagy üçin',pill:'1 salam',note:'Ýassydan soň.',
- rk:[['1-nji rekagat',[['Fatiha',1],['Elem neşrah',1],['Yhlas',3]]],['2-nji rekagat',[['Fatiha',1],['Elem neşrah',1],['Yhlas',1],['Felak',1],['Nas',1]]]],
- parts:[{t:'b',n:1,step:2,lab:'Salamdan soň basyň'},
-  {t:'c',n:30,lab:'Soňra 30 gezek tehlil',ar:['لَا إِلٰهَ إِلَّا اللّٰهُ'],ok:'La ilähe illallah'},
-  {t:'c',n:30,lab:'Soňra 30 gezek salawat',ar:SAL.ar,ok:SAL.ok}]},
-{id:'n23',sec:'Y',t:'10 rekagat · Selman (ilkinji gije)',pill:'5 salam',
- rk:[['Her rekagatda',[['Fatiha',1],['Kafirun',1],['Yhlas',3]]]],
- parts:[{t:'b',n:5,step:2,lab:'Her salamdan soň basyň'}]},
-{id:'n26',sec:'Y',t:'10 rekagat · Selman (aýyň başy)',pill:'5 salam',
- rk:[['Her rekagatda',[['Fatiha',1],['Yhlas',3],['Kafirun',3]]]],
- parts:[{t:'b',n:5,step:2,lab:'Her salamdan soň basyň'},
-  {t:'x',lab:'Dogany okadym',head:'Soňky salamdan soň eller galdyrylyp okalýar, soňra eller ýüze sylynýar:',
-   ar:['لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ','لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْي۪ي وَيُم۪يتُ','وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ','وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ','اَللّٰهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ','وَلَا مُعْطِيَ لِمَا مَنَعْتَ','وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ'],
-   ok:'La ilähe illallahu wahdehu la şerike leh, lehul-mulku we lehul-hamdu, ýuhýi we ýumitu, we huwe haýýun la ýemutu, bi ýedihil-haýru, we huwe ala kulli şeýin kadir. Allahumme la manige lima agtaýte, we la mugtiýe lima menagte, we la ýenfegu zel-jeddi minkel-jedd.',
-   mn:'Allahdan başga hudaý ýokdur, Ol ýeke-täkdir, şärigi ýokdur. Mülk Onuňkydyr, hamd Oňadyr. Ol direldýär we öldürýär, Özi bolsa hemişe diridir, ölmeýär. Ähli ýagşylyk Onuň elindedir, Ol her zada gadyrdyr. Eý Allah! Seniň berýäniňe päsgel berjek ýok, saklanyňy berjek ýok. Baýlyk eýesine baýlygy Seniň öňüňde peýda bermez.'}]},
-{id:'n25',sec:'Y',t:'4 rekagat · Irzau-l-Husum',pill:'1 salam',note:'Gul hakly adamlaryň kyýamatda razy edilmegi üçin. Dört rekagat bir salam bilen.',
- rk:[['1-nji rekagat',[['Fatiha',1],['Yhlas',11]]],['2-nji rekagat',[['Fatiha',1],['Yhlas',11],['Kafirun',3]]],['3-nji rekagat',[['Fatiha',1],['Yhlas',11],['Tekasur',3]]],['4-nji rekagat',[['Fatiha',1],['Yhlas',25],['Aýatul-Kürsi',3]]]],
- parts:[{t:'b',n:1,step:4,lab:'Salamdan soň basyň'},
-  {t:'x',lab:'Okadym',head:'Namazdan soň sogabyny bagyşlap aýdylýar:',mn:'«Eý Allah! Bu namazyň sogabyny hasymlarymyň (gul hakly adamlaryň) amal depderine ýetir we olary menden razy et.»'}]}
-];
-const SECS={A0:['Agşamdan öň','tA',' çenli'],A1:['Agşam namazyndan soň','tA',''],Y:['Ýassy namazyndan soň','tY','']};
-const DEC=[
- {ar:'سُبْحَانَ الْحَيِّ الْقَيُّومِ',ok:'Subhanel-Haýýil-Kaýýum',mn:'Diri we hemme zady dolandyryjy Allahy tesbih ederin.'},
- {ar:'سُبْحَانَ اللّٰهِ الْأَحَدِ الصَّمَدِ',ok:'Subhanallahil-Ehadis-Samed',mn:'Ýeke-täk we hiç zada mätäç däl Allahy tesbih ederin.'},
- {ar:'سُبْحَانَ اللّٰهِ الرَّؤُوفِ الْغَفُورِ الرَّح۪يمِ',ok:'Subhanallahir-Raufil-Gafurir-Rahim',mn:'Mähirli, bagyşlaýjy we rehimli Allahy tesbih ederin.'}];
+const GREG=['ýanwar','fewral','mart','aprel','maý','iýun','iýul','awgust','sentýabr','oktýabr','noýabr','dekabr'];
+const WEEK=['Ýekşenbe','Duşenbe','Sişenbe','Çarşenbe','Penşenbe','Anna','Şenbe'];
+const MONTHS=['Muharram','Sapar','Rebiulewwel','Rebiulahyr','Jumadelula','Jumadelahyr','Rejep','Şagban','Remezan','Şewwal','Zulkada','Zulhijje'];
+const $=id=>document.getElementById(id);
+const W=$('W'),GD=$('G'),DONE=$('done');
+let DATA=null,NI=0,S={},G={};
 
 /* ---------- ýatda saklamak ---------- */
-const KEY='rejep1448-gije1',KG='rejep1448-gun';
-let S={},G={};
-try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){S={}}
-try{G=JSON.parse(localStorage.getItem(KG)||'{}')||{}}catch(e){G={}}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(KG,JSON.stringify(G))}catch(e){}};
+const load=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')||{}}catch(e){return {}}};
+const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+try{G=load('rejep1448-gun')}catch(e){G={}}
+const night=()=>DATA.nights[NI];
+const save=()=>{put(night().store,S);put('rejep1448-gun',G)};
 const st=id=>S[id]||(S[id]={p:[],d:false});
 
-/* ---------- namaz wagtlary (Aşgabat) ---------- */
-const LAT=37.95,LON=58.38,TZ=5;
-const r=d=>d*Math.PI/180,g=x=>x*180/Math.PI,sn=d=>Math.sin(r(d)),cs=d=>Math.cos(r(d));
-const fx=(a,b)=>{a=a-b*Math.floor(a/b);return a<0?a+b:a};
-const jd=(y,m,d)=>{if(m<=2){y--;m+=12}const A=Math.floor(y/100),B=2-A+Math.floor(A/4);return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+B-1524.5};
-function times(y,m,d){const J=jd(y,m,d)-LON/360;
- const sun=t=>{const D=J+t-2451545,q=fx(280.459+.98564736*D,360),gg=fx(357.529+.98560028*D,360),L=fx(q+1.915*sn(gg)+.02*sn(2*gg),360),e=23.439-.00000036*D,RA=fx(g(Math.atan2(cs(e)*sn(L),cs(L)))/15,24);return{dec:g(Math.asin(sn(e)*sn(L))),eq:q/15-RA}};
- const mid=t=>fx(12-sun(t).eq,24);
- const at=(a,t)=>{const dec=sun(t).dec;return mid(t)+g(Math.acos((-sn(a)-sn(dec)*sn(LAT))/(cs(dec)*cs(LAT))))/15};
- const adj=h=>h+TZ-LON/15;return{mag:adj(at(.833,.75)),isha:adj(at(17,.75))}}
-const hm=h=>{const m=Math.round(h*60);return String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
-const T=times(2026,12,9);
-
+/* ---------- senesi ---------- */
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const fmt=d=>d.getDate()+' '+GREG[d.getMonth()];
+function todayEve(){const n=new Date();const d=new Date(n.getFullYear(),n.getMonth(),n.getDate());if(n.getHours()<6)d.setDate(d.getDate()-1);return d}
+function pickNight(){const te=todayEve();const i=DATA.nights.findIndex(n=>pd(n.eve)>=te);return i<0?DATA.nights.length-1:i}
 
 /* ---------- çyzmak ---------- */
-const W=document.getElementById('W'),GD=document.getElementById('G'),DONE=document.getElementById('done');
-const arH=a=>'<p class="ar" lang="ar">'+[].concat(a).map(l=>'<span>'+l+'</span>').join('')+'</p>';
-const txt=(o)=>(o.ar?arH(o.ar):'')+(o.ok?'<p class="ok">'+o.ok+'</p>':'')+(o.mn?'<p class="mn">'+o.mn+'</p>':'');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const arH=a=>'<p class="ar" lang="ar">'+[].concat(a).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>';
+const txt=o=>(o.ar?arH(o.ar):'')+(o.ok?'<p class="ok">'+esc(o.ok)+'</p>':'')+(o.mn?'<p class="mn">'+esc(o.mn)+'</p>':'');
+const box=o=>'<div class="box">'+(o.head?'<p class="plab">'+esc(o.head)+'</p>':'')+txt(o)+'</div>';
 function partH(it,p,k){
  const v=st(it.id).p[k]||0;let h='<div class="part">';
- if(p.head)h+='<p class="plab">'+p.head+'</p>';
- if(p.t==='b'){h+='<p class="plab">'+p.lab+'</p><div class="beads">';for(let j=0;j<p.n;j++){h+='<button class="bead'+(p.n===1?' one':'')+(j<v?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-j="'+j+'">'+(j+1)+'</button>'}h+='</div>'}
- else if(p.t==='c'){if(p.lab)h+='<p class="plab">'+p.lab+'</p>';h+=txt(p)+'<button class="cnt'+(v>=p.n?' full':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-c="1">'+v+' <small>/ '+p.n+'</small></button><div class="row"><button class="b" data-i="'+it.id+'" data-k="'+k+'" data-c="-1">−1</button><button class="b" data-i="'+it.id+'" data-k="'+k+'" data-c="0">Nola</button></div>'}
- else {h+=txt(p)+'<button class="chk'+(v?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-x="1">✓ '+p.lab+'</button>'}
+ if(p.pre)h+=box(p.pre);
+ if(p.head)h+='<p class="plab">'+esc(p.head)+'</p>';
+ if(p.t==='b'){h+='<p class="plab">'+esc(p.lab)+'</p><div class="beads">';for(let j=0;j<p.n;j++)h+='<button class="bead'+(p.n===1?' one':'')+(j<v?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-j="'+j+'">'+(j+1)+'</button>';h+='</div>'}
+ else if(p.t==='c'){if(p.lab)h+='<p class="plab">'+esc(p.lab)+'</p>';h+=txt(p)+'<button class="cnt'+(v>=p.n?' full':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-c="1">'+v+' <small>/ '+p.n+'</small></button><div class="row"><button class="b" data-i="'+it.id+'" data-k="'+k+'" data-c="-1">−1</button><button class="b" data-i="'+it.id+'" data-k="'+k+'" data-c="0">Nola</button></div>'}
+ else h+=txt(p)+'<button class="chk'+(v?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-x="1">✓ '+esc(p.lab)+'</button>';
  return h+'</div>';
 }
 function cardH(it){
- let h='<article class="cd" id="c-'+it.id+'"><div class="hd"><h2>'+it.t+'</h2><span class="pill">'+it.pill+'</span></div>';
- if(it.note)h+='<p class="note">'+it.note+'</p>';
- if(it.rk)h+=it.rk.map(([l,s])=>'<div class="rk"><b>'+l+'</b><div class="su">'+s.map(([n,c])=>'<span>'+n+' <i>×'+c+'</i></span>').join('')+'</div></div>').join('');
- if(it.sal)h+='<div class="sal"><b>Salawat (öňünden we soňundan):</b>'+txt(SAL)+'</div>';
+ let h='<article class="cd" id="c-'+it.id+'"><div class="hd"><h2>'+esc(it.t)+'</h2>'+(it.pill?'<span class="pill">'+esc(it.pill)+'</span>':'')+'</div>';
+ if(it.note)h+='<p class="note">'+esc(it.note)+'</p>';
+ if(it.rk)h+=it.rk.map(([l,s])=>'<div class="rk"><b>'+esc(l)+'</b><div class="su">'+s.map(([n,c])=>'<span>'+esc(n)+' <i>×'+c+'</i></span>').join('')+'</div></div>').join('');
+ if(it.sal)h+='<div class="sal"><b>Salawat (öňünden we soňundan):</b>'+txt(it.sal)+'</div>';
  h+=txt(it);
+ (it.info||[]).forEach(b=>{h+=box(b)});
  it.parts.forEach((p,k)=>{h+=partH(it,p,k)});
  return h+'</article>';
 }
+function header(){
+ const n=night(),p=DATA.nights[NI-1],x=DATA.nights[NI+1],e=pd(n.eve);
+ $('nT').textContent=WEEK[e.getDay()]+', '+fmt(e)+' agşamy';
+ $('nS').textContent=n.title+' · '+n.hd+' '+MONTHS[n.hm-1];
+ document.title=n.title;
+ $('pv').disabled=!p;$('nx').disabled=!x;
+ $('pvl').innerHTML=p?esc(p.short)+'<br>'+fmt(pd(p.eve)).replace(/(\S+) (\S{3})\S*/,'$1 $2.'):'';
+ $('nxl').innerHTML=x?esc(x.short)+'<br>'+fmt(pd(x.eve)).replace(/(\S+) (\S{3})\S*/,'$1 $2.'):'';
+ $('dots').innerHTML=DATA.nights.map((_,k)=>'<i class="'+(k===NI?'on':'')+'"></i>').join('');
+}
 function render(){
- let h='',last='';
- ITEMS.forEach(it=>{if(st(it.id).d)return;if(it.sec!==last){const s=SECS[it.sec];h+='<div class="sec'+(it.sec==='Y'||it.sec==='A1'?' big':'')+'">'+s[0]+'</div>';last=it.sec}h+=cardH(it)});
+ const n=night();let h='',last='';
+ n.items.forEach(it=>{if(st(it.id).d)return;if(it.sec!==last){const s=n.secs.find(z=>z.k===it.sec)||{label:it.sec};h+='<div class="sec'+(s.big?' big':'')+'">'+esc(s.label)+'</div>';last=it.sec}h+=cardH(it)});
  W.innerHTML=h||'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>';
- const dn=ITEMS.filter(i=>st(i.id).d);
- document.getElementById('ptxt').textContent=dn.length+' / '+ITEMS.length+' okaldy';
- document.getElementById('pbar').style.width=(dn.length/ITEMS.length*100)+'%';
- DONE.innerHTML=dn.length?dn.map(i=>'<div class="dr"><span>✓ '+i.t+'</span><button data-back="'+i.id+'">Gaýtar</button></div>').join(''):'<div class="dr"><span>Entek hiç zat okalmady.</span></div>';
+ const dn=n.items.filter(i=>st(i.id).d);
+ $('ptxt').textContent=dn.length+' / '+n.items.length+' okaldy';
+ $('pbar').style.width=(dn.length/n.items.length*100)+'%';
+ DONE.innerHTML=dn.length?dn.map(i=>'<div class="dr"><span>✓ '+esc(i.t)+'</span><button data-back="'+i.id+'">Gaýtar</button></div>').join(''):'<div class="dr"><span>Entek hiç zat okalmady.</span></div>';
 }
 function full(it){const s=st(it.id);return it.parts.every((p,k)=>p.t==='x'?!!s.p[k]:(s.p[k]||0)>=p.n)}
-function check(it){if(full(it)){const c=document.getElementById('c-'+it.id);if(c)c.classList.add('out');setTimeout(()=>{st(it.id).d=true;save();render()},280)}}
-const byId=id=>ITEMS.find(i=>i.id===id);
+function check(it){if(full(it)){const c=$('c-'+it.id);if(c)c.classList.add('out');setTimeout(()=>{st(it.id).d=true;save();render()},280)}}
+const byId=id=>night().items.find(i=>i.id===id);
+function show(i){NI=i;S=load(night().store);DONE.hidden=true;header();render();renderG()}
 
 /* ---------- gün dowamynda ---------- */
-function rajabDay(){const n=new Date(),base=new Date(2026,11,9);let d=Math.floor((new Date(n.getFullYear(),n.getMonth(),n.getDate())-base)/864e5);const t=times(n.getFullYear(),n.getMonth()+1,n.getDate());if(n.getHours()+n.getMinutes()/60>=t.mag)d+=1;return Math.min(30,Math.max(1,d))}
 function renderG(){
- const day=rajabDay(),di=Math.min(2,Math.floor((day-1)/10)),z=DEC[di],v=G.v||0;
- GD.innerHTML='<div class="sec">Günüň zikri<span>'+(di*10+1)+'–'+(di*10+10)+'-njy günler</span></div>'+
- '<article class="cd"><div class="hd"><h2>'+z.ok+'</h2><span class="pill">100 gezek</span></div><p class="note">Rejebiň '+day+'-nji güni. Sanaw diňe 100-e ýetende nola düşýär.</p>'+txt(z)+
- '<button class="cnt'+(G.fin?' full':'')+'" id="gz">'+(G.fin?'✓ Okaldy · ':'')+v+' <small>/ 100</small></button><div class="row"><button class="b" id="gm">−1</button></div></article>'+
- '<div class="sec">Ýatlatmalar</div><article class="cd"><ul class="rem" style="margin:0;padding-left:20px">'+
- '<li><b>Yhlas süresi</b> — Rejepde her gün iň az 1 gezek.</li>'+
- '<li><b>Islendik anna güni</b> — 100 gezek Yhlas.</li>'+
- '<li><b>Ertir namazyndan soň</b> — Ýasin süresi 1 gezek.</li>'+
- '<li><b>Her gün 100 gezek</b> — «Bismillahir-Rahmanir-Rahim, we la hawle we la kuwwete illa billahil-aliýýil-azym» (Gazaly).</li></ul></article>';
+ const n=night(),m=DATA.months[n.hy+'-'+String(n.hm).padStart(2,'0')];
+ if(!m){GD.innerHTML='';return}
+ const z=m.daily.find(x=>x.from<=n.hd&&n.hd<=x.to),v=G.v||0;
+ GD.innerHTML=(z?'<div class="sec">Günüň zikri<span>'+z.from+'–'+z.to+'-njy günler</span></div>'+
+ '<article class="cd"><div class="hd"><h2>'+esc(z.ok)+'</h2><span class="pill">100 gezek</span></div><p class="note">Sanaw diňe 100-e ýetende nola düşýär.</p>'+txt(z)+
+ '<button class="cnt'+(G.fin?' full':'')+'" id="gz">'+(G.fin?'✓ Okaldy · ':'')+v+' <small>/ 100</small></button><div class="row"><button class="b" id="gm">−1</button></div></article>':'')+
+ '<div class="sec">Ýatlatmalar</div><article class="cd"><ul class="rem" style="margin:0;padding-left:20px">'+m.reminders.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul></article>';
 }
 
 /* ---------- basyşlar ---------- */
 document.addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return;
+ const b=e.target.closest('button');if(!b||!DATA)return;
  if(b.dataset.i){const it=byId(b.dataset.i),k=+b.dataset.k,p=it.parts[k],s=st(it.id);let v=s.p[k]||0;
   if(b.dataset.j!==undefined){const j=+b.dataset.j;v=(v===j+1)?j:j+1;s.p[k]=v;save();
    b.parentNode.querySelectorAll('.bead').forEach((x,q)=>x.classList.toggle('on',q<v));check(it);return}
@@ -242,8 +221,10 @@ document.addEventListener('click',e=>{
   s.p[k]=v;save();const btn=b.closest('.part').querySelector('.cnt');btn.innerHTML=v+' <small>/ '+p.n+'</small>';btn.classList.toggle('full',v>=p.n);check(it);return}
  if(b.dataset.back){const s=st(b.dataset.back);s.d=false;s.p=[];save();render();return}
  switch(b.id){
+  case 'pv':if(NI>0)show(NI-1);break;
+  case 'nx':if(NI<DATA.nights.length-1)show(NI+1);break;
   case 'prog':DONE.hidden=!DONE.hidden;b.setAttribute('aria-expanded',String(!DONE.hidden));break;
-  case 'tabW':case 'tabG':{const w=b.id==='tabW';W.hidden=!w;GD.hidden=w;document.getElementById('tabW').classList.toggle('on',w);document.getElementById('tabG').classList.toggle('on',!w);break}
+  case 'tabW':case 'tabG':{const w=b.id==='tabW';W.hidden=!w;GD.hidden=w;$('tabW').classList.toggle('on',w);$('tabG').classList.toggle('on',!w);break}
   case 'mode':document.body.classList.toggle('okm');b.textContent=document.body.classList.contains('okm')?'Arapça':'Okalyşy';try{localStorage.setItem('rejep-mode',document.body.classList.contains('okm')?'ok':'ar')}catch(x){}break;
   case 'zm':case 'zp':{let z=+(getComputedStyle(document.body).getPropertyValue('--z')||1);z=Math.min(1.6,Math.max(.8,Math.round((z+(b.id==='zp'?.1:-.1))*10)/10));document.body.style.setProperty('--z',z);try{localStorage.setItem('rejep-z',z)}catch(x){}break}
   case 'wake':toggleWake(b);break;
@@ -259,10 +240,12 @@ async function toggleWake(b){
   lock.addEventListener('release',()=>{b.classList.remove('on');lock=null});
  }catch(x){b.textContent='Ekran açyk ✗'}
 }
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&document.getElementById('wake').classList.contains('on')&&!lock){toggleWake(document.getElementById('wake'))}});
-try{if(localStorage.getItem('rejep-mode')==='ok'){document.body.classList.add('okm');document.getElementById('mode').textContent='Arapça'}const z=localStorage.getItem('rejep-z');if(z)document.body.style.setProperty('--z',z)}catch(x){}
-render();renderG();
-try{if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(x){}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&$('wake').classList.contains('on')&&!lock)toggleWake($('wake'))});
+try{if(localStorage.getItem('rejep-mode')==='ok'){document.body.classList.add('okm');$('mode').textContent='Arapça'}const z=localStorage.getItem('rejep-z');if(z)document.body.style.setProperty('--z',z)}catch(x){}
+
+fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;show(pickNight())})
+ .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
+try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 }
 </script>
 </body>

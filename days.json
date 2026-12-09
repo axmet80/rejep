@@ -1,0 +1,732 @@
+{
+ "_bellik": "Diňe ulanyjy tarapyndan tassyklanan maglumat. Sahypa we bot şu faýly ulanýar.",
+ "months": {
+  "1448-07": {
+   "name": "Rejep",
+   "page": "https://axmet80.github.io/rejep/",
+   "daily": [
+    {
+     "from": 1,
+     "to": 10,
+     "ar": "سُبْحَانَ الْحَيِّ الْقَيُّومِ",
+     "ok": "Subhanel-Haýýil-Kaýýum",
+     "mn": "Diri we hemme zady dolandyryjy Allahy tesbih ederin."
+    },
+    {
+     "from": 11,
+     "to": 20,
+     "ar": "سُبْحَانَ اللّٰهِ الْأَحَدِ الصَّمَدِ",
+     "ok": "Subhanallahil-Ehadis-Samed",
+     "mn": "Ýeke-täk we hiç zada mätäç däl Allahy tesbih ederin."
+    },
+    {
+     "from": 21,
+     "to": 30,
+     "ar": "سُبْحَانَ اللّٰهِ الرَّؤُوفِ الْغَفُورِ الرَّح۪يمِ",
+     "ok": "Subhanallahir-Raufil-Gafurir-Rahim",
+     "mn": "Mähirli, bagyşlaýjy we rehimli Allahy tesbih ederin."
+    }
+   ],
+   "reminders": [
+    "Yhlas süresi — her gün iň az 1 gezek",
+    "Islendik anna güni — 100 gezek Yhlas",
+    "Ertir namazyndan soň — Ýasin süresi 1 gezek",
+    "Her gün 100 gezek — «Bismillahir-Rahmanir-Rahim, we la hawle we la kuwwete illa billahil-aliýýil-azym» (Gazaly)"
+   ]
+  }
+ },
+ "nights": [
+  {
+   "key": "1448-07-01",
+   "hy": 1448,
+   "hm": 7,
+   "hd": 1,
+   "eve": "2026-12-09",
+   "title": "Rejebiň 1-nji gijesi",
+   "short": "1-nji gije",
+   "store": "rejep1448-gije1",
+   "special": true,
+   "secs": [
+    {
+     "k": "A0",
+     "label": "Agşamdan öň"
+    },
+    {
+     "k": "A1",
+     "label": "Agşam namazyndan soň",
+     "big": true
+    },
+    {
+     "k": "Y",
+     "label": "Ýassy namazyndan soň",
+     "big": true
+    }
+   ],
+   "items": [
+    {
+     "id": "giris",
+     "sec": "A0",
+     "t": "Rejep aýyna giriş dogasy",
+     "pill": "3 gezek",
+     "ar": [
+      "اَللّٰهُمَّ بَارِكْ لَنَا ف۪ي رَجَبَ وَشَعْبَانَ",
+      "وَبَلِّغْنَا رَمَضَانَ"
+     ],
+     "ok": "Allahumme bärik lenä fi Rejebe we Şagbane, we belligna Ramazan.",
+     "mn": "Eý Allah! Rejep we Şagban aýlarynda bize bereket ber we bizi Remezana ýetir.",
+     "parts": [
+      {
+       "t": "c",
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "aly",
+     "sec": "A1",
+     "t": "Hezreti Alynyň gije dogasy",
+     "pill": "1 gezek",
+     "note": "Agşam namazynyň tesbihatyndan soň.",
+     "ar": [
+      "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَاٰلِهِ مَصَاب۪يحِ الْحِكْمَةِ",
+      "وَمَوَالِي النِّعْمَةِ وَمَعَادِنِ الْعِصْمَةِ",
+      "وَاعْصِمْن۪ي بِهِمْ مِنْ كُلِّ سُوءٍ",
+      "وَلَا تَأْخُذْن۪ي عَلٰى غِرَّةٍ وَلَا عَلٰى غَفْلَةٍ",
+      "وَلَا تَجْعَلْ عَوَاقِبَ أَمْر۪ي حَسْرَةً وَنَدَامَةً وَارْضَ عَنّ۪ي",
+      "فَإِنَّ مَغْفِرَتَكَ لِلظَّالِم۪ينَ وَأَنَا مِنَ الظَّالِم۪ينَ",
+      "اَللّٰهُمَّ اغْفِرْ ل۪ي مَا لَا يَضُرُّكَ وَأَعْطِن۪ي مَا لَا يَنْفَعُكَ",
+      "فَإِنَّكَ الْوَاسِعَةُ رَحْمَتُهُ الْبَد۪يعَةُ حِكْمَتُهُ",
+      "فَأَعْطِنِي السَّعَةَ وَالدَّعَةَ وَالْأَمْنَ وَالصِّحَّةَ",
+      "وَالشُّكْرَ وَالْمُعَافَاةَ وَالتَّقْوٰى وَالصَّبْرَ",
+      "وَالصِّدْقَ عَلَيْكَ وَعَلٰى أَوْلِيَائِكَ",
+      "وَأَعْطِنِي الْيُسْرَ مَعَ الْعُسْرِ",
+      "وَاعْمُمْ بِذٰلِكَ أَهْل۪ي وَوَلَد۪ي وَإِخْوَان۪ي ف۪يكَ",
+      "وَمَنْ وَلَدَن۪ي مِنَ الْمُسْلِم۪ينَ وَالْمُسْلِمَاتِ",
+      "وَالْمُؤْمِن۪ينَ وَالْمُؤْمِنَاتِ ۞ اٰم۪ينَ"
+     ],
+     "ok": "Allahumme salli ala seýýidina Muhammedin we älihi mesabihil-hikmeti we mewalin-nygmeti we megadinil-ismeti, wagsimni bihim min kulli suin, we la tehuzni ala girretin we la ala gafletin, we la tejgal awakibe emri hasraten we nedameten werda anni. Fe inne magfirateke liz-zalimine we ene minez-zalimin. Allahummagfir li ma la ýadurruke we agtini ma la ýenfeguke, fe innekel-wasigatu rahmetuhul-bedigatu hikmetuhu, fe agtinis-segate wed-degate wel-emne wes-syhhate weş-şukra wel-mugafate wet-takwa wes-sabra wes-sydka aleýke we ala ewliýaike, we agtinil-ýusra megal-usri, wagmum bi zälike ehli we weledi we ihwani fike we men weledeni minel-muslimine wel-muslimati wel-muminine wel-muminat. Amin.",
+     "mn": "Eý Allah! Hikmet çyralary, nygmat eýeleri we günäden goraglylyk käni bolan Seýidimiz Muhammede we onuň maşgalasyna salawat aýt. Olaryň hormatyna meni her hili ýamanlykdan gora. Meni gapyllykda tutma, işlerimiň soňuny ökünç etme, menden razy bol. Seniň bagyşlamagyň zulum edenler üçindir, men hem olardandyryn. Eý Allah! Saňa zyýan bermeýän zady (günälerimi) bagyşla, Saňa peýda bermeýän zady (sogaby) maňa ber. Sen rahmeti giň, hikmeti täsin Allahsyň. Maňa giňlik, rahatlyk, howpsuzlyk, saglyk, şükür, afyýet, takwa, sabyr, Saňa we dostlaryňa dogruçyllyk ber. Kynçylyk bilen bile aňsatlyk ber. Muny maşgalama, çagalaryma, Seniň ýoluňdaky doganlaryma, meni dogranlara we ähli musulman we mömin erkeklere we aýallara ýetir. Amin!",
+     "parts": [
+      {
+       "t": "x",
+       "lab": "Okadym"
+      }
+     ]
+    },
+    {
+     "id": "n20",
+     "sec": "A1",
+     "t": "20 rekagat namaz",
+     "pill": "10 salam",
+     "note": "Agşam bilen ýassynyň arasynda. Her 2 rekagatda salam berilýär.",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         3
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 10,
+       "lab": "Her salamdan soň basyň"
+      }
+     ]
+    },
+    {
+     "id": "geylani",
+     "sec": "A1",
+     "t": "Abdulkadir Geýlany dogasy",
+     "pill": "1 gezek",
+     "note": "20 rekagatdan soň. Öňünden we soňundan salawat aýdylýar.",
+     "sal": {
+      "ar": [
+       "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ"
+      ],
+      "ok": "Allahumme salli ala seýýidina Muhammedin we ala äli seýýidina Muhammed"
+     },
+     "ar": [
+      "إِلٰه۪ي تَعَرَّضَ لَكَ ف۪ي هٰذِهِ اللَّيْلَةِ الْمُتَعَرِّضُونَ",
+      "وَقَصَدَكَ الْقَاصِدُونَ",
+      "وَأَمَّلَ فَضْلَكَ وَمَعْرُوفَكَ الطَّالِبُونَ",
+      "وَلَكَ ف۪ي هٰذِهِ اللَّيْلَةِ نَفَحَاتٌ وَجَوَائِزُ وَعَطَايَا وَمَوَاهِبُ",
+      "تَمُنُّ بِهَا عَلٰى مَنْ تَشَاءُ مِنْ عِبَادِكَ",
+      "وَتَمْنَعُهَا مِمَّنْ لَمْ تَسْبِقْ لَهُ الْعِنَايَةُ مِنْكَ",
+      "وَهَا أَنَا عَبْدُكَ الْفَق۪يرُ إِلَيْكَ الْمُؤَمِّلُ فَضْلَكَ وَمَعْرُوفَكَ",
+      "فَإِنْ كُنْتَ يَا مَوْلَايَ تَفَضَّلْتَ ف۪ي هٰذِهِ اللَّيْلَةِ عَلٰى أَحَدٍ مِنْ خَلْقِكَ",
+      "وَجُدْتَ عَلَيْهِ بِعَائِدَةٍ مِنْ عَطْفِكَ",
+      "فَصَلِّ عَلٰى مُحَمَّدٍ وَاٰلِهِ",
+      "وَجُدْ عَلَيَّ بِطَوْلِكَ وَمَعْرُوفِكَ يَا رَبَّ الْعَالَم۪ينَ ۞ اٰم۪ينَ"
+     ],
+     "ok": "Ilähi, tearrada leke fi häzihil-leýletil-mutearridun, we kasadekel-kasidun, we emmele fadleke we magrufeket-talibun. We leke fi häzihil-leýleti nefehatun we jewaizu we ataýa we mewahibu, temunnu biha ala men teşaü min ibadike, we temnaguha mimmen lem tesbik lehul-inaýetu minke. We hä ene abdukel-fakiru ileýke, el-muemmilu fadleke we magrufeke. Fe in kunte ýä mewlaýe tefaddalte fi häzihil-leýleti ala ehadin min halkike, we judte aleýhi bi aidetin min atfike, fe salli ala Muhammedin we älihi, we jud aleýýe bi tawlike we magrufike, ýä Rabbel-älemin. Amin.",
+     "mn": "Eý Ilähim! Bu gije Saňa ýüzlenýänler ýüzlendi, Seni gözleýänler gözledi, Seniň merhemetiňe we ýagşylygyňa umyt baglaýanlar umyt bagladylar. Bu gijede Seniň rehmet şemallaryň, sowgatlaryň, bagyşlaryň we peşgeşleriň bar: olary bendeleriňden isleýäniňe berýärsiň, Seniň iltifatyň ýetmedik kişilerden bolsa saklaýarsyň. Ine, men Saňa mätäç, merhemetiňe we ýagşylygyňa umyt baglan guluň. Eý Mewlam! Eger bu gije ýaradanlaryňdan birine merhemet etjek bolsaň we rehmetiň bilen sahylyk etjek bolsaň, Muhammede we onuň maşgalasyna salawat aýt we baýlygyň we ýagşylygyň bilen maňa-da sahylyk et, eý älemleriň Rebbi! Amin!",
+     "parts": [
+      {
+       "t": "x",
+       "lab": "Okadym"
+      }
+     ]
+    },
+    {
+     "id": "n2a",
+     "sec": "A1",
+     "t": "2 rekagat namaz",
+     "pill": "1 salam",
+     "note": "Rejebiň ilkinji gijesi, agşamdan soň.",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Aýatul-Kürsi",
+         1
+        ],
+        [
+         "Kadr (Inna enzelnahu)",
+         1
+        ],
+        [
+         "Yhlas",
+         1
+        ],
+        [
+         "Felak",
+         1
+        ],
+        [
+         "Nas",
+         1
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 1,
+       "lab": "Salamdan soň basyň"
+      }
+     ]
+    },
+    {
+     "id": "n24",
+     "sec": "Y",
+     "t": "2 rekagat · günäleriň bagyşlanmagy üçin",
+     "pill": "1 salam",
+     "note": "Ýassydan soň.",
+     "rk": [
+      [
+       "1-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Elem neşrah",
+         1
+        ],
+        [
+         "Yhlas",
+         3
+        ]
+       ]
+      ],
+      [
+       "2-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Elem neşrah",
+         1
+        ],
+        [
+         "Yhlas",
+         1
+        ],
+        [
+         "Felak",
+         1
+        ],
+        [
+         "Nas",
+         1
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 1,
+       "lab": "Salamdan soň basyň"
+      },
+      {
+       "t": "c",
+       "n": 30,
+       "lab": "Soňra 30 gezek tehlil",
+       "ar": [
+        "لَا إِلٰهَ إِلَّا اللّٰهُ"
+       ],
+       "ok": "La ilähe illallah"
+      },
+      {
+       "t": "c",
+       "n": 30,
+       "lab": "Soňra 30 gezek salawat",
+       "ar": [
+        "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ"
+       ],
+       "ok": "Allahumme salli ala seýýidina Muhammedin we ala äli seýýidina Muhammed"
+      }
+     ]
+    },
+    {
+     "id": "n23",
+     "sec": "Y",
+     "t": "10 rekagat · Selman (ilkinji gije)",
+     "pill": "5 salam",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Kafirun",
+         1
+        ],
+        [
+         "Yhlas",
+         3
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 5,
+       "lab": "Her salamdan soň basyň"
+      }
+     ]
+    },
+    {
+     "id": "n26",
+     "sec": "Y",
+     "t": "10 rekagat · Selman (aýyň başy)",
+     "pill": "5 salam",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         3
+        ],
+        [
+         "Kafirun",
+         3
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 5,
+       "lab": "Her salamdan soň basyň"
+      },
+      {
+       "t": "x",
+       "lab": "Dogany okadym",
+       "head": "Soňky salamdan soň eller galdyrylyp okalýar, soňra eller ýüze sylynýar:",
+       "ar": [
+        "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ",
+        "لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْي۪ي وَيُم۪يتُ",
+        "وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ",
+        "وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ",
+        "اَللّٰهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ",
+        "وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
+        "وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ"
+       ],
+       "ok": "La ilähe illallahu wahdehu la şerike leh, lehul-mulku we lehul-hamdu, ýuhýi we ýumitu, we huwe haýýun la ýemutu, bi ýedihil-haýru, we huwe ala kulli şeýin kadir. Allahumme la manige lima agtaýte, we la mugtiýe lima menagte, we la ýenfegu zel-jeddi minkel-jedd.",
+       "mn": "Allahdan başga hudaý ýokdur, Ol ýeke-täkdir, şärigi ýokdur. Mülk Onuňkydyr, hamd Oňadyr. Ol direldýär we öldürýär, Özi bolsa hemişe diridir, ölmeýär. Ähli ýagşylyk Onuň elindedir, Ol her zada gadyrdyr. Eý Allah! Seniň berýäniňe päsgel berjek ýok, saklanyňy berjek ýok. Baýlyk eýesine baýlygy Seniň öňüňde peýda bermez."
+      }
+     ]
+    },
+    {
+     "id": "n25",
+     "sec": "Y",
+     "t": "4 rekagat · Irzau-l-Husum",
+     "pill": "1 salam",
+     "note": "Gul hakly adamlaryň kyýamatda razy edilmegi üçin. Dört rekagat bir salam bilen.",
+     "rk": [
+      [
+       "1-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         11
+        ]
+       ]
+      ],
+      [
+       "2-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         11
+        ],
+        [
+         "Kafirun",
+         3
+        ]
+       ]
+      ],
+      [
+       "3-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         11
+        ],
+        [
+         "Tekasur",
+         3
+        ]
+       ]
+      ],
+      [
+       "4-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         25
+        ],
+        [
+         "Aýatul-Kürsi",
+         3
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 1,
+       "lab": "Salamdan soň basyň"
+      },
+      {
+       "t": "x",
+       "lab": "Okadym",
+       "head": "Namazdan soň sogabyny bagyşlap aýdylýar:",
+       "mn": "«Eý Allah! Bu namazyň sogabyny hasymlarymyň (gul hakly adamlaryň) amal depderine ýetir we olary menden razy et.»"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "1448-07-02",
+   "hy": 1448,
+   "hm": 7,
+   "hd": 2,
+   "eve": "2026-12-10",
+   "title": "Regaib gijesi",
+   "short": "Regaib",
+   "store": "rejep1448-gije2",
+   "special": true,
+   "secs": [
+    {
+     "k": "D",
+     "label": "Gündiz · 10 dekabr (1 Rejep, penşenbe)"
+    },
+    {
+     "k": "I",
+     "label": "Agşam · iftar wagty"
+    },
+    {
+     "k": "A1",
+     "label": "Agşam namazyndan soň",
+     "big": true
+    },
+    {
+     "k": "G",
+     "label": "Gije dowamynda",
+     "big": true
+    }
+   ],
+   "items": [
+    {
+     "id": "oraza",
+     "sec": "D",
+     "t": "Rejebiň ilkinji penşenbe orazasy",
+     "pill": "oraza",
+     "note": "Regaib namazy bu oraza bilen baglanyşykly: «Kim Rejebiň ilkinji penşenbesini oraza tutup, soňra anna gijesi… on iki rekagat okasa». Niýet we sähur — ertir namazyndan öň.",
+     "info": [
+      {
+       "head": "Oraza tutup bilmeseň: her gün bir çörek sadaka ber. Ony hem bolmasa şu tesbihi aýt:",
+       "ar": [
+        "سُبْحَانَ مَنْ لَا يَنْبَغِي التَّسْبِيحُ إِلَّا لَهُ",
+        "سُبْحَانَ الْأَعَزِّ الْأَكْرَمِ",
+        "سُبْحَانَ مَنْ لَهُ الْعِزُّ وَهُوَ لَهُ أَهْلٌ"
+       ],
+       "ok": "Subhane men la ýenbagit-tesbihu illa leh, subhanel-egazzil-ekram, subhane men lehul-izzu we huwe lehu ehl.",
+       "mn": "Özünden başgasyny tesbih etmek dogry bolmadyk Zaty tesbih ederin. Iň gudratly, iň sahy Allahy tesbih ederin. Izzet Onuňkydyr we Ol oňa mynasypdyr — Ony tesbih ederin."
+      }
+     ],
+     "parts": [
+      {
+       "t": "x",
+       "lab": "Oraza tutdum"
+      }
+     ]
+    },
+    {
+     "id": "iftar",
+     "sec": "I",
+     "t": "Iftar dogasy",
+     "pill": "1 gezek",
+     "note": "Iftar edilýän wagty okalýar.",
+     "ar": [
+      "يَا عَظ۪يمُ يَا عَظ۪يمُ! أَنْتَ إِلٰه۪ي لاَ إِلٰهَ غَيْرُكَ",
+      "اِغْفِرْ لِي الذَّنْبَ الْعَظ۪يمَ",
+      "فَإِنَّهُ لَا يَغْفِرُ الذَّنْبَ الْعَظ۪يمَ إِلَّا الْعَظ۪يمُ"
+     ],
+     "ok": "Ýä Azym, ýä Azym! Ente ilähi la ilähe gaýruk, igfir liz-zenbel-azym, fe innehu la ýagfiruz-zenbel-azyme illel-Azym.",
+     "mn": "Eý Beýik Allah! Eý Beýik Allah! Meniň Ilähym diňe Sensiň, Senden başga hudaý ýokdur. Meniň uly günämi bagyşla, çünki uly günäni Beýikden (Senden) başga hiç kim bagyşlap bilmez.",
+     "parts": [
+      {
+       "t": "x",
+       "lab": "Okadym"
+      }
+     ]
+    },
+    {
+     "id": "n27b",
+     "sec": "A1",
+     "t": "2 rekagat · ikinji gije",
+     "pill": "1 salam",
+     "note": "Iftardan we agşam namazyndan soň.",
+     "rk": [
+      [
+       "1-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Aýatul-Kürsi",
+         1
+        ],
+        [
+         "Kadr",
+         1
+        ],
+        [
+         "Yhlas",
+         1
+        ],
+        [
+         "Felak",
+         1
+        ]
+       ]
+      ],
+      [
+       "2-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Zilzal",
+         1
+        ],
+        [
+         "Yhlas",
+         1
+        ],
+        [
+         "Nas",
+         1
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 1,
+       "lab": "Salamdan soň basyň"
+      }
+     ]
+    },
+    {
+     "id": "regaib",
+     "sec": "A1",
+     "t": "12 rekagat · Regaib namazy",
+     "pill": "6 salam",
+     "note": "Agşam bilen ýassynyň arasynda. Her 2 rekagatda salam berilýär.",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Kadr",
+         3
+        ],
+        [
+         "Yhlas",
+         12
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 6,
+       "lab": "Her salamdan soň basyň"
+      },
+      {
+       "t": "c",
+       "n": 70,
+       "lab": "1) Namazdan soň 70 gezek salawat",
+       "ar": [
+        "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَعَلٰى اٰلِهِ وَسَلِّمْ"
+       ],
+       "ok": "Allahumme salli ala Muhammedinin-nebiýýil-ummiýýi we ala älihi we sellim.",
+       "mn": "Eý Allah! Ümmi Pygamber Muhammede we onuň maşgalasyna salawat we salam aýt."
+      },
+      {
+       "t": "c",
+       "n": 70,
+       "lab": "2) Soňra sejde edip, sejdede 70 gezek",
+       "pre": {
+        "head": "Maslahat: aýratyn sejdeden öň sejde aýatyny okamak gowudyr (Alak süresi, 19):",
+        "ar": [
+         "اَسْتَعِيذُ بِاللّٰهِ ﴿كَلَّاؕ لَا تُطِعْهُ وَاسْجُدْ وَاقْتَرِبْ﴾"
+        ],
+        "ok": "Esteizu billah. Kella, la tutighu wesjud wakterib."
+       },
+       "ar": [
+        "سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوحِ"
+       ],
+       "ok": "Subbuhun Kuddusun Rabbul-meläiketi wer-ruh.",
+       "mn": "Allah ähli kemçiliklerden arassadyr, mukaddesdir; perişdeleriň we Ruhuň (Jebraýylyň) Rebbidir."
+      },
+      {
+       "t": "c",
+       "n": 70,
+       "lab": "3) Başyňy galdyryp oturanyňda 70 gezek",
+       "ar": [
+        "رَبِّ اغْفِرْ وَارْحَمْ وَتَجَاوَزْ عَمَّا تَعْلَمُ",
+        "فَإِنَّكَ أَنْتَ الْعَز۪يزُ الْأَعْظَمُ"
+       ],
+       "ok": "Rabbigfir werham we tejäwez amma taglemu, fe inneke entel-Azizul-Agzam.",
+       "mn": "Eý Rebbim! Bagyşla we rehim et. (Günälerimden) bilýänleriňi geç. Şübhesiz, iň gudratly we iň beýik diňe Sensiň."
+      },
+      {
+       "t": "c",
+       "n": 70,
+       "lab": "4) Ikinji sejdede ýene 70 gezek, soňra islegiňi diläp doga et",
+       "ar": [
+        "سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوحِ"
+       ],
+       "ok": "Subbuhun Kuddusun Rabbul-meläiketi wer-ruh."
+      },
+      {
+       "t": "x",
+       "lab": "Regaib dogasyny okadym",
+       "head": "5) Namazdan soň salawat aýdyp, şu doga okalýar:",
+       "ar": [
+        "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ",
+        "اَللّٰهُمَّ إِنّ۪ي صَلَّيْتُ هٰذِهِ الصَّلَاةَ الَّت۪ي أَمَرْتَهَا عَبْدَكَ وَرَسُولَكَ وَخ۪يرَتَكَ مِنْ خَلْقِكَ",
+        "شَف۪يعَ الْأُمَّةِ وَكَاشِفَ الْغُمَّةِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ",
+        "وَإِنْ كُنْتُ مُقَصِّرًا ف۪ي إِقَامَةِ حَقَائِقِهَا غَافِلًا عَنْ تَقْو۪يمِ شَرَائِطِهَا كَمَا تُحِبُّ وَتَرْضٰي",
+        "وَمَنْ يَسْتَط۪يعُ مِنْ عِبَادِكَ أَنْ يَعْبُدَكَ وَيُط۪يعَكَ كَمَا يَنْبَغ۪ي لَكَ؟! فَإِذَا اعْتَرَفْتُ بِتَقْص۪ير۪ي وَقِلَّةِ جُهْد۪ي وَأَقْرَرْتُ بِضَعْف۪ي وَعَجْز۪ي فَلَا تَحْرِمْن۪ي جَزَاءَ تَصْد۪يقِ رَسُولِكَ وَثَوَابَ حُسْنِ الرَّغْبَةِ وَصِدْقِ النِّيَّةِ ف۪ي سُنَّةِ نَبِيِّكَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ",
+        "لِأَنَّكَ ذُو فَضْلٍ وَمَغْفِرَةٍ عَلٰى عِبَادِكَ وَصَلَّى اللّٰه تَعَالٰي عَلٰى خَيْرِ خَلْقِهِ مُحَمَّدٍ وَاٰلِهِ وَأَصْحَابِهِ أَجْمَع۪ينَ ۞ اٰم۪ينَ"
+       ],
+       "ok": "Bismillahir-Rahmanir-Rahim. Allahumme inni salleýtu häzihis-salätelleti emertehä abdeke we rasuleke we hirateke min halkyk, şefigal-ummeti we kaşifel-gummeti sallallahu aleýhi we sellem. We in kuntu mukassyran fi ikameti hakaikyha gafilen an takwimi şeraitiha kemä tuhibbu we terda, we men ýestetigu min ibadike en ýagbudeke we ýutigake kemä ýenbagi lek?! Fe izagteraftu bi taksiri we killeti juhdi we ekrartu bi dagfi we agzi, fe la tahrimni jezae tasdiki rasulike we sewäbe husnir-ragbeti we sydkyn-niýýeti fi sunneti nebiýýike aleýhis-salätu wes-selam, li enneke zu fadlin we magfiratin ala ibadike, we sallallahu tegala ala haýri halkyhi Muhammedin we älihi we ashabihi ejmagin. Amin.",
+       "mn": "Rahman we Rahim Allahyň ady bilen. Eý Allah! Men Seniň guluň, Resulyň, ýaradanlaryňdan saýlanyň, ümmetiň şepagatçysy we ähli kynçylyklary aýryjy Resulullaha (s.a.w.) buýran bu namazyňy okadym. Gerçi bu namazyň hakykatlaryny berjaý etmekde kemçilik goýdum, Seniň söýýän we razy bolýan görnüşiňde şertlerini ýerine ýetirmekden gapyl galdym. Hawa, Seniň bendeleriňden kim Saňa mynasyp görnüşde ybadat we tagat edip bilsin?! Men kemçiligimi we tagallamyň azdygyny boýun aldym, ejizligimi we gowşaklygymy ykrar etdim; şonuň üçin meni Resulyňy tassyklamagymyň sylagyndan, gowy höwesimiň we Pygamberiň (s.a.w.) sünnetine bolan dogry niýetimiň sogabyndan mahrum etme. Şübhesiz, Sen bendeleriňe uly merhemet we bagyşlama eýesisiň. Allah ýaradylanlaryň iň haýyrlysy Muhammede, onuň maşgalasyna we ähli sahabalaryna salawat aýtsyn. Amin!"
+      }
+     ]
+    },
+    {
+     "id": "istigfar16",
+     "sec": "G",
+     "t": "Ähli howplardan gorag istigfary",
+     "pill": "her gije",
+     "note": "Rejebiň her gijesi okalýar (Abdullah ibni Sultanyň istigfary).",
+     "ar": [
+      "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ",
+      "أَسْتَغْفِرُ اللّٰهَ أَسْتَغْفِرُ اللّٰهَ أَسْتَغْفِرُ اللّٰهَ الْعَظِيمَ الَّذِي لَا إِلٰهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ مِنْ جَمِيعِ مَا يَكْرَهُ اللّٰهُ قَوْلًا وَفِعْلًا وَخَاطِرًا وَنَاظِرًا وَبَاطِنًا وَظَاهِرًا",
+      "اَللّٰهُمَّ إِنِّي أَسْتَغْفِرُكَ لِمَا قَدَّمْتُ وَأَخَّرْتُ وَمَا أَعْلَنْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ وَأَنْتَ عَلٰى كُلِّ شَيْءٍ قَدِيرٌ",
+      "اَللّٰهُمَّ إِنِّي أَسْتَغْفِرُكَ مِنْ كُلِّ ذَنْبٍ تُبْتُ مِنْهُ ثُمَّ عُدْتُ إِلَيْهِ",
+      "أَسْتَغْفِرُكَ لِمَا أَرَدْتُ لَهُ وَجْهَكَ الْكَرِيمَ فَخَالَطَنِي فِيهِ مَا لَيْسَ لَكَ بِهِ رِضًى وَأَسْتَغْفِرُكَ لِمَا دَعَانِي إِلَيْهِ الْهَوٰى مِنْ قِبَلِ الرُّخَصِ مِمَّا اشْتَبَهَ عَلَيَّ وَهُوَ عِنْدَكَ مُحَرَّمٌ وَأَسْتَغْفِرُكَ مِنَ النِّعَمِ الَّتِي أَنْعَمْتَ بِهَا عَلَيَّ فَاسْتَعَنْتُ بِهَا عَلٰى مَعَاصِيكَ وَأَسْتَغْفِرُكَ مِنَ الذُّنُوبِ الَّتِي لَا يَطَّلِعُ عَلَيْهَا أَحَدٌ سِوَاكَ وَلَا يُنْجِي مِنْهَا أَحَدٌ غَيْرُكَ وَلَا يَسَعُهَا إِلَّا حِلْمُكَ وَلَا يُنْجِي مِنْهَا إِلَّا عَفْوُكَ وَأَسْتَغْفِرُكَ مِنْ كُلِّ يَمِينٍ حَنَثْتُ فِيهِ وَهُوَ عِنْدَكَ مُحَرَّمٌ وَأَنَا مُؤَاخَذٌ بِهِ وَأَسْتَغْفِرُكَ لَا إِلٰهَ إِلَّا أَنْتَ يَا عَالِمَ الْغَيْبِ وَالشَّهَادَةِ مِنْ كُلِّ سَيِّئَةٍ عَمِلْتُهَا فِي سَوَادِ اللَّيْلِ وَبَيَاضِ النَّهَارِ فِي مَلَأٍ وَخَلَأٍ قَوْلًا وَفِعْلًا وَأَنْتَ نَاظِرٌ إِلَيَّ إِذَا كَتَمْتُهُ وَتَرٰى مَا أَتَيْتُهُ مِنَ الْعِصْيَانِ يَا كَرِيمُ يَا مَنَّانُ يَا حَلِيمُ وَأَسْتَغْفِرُكَ",
+      "لَا إِلٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+      "وَأَسْتَغْفِرُكَ مِنْ كُلِّ فَرِيضَةٍ وَجَبَتْ عَلَيَّ فِي أٰنَاءِ اللَّيْلِ وَأَطْرَافِ النَّهَارِ وَتَرَكْتُهَا سَهْوًا أَوْ غَفْلَةً أَوْ خَطَأً وَأَنَا مَسْؤُولٌ بهَا وَأَسْتَغْفِرُكَ مِنْ كُلِّ سُنَّةٍ مِنْ سُنَنِ سَيِّدِ الْمُرْسَلِينَ وَخَاتَمِ النَّبِيِّينَ سَيِّدِنَا مُحَمَّدٍ صَلَّى اللّٰهُ تَعَالٰى عَلَيْهِ وَسَلَّمَ",
+      "وَتَرَكْتُهَا سَهْوًا أَوْ غَفْلَةً أَوْ خَطَأً أَوْ تَهَاوُنًا فَإِنِّي أَسْتَغْفِرُكَ يَا اللّٰهُ يَا اللّٰهُ لَا إِلٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ لَا إِلٰهَ إِلَّا أَنْتَ يَا رَبَّ الْعَالَمِينَ أَنْتَ رَبِّي لَا إِلٰهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ سُبْحَانَكَ يَا رَبَّ الْعَالَمِينَ وَأَنْتَ عَلٰى كُلِّ شَيْءٍ قَدِيرٌ",
+      "وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ",
+      "وَصَلَّى اللّٰهُ تَعَالٰى عَلٰى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَعَلٰى أٰلِهِ وَصَحْبِهِ أَجْمَعِينَ",
+      "سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ وَسَلَامٌ عَلَى الْمُرْسَلِينَ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ"
+     ],
+     "ok": "Bismillahir-Rahmanir-Rahim. Estagfirullahe, estagfirullahe, estagfirullahel-azymelleziý la ilähe illa huwel-haýýel-kaýýume we etubu ileýhi min jemigi mä ýekrahullahu kawlen we figlen we hatyran we naziran we batynen we zahira. Allahumme inni estagfiruke limä kaddemtu we ahhartu we mä eglentu we mä ente eglemu bihi minni, entel-mukaddimu we entel-muahhiru we ente ala kulli şeýin kadir. Allahumme inni estagfiruke min kulli zenbin tubtu minhu summe udtu ileýh. Estagfiruke limä eradtu lehu wejhekel-kerime fe hälätani fihi mä leýse leke bihi rydan, we estagfiruke limä degani ileýhil-hewa min kybelir-ruhasy mimmeştebehe aleýýe we huwe indeke muharramun, we estagfiruke minen-nigamilleti engamte biha aleýýe festegantu biha ala megasike, we estagfiruke minez-zunubilleti la ýettaligu aleýha ehadun siwäke we la ýunji minha ehadun gaýruke we la ýesaguha illa hilmuke we la ýunji minha illa afwuke, we estagfiruke min kulli ýeminin hanestu fihi we huwe indeke muharramun we ene muahazun bihi, we estagfiruke la ilähe illa ente ýä alimel-gaýbi weş-şehadeti min kulli seýýietin amiltuha fi sewädil-leýli we beýadin-nehari fi melein we halein kawlen we figlen we ente nazyrun ileýýe izä ketemtuhu we tera mä eteýtuhu minel-ysýani, ýä Kerimu, ýä Mennanu, ýä Halimu, we estagfiruk. La ilähe illa ente subhaneke inni kuntu minez-zalimin. We estagfiruke min kulli feridatin wejebet aleýýe fi änäil-leýli we etrafin-nehari we teraktuha sehwen ew gafleten ew hataen we ene mesulun biha, we estagfiruke min kulli sunnetin min suneni seýýidil-murselin we hatemin-nebiýýin seýýidina Muhammedin sallallahu tegala aleýhi we sellem, we teraktuha sehwen ew gafleten ew hataen ew tehäwunen, fe inni estagfiruke ýä Allahu, ýä Allahu, la ilähe illa ente subhaneke inni kuntu minez-zalimin. La ilähe illa ente ýä Rabbel-älemin, ente Rabbi, la ilähe illa ente wahdeke la şerike leke, subhaneke ýä Rabbel-älemin, we ente ala kulli şeýin kadir. We la hawle we la kuwwete illa billahil-aliýýil-azym. We sallallahu tegala ala seýýidina Muhammedin-nebiýýil-ummiýýi we ala älihi we sahbihi ejmagin. Subhane Rabbike Rabbil-izzeti amma ýesifun, we selamun alel-murselin, wel-hamdu lillähi Rabbil-älemin.",
+     "mn": "Rahman we Rahim Allahyň ady bilen. Allahdan bagyşlanmak dileýärin, Allahdan bagyşlanmak dileýärin. Özünden başga hudaý bolmadyk, Haý we Kaýýum bolan beýik Allahdan bagyşlanmak dileýärin. Aňyma gelen ýa-da gören zatlarymdan Allahyň halamaýan her bir sözünden we işinden, daşyndan we içinden Oňa toba edýärin. Eý Allah! Öňe goýan, yza galdyran, aç-açan eden we Seniň menden has gowy bilýän ähli zadym üçin Senden bagyşlanmak dileýärin. Öňe geçirýän hem Sen, yza goýýan hem Sen, Sen her zada gadyrsyň. Eý Allah! Toba edip, soňra ýene gaýdyp gelen her bir günäm üçin Senden bagyşlanmak dileýärin. Seniň kerim Zatyňy niýet edip, soňra içine Seniň razy bolmaýan zatlaryň garyşan işlerim üçin Senden bagyşlanmak dileýärin. Rugsat hasaplap, maňa şübheli görnen, emma Seniň ýanyňda haram bolan zatlardan nebsimiň meni çagyranlary üçin Senden bagyşlanmak dileýärin. Maňa beren nygmatlaryňdan haýsylary bilen Saňa günä etmäge güýç tapan bolsam, olar üçin Senden bagyşlanmak dileýärin. Senden başga hiç kimiň bilmeýän, Senden başga hiç kimiň halas edip bilmeýän, diňe Seniň hilmiň sygdyrýan we diňe Seniň epuwyň halas edýän ähli günälerim üçin Senden bagyşlanmak dileýärin. Seniň ýanyňda haram bolsa-da bozan we jogap berjek her bir kasamym üçin Senden bagyşlanmak dileýärin. Eý gizlini we aýany bilýän, Özünden başga hudaý bolmadyk Zat! Eý Kerim! Eý Mennan! Eý Halim! Gijäniň garaňkysynda we gündiziň ýagtysynda, köpçülikde we ýalňyzlykda, sözde we işde eden her bir ýamanlygym üçin — men gizlänimde hem Sen maňa seredip, eden günämi görüp durkaň — Senden bagyşlanmak dileýärin. Senden başga hudaý ýokdur, Seni tesbih ederin, men hakykatdanam zalymlardan boldum. Gijäniň sagatlarynda we gündiziň uçlarynda maňa parz bolup, ýadymdan çykyp, gapyllyk ýa-da ýalňyşlyk bilen terk eden we jogap berjek her bir parzym üçin Senden bagyşlanmak dileýärin. Pygamberleriň serdary we iň soňkusy Seýidimiz Muhammediň (s.a.w.) sünnetlerinden ýadymdan çykyp, gapyllyk, ýalňyşlyk ýa-da ähmiýet bermän terk eden her bir sünnetim üçin Senden bagyşlanmak dileýärin. Eý Allah! Eý Allah! Senden başga hudaý ýokdur, Seni tesbih ederin, men hakykatdanam zalymlardan boldum. Eý älemleriň Rebbi! Senden başga hudaý ýokdur. Meniň Rebbim diňe Sensiň, Senden başga hudaý ýokdur, Sen ýeke-täksiň, şärigiň ýokdur. Eý älemleriň Rebbi, Seni tesbih ederin, Sen her zada gadyrsyň. Beýik we uly Allahyň kömegi bolmasa hiç bir güýç-kuwwat ýokdur. Allah Ümmi Pygamber Seýidimiz Muhammede, onuň maşgalasyna we ähli sahabalaryna salawat aýtsyn. Izzet eýesi bolan Rebbiň olaryň sypatlandyrýan zatlaryndan arassadyr. Ähli pygamberlere salam bolsun. Hamd älemleriň Rebbi Allaha mahsusdyr!",
+     "parts": [
+      {
+       "t": "x",
+       "lab": "Okadym"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
