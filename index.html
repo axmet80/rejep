@@ -9,6 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0f4a3c">
 <style>
+@font-face{font-family:"Shaikh Hamdullah Mushaf";src:url(https://evradimahmudiyye.com/assets/fonts/ShaikhHamdullahMushaf.ttf) format("truetype");font-display:swap}
 @font-face{font-family:"Scheherazade New";src:url(fonts/scheherazade-ar.woff2) format("woff2");font-weight:400 700;font-display:swap}
 /* VOICE  sessiz, arassa, okamaga amatly
    IDEA   doga kitapçasy we tesbih: tertip boýunça kartoçkalar, okaldy - ýitdi
@@ -48,8 +49,8 @@ main{padding:4px max(16px,env(safe-area-inset-right)) max(40px,env(safe-area-ins
 .hd h2{font-size:18px;line-height:1.3;margin:0;font-weight:700}
 .pill{flex:none;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--green2);white-space:nowrap}
 .note{font-size:14px;color:var(--mut);margin:6px 0 0}
-.ar{font-family:"Scheherazade New","Geeza Pro","Noto Naskh Arabic",serif;direction:rtl;text-align:right;line-height:2.05;margin:10px 0 4px;font-size:calc(28px*var(--z,1))}
-.ar span{display:block}
+.ar{font-family:"Shaikh Hamdullah Mushaf","Scheherazade New",serif;direction:rtl;unicode-bidi:plaintext;text-align:justify;text-align-last:center;line-height:2.05;margin:10px 0 4px;font-size:calc(24.8px*var(--z,1))}
+.ar span{display:inline}.ar span+span::before{content:" "}
 .ok{font-style:italic;margin:10px 0 4px;font-size:calc(17px*var(--z,1));line-height:1.6}
 body.okm .ar{display:none}body:not(.okm) .ok{display:none}
 .mn{font-size:calc(15px*var(--z,1));color:var(--mut);margin:6px 0 0;line-height:1.55}
@@ -73,7 +74,7 @@ body.okm .ar{display:none}body:not(.okm) .ok{display:none}
 .chk{width:100%;min-height:52px;border-radius:14px;border:0;background:var(--green2);color:#fff;font:700 16px -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;cursor:pointer;margin-top:10px}
 .chk.on{background:var(--gold);color:var(--goldink)}
 .sal{font-size:14px;background:var(--soft);border-radius:10px;padding:8px 10px;margin-top:10px}
-.sal .ar{font-size:calc(22px*var(--z,1));margin:2px 0}
+.sal .ar{font-size:calc(21px*var(--z,1));margin:2px 0}
 .empty{text-align:center;padding:28px 16px;font-weight:600;color:var(--green2)}
 .rem li{margin:6px 0}
 .foot{font-size:13px;color:var(--mut);margin-top:24px}
@@ -108,15 +109,15 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 <script>
 {
 /* ---------- maglumat ---------- */
-const SAL={ar:['اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى آلِ سَيِّدِنَا مُحَمَّدٍ'],ok:'Allahumme salli ala seýýidina Muhammedin we ala äli seýýidina Muhammed'};
+const SAL={ar:['اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ'],ok:'Allahumme salli ala seýýidina Muhammedin we ala äli seýýidina Muhammed'};
 const ITEMS=[
 {id:'giris',sec:'A0',t:'Rejep aýyna giriş dogasy',pill:'3 gezek',
- ar:['اَللّٰهُمَّ بَارِكْ لَنَا فِي رَجَبَ وَشَعْبَانَ','وَبَلِّغْنَا رَمَضَانَ'],
+ ar:['اَللّٰهُمَّ بَارِكْ لَنَا ف۪ي رَجَبَ وَشَعْبَانَ','وَبَلِّغْنَا رَمَضَانَ'],
  ok:'Allahumme bärik lenä fi Rejebe we Şagbane, we belligna Ramazan.',
  mn:'Eý Allah! Rejep we Şagban aýlarynda bize bereket ber we bizi Remezana ýetir.',
  parts:[{t:'c',n:3}]},
 {id:'aly',sec:'A1',t:'Hezreti Alynyň gije dogasy',pill:'1 gezek',note:'Agşam namazynyň tesbihatyndan soň.',
- ar:['اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَآلِهِ مَصَابِيحِ الْحِكْمَةِ','وَمَوَالِي النِّعْمَةِ وَمَعَادِنِ الْعِصْمَةِ','وَاعْصِمْنِي بِهِمْ مِنْ كُلِّ سُوءٍ','وَلَا تَأْخُذْنِي عَلٰى غِرَّةٍ وَلَا عَلٰى غَفْلَةٍ','وَلَا تَجْعَلْ عَوَاقِبَ أَمْرِي حَسْرَةً وَنَدَامَةً وَارْضَ عَنِّي','فَإِنَّ مَغْفِرَتَكَ لِلظَّالِمِينَ وَأَنَا مِنَ الظَّالِمِينَ','اَللّٰهُمَّ اغْفِرْ لِي مَا لَا يَضُرُّكَ وَأَعْطِنِي مَا لَا يَنْفَعُكَ','فَإِنَّكَ الْوَاسِعَةُ رَحْمَتُهُ الْبَدِيعَةُ حِكْمَتُهُ','فَأَعْطِنِي السَّعَةَ وَالدَّعَةَ وَالْأَمْنَ وَالصِّحَّةَ','وَالشُّكْرَ وَالْمُعَافَاةَ وَالتَّقْوٰى وَالصَّبْرَ','وَالصِّدْقَ عَلَيْكَ وَعَلٰى أَوْلِيَائِكَ','وَأَعْطِنِي الْيُسْرَ مَعَ الْعُسْرِ','وَاعْمُمْ بِذٰلِكَ أَهْلِي وَوَلَدِي وَإِخْوَانِي فِيكَ','وَمَنْ وَلَدَنِي مِنَ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ','وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ ۞ آمِينَ'],
+ ar:['اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَاٰلِهِ مَصَاب۪يحِ الْحِكْمَةِ','وَمَوَالِي النِّعْمَةِ وَمَعَادِنِ الْعِصْمَةِ','وَاعْصِمْن۪ي بِهِمْ مِنْ كُلِّ سُوءٍ','وَلَا تَأْخُذْن۪ي عَلٰى غِرَّةٍ وَلَا عَلٰى غَفْلَةٍ','وَلَا تَجْعَلْ عَوَاقِبَ أَمْر۪ي حَسْرَةً وَنَدَامَةً وَارْضَ عَنّ۪ي','فَإِنَّ مَغْفِرَتَكَ لِلظَّالِم۪ينَ وَأَنَا مِنَ الظَّالِم۪ينَ','اَللّٰهُمَّ اغْفِرْ ل۪ي مَا لَا يَضُرُّكَ وَأَعْطِن۪ي مَا لَا يَنْفَعُكَ','فَإِنَّكَ الْوَاسِعَةُ رَحْمَتُهُ الْبَد۪يعَةُ حِكْمَتُهُ','فَأَعْطِنِي السَّعَةَ وَالدَّعَةَ وَالْأَمْنَ وَالصِّحَّةَ','وَالشُّكْرَ وَالْمُعَافَاةَ وَالتَّقْوٰى وَالصَّبْرَ','وَالصِّدْقَ عَلَيْكَ وَعَلٰى أَوْلِيَائِكَ','وَأَعْطِنِي الْيُسْرَ مَعَ الْعُسْرِ','وَاعْمُمْ بِذٰلِكَ أَهْل۪ي وَوَلَد۪ي وَإِخْوَان۪ي ف۪يكَ','وَمَنْ وَلَدَن۪ي مِنَ الْمُسْلِم۪ينَ وَالْمُسْلِمَاتِ','وَالْمُؤْمِن۪ينَ وَالْمُؤْمِنَاتِ ۞ اٰم۪ينَ'],
  ok:'Allahumme salli ala seýýidina Muhammedin we älihi mesabihil-hikmeti we mewalin-nygmeti we megadinil-ismeti, wagsimni bihim min kulli suin, we la tehuzni ala girretin we la ala gafletin, we la tejgal awakibe emri hasraten we nedameten werda anni. Fe inne magfirateke liz-zalimine we ene minez-zalimin. Allahummagfir li ma la ýadurruke we agtini ma la ýenfeguke, fe innekel-wasigatu rahmetuhul-bedigatu hikmetuhu, fe agtinis-segate wed-degate wel-emne wes-syhhate weş-şukra wel-mugafate wet-takwa wes-sabra wes-sydka aleýke we ala ewliýaike, we agtinil-ýusra megal-usri, wagmum bi zälike ehli we weledi we ihwani fike we men weledeni minel-muslimine wel-muslimati wel-muminine wel-muminat. Amin.',
  mn:'Eý Allah! Hikmet çyralary, nygmat eýeleri we günäden goraglylyk käni bolan Seýidimiz Muhammede we onuň maşgalasyna salawat aýt. Olaryň hormatyna meni her hili ýamanlykdan gora. Meni gapyllykda tutma, işlerimiň soňuny ökünç etme, menden razy bol. Seniň bagyşlamagyň zulum edenler üçindir, men hem olardandyryn. Eý Allah! Saňa zyýan bermeýän zady (günälerimi) bagyşla, Saňa peýda bermeýän zady (sogaby) maňa ber. Sen rahmeti giň, hikmeti täsin Allahsyň. Maňa giňlik, rahatlyk, howpsuzlyk, saglyk, şükür, afyýet, takwa, sabyr, Saňa we dostlaryňa dogruçyllyk ber. Kynçylyk bilen bile aňsatlyk ber. Muny maşgalama, çagalaryma, Seniň ýoluňdaky doganlaryma, meni dogranlara we ähli musulman we mömin erkeklere we aýallara ýetir. Amin!',
  parts:[{t:'x',lab:'Okadym'}]},
@@ -124,7 +125,7 @@ const ITEMS=[
  rk:[['Her rekagatda',[['Fatiha',1],['Yhlas',3]]]],
  parts:[{t:'b',n:10,step:2,lab:'Her salamdan soň basyň'}]},
 {id:'geylani',sec:'A1',t:'Abdulkadir Geýlany dogasy',pill:'1 gezek',note:'20 rekagatdan soň. Öňünden we soňundan salawat aýdylýar.',sal:true,
- ar:['إِلٰهِي تَعَرَّضَ لَكَ فِي هٰذِهِ اللَّيْلَةِ الْمُتَعَرِّضُونَ','وَقَصَدَكَ الْقَاصِدُونَ','وَأَمَّلَ فَضْلَكَ وَمَعْرُوفَكَ الطَّالِبُونَ','وَلَكَ فِي هٰذِهِ اللَّيْلَةِ نَفَحَاتٌ وَجَوَائِزُ وَعَطَايَا وَمَوَاهِبُ','تَمُنُّ بِهَا عَلٰى مَنْ تَشَاءُ مِنْ عِبَادِكَ','وَتَمْنَعُهَا مِمَّنْ لَمْ تَسْبِقْ لَهُ الْعِنَايَةُ مِنْكَ','وَهَا أَنَا عَبْدُكَ الْفَقِيرُ إِلَيْكَ الْمُؤَمِّلُ فَضْلَكَ وَمَعْرُوفَكَ','فَإِنْ كُنْتَ يَا مَوْلَايَ تَفَضَّلْتَ فِي هٰذِهِ اللَّيْلَةِ عَلٰى أَحَدٍ مِنْ خَلْقِكَ','وَجُدْتَ عَلَيْهِ بِعَائِدَةٍ مِنْ عَطْفِكَ','فَصَلِّ عَلٰى مُحَمَّدٍ وَآلِهِ','وَجُدْ عَلَيَّ بِطَوْلِكَ وَمَعْرُوفِكَ يَا رَبَّ الْعَالَمِينَ ۞ آمِينَ'],
+ ar:['إِلٰه۪ي تَعَرَّضَ لَكَ ف۪ي هٰذِهِ اللَّيْلَةِ الْمُتَعَرِّضُونَ','وَقَصَدَكَ الْقَاصِدُونَ','وَأَمَّلَ فَضْلَكَ وَمَعْرُوفَكَ الطَّالِبُونَ','وَلَكَ ف۪ي هٰذِهِ اللَّيْلَةِ نَفَحَاتٌ وَجَوَائِزُ وَعَطَايَا وَمَوَاهِبُ','تَمُنُّ بِهَا عَلٰى مَنْ تَشَاءُ مِنْ عِبَادِكَ','وَتَمْنَعُهَا مِمَّنْ لَمْ تَسْبِقْ لَهُ الْعِنَايَةُ مِنْكَ','وَهَا أَنَا عَبْدُكَ الْفَق۪يرُ إِلَيْكَ الْمُؤَمِّلُ فَضْلَكَ وَمَعْرُوفَكَ','فَإِنْ كُنْتَ يَا مَوْلَايَ تَفَضَّلْتَ ف۪ي هٰذِهِ اللَّيْلَةِ عَلٰى أَحَدٍ مِنْ خَلْقِكَ','وَجُدْتَ عَلَيْهِ بِعَائِدَةٍ مِنْ عَطْفِكَ','فَصَلِّ عَلٰى مُحَمَّدٍ وَاٰلِهِ','وَجُدْ عَلَيَّ بِطَوْلِكَ وَمَعْرُوفِكَ يَا رَبَّ الْعَالَم۪ينَ ۞ اٰم۪ينَ'],
  ok:'Ilähi, tearrada leke fi häzihil-leýletil-mutearridun, we kasadekel-kasidun, we emmele fadleke we magrufeket-talibun. We leke fi häzihil-leýleti nefehatun we jewaizu we ataýa we mewahibu, temunnu biha ala men teşaü min ibadike, we temnaguha mimmen lem tesbik lehul-inaýetu minke. We hä ene abdukel-fakiru ileýke, el-muemmilu fadleke we magrufeke. Fe in kunte ýä mewlaýe tefaddalte fi häzihil-leýleti ala ehadin min halkike, we judte aleýhi bi aidetin min atfike, fe salli ala Muhammedin we älihi, we jud aleýýe bi tawlike we magrufike, ýä Rabbel-älemin. Amin.',
  mn:'Eý Ilähim! Bu gije Saňa ýüzlenýänler ýüzlendi, Seni gözleýänler gözledi, Seniň merhemetiňe we ýagşylygyňa umyt baglaýanlar umyt bagladylar. Bu gijede Seniň rehmet şemallaryň, sowgatlaryň, bagyşlaryň we peşgeşleriň bar: olary bendeleriňden isleýäniňe berýärsiň, Seniň iltifatyň ýetmedik kişilerden bolsa saklaýarsyň. Ine, men Saňa mätäç, merhemetiňe we ýagşylygyňa umyt baglan guluň. Eý Mewlam! Eger bu gije ýaradanlaryňdan birine merhemet etjek bolsaň we rehmetiň bilen sahylyk etjek bolsaň, Muhammede we onuň maşgalasyna salawat aýt we baýlygyň we ýagşylygyň bilen maňa-da sahylyk et, eý älemleriň Rebbi! Amin!',
  parts:[{t:'x',lab:'Okadym'}]},
@@ -143,7 +144,7 @@ const ITEMS=[
  rk:[['Her rekagatda',[['Fatiha',1],['Yhlas',3],['Kafirun',3]]]],
  parts:[{t:'b',n:5,step:2,lab:'Her salamdan soň basyň'},
   {t:'x',lab:'Dogany okadym',head:'Soňky salamdan soň eller galdyrylyp okalýar, soňra eller ýüze sylynýar:',
-   ar:['لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ','لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ','وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ','وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيرٌ','اَللّٰهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ','وَلَا مُعْطِيَ لِمَا مَنَعْتَ','وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ'],
+   ar:['لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ','لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْي۪ي وَيُم۪يتُ','وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ','وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ','اَللّٰهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ','وَلَا مُعْطِيَ لِمَا مَنَعْتَ','وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ'],
    ok:'La ilähe illallahu wahdehu la şerike leh, lehul-mulku we lehul-hamdu, ýuhýi we ýumitu, we huwe haýýun la ýemutu, bi ýedihil-haýru, we huwe ala kulli şeýin kadir. Allahumme la manige lima agtaýte, we la mugtiýe lima menagte, we la ýenfegu zel-jeddi minkel-jedd.',
    mn:'Allahdan başga hudaý ýokdur, Ol ýeke-täkdir, şärigi ýokdur. Mülk Onuňkydyr, hamd Oňadyr. Ol direldýär we öldürýär, Özi bolsa hemişe diridir, ölmeýär. Ähli ýagşylyk Onuň elindedir, Ol her zada gadyrdyr. Eý Allah! Seniň berýäniňe päsgel berjek ýok, saklanyňy berjek ýok. Baýlyk eýesine baýlygy Seniň öňüňde peýda bermez.'}]},
 {id:'n25',sec:'Y',t:'4 rekagat · Irzau-l-Husum',pill:'1 salam',note:'Gul hakly adamlaryň kyýamatda razy edilmegi üçin. Dört rekagat bir salam bilen.',
@@ -155,7 +156,7 @@ const SECS={A0:['Agşamdan öň','tA',' çenli'],A1:['Agşam namazyndan soň','t
 const DEC=[
  {ar:'سُبْحَانَ الْحَيِّ الْقَيُّومِ',ok:'Subhanel-Haýýil-Kaýýum',mn:'Diri we hemme zady dolandyryjy Allahy tesbih ederin.'},
  {ar:'سُبْحَانَ اللّٰهِ الْأَحَدِ الصَّمَدِ',ok:'Subhanallahil-Ehadis-Samed',mn:'Ýeke-täk we hiç zada mätäç däl Allahy tesbih ederin.'},
- {ar:'سُبْحَانَ اللّٰهِ الرَّؤُوفِ الْغَفُورِ الرَّحِيمِ',ok:'Subhanallahir-Raufil-Gafurir-Rahim',mn:'Mähirli, bagyşlaýjy we rehimli Allahy tesbih ederin.'}];
+ {ar:'سُبْحَانَ اللّٰهِ الرَّؤُوفِ الْغَفُورِ الرَّح۪يمِ',ok:'Subhanallahir-Raufil-Gafurir-Rahim',mn:'Mähirli, bagyşlaýjy we rehimli Allahy tesbih ederin.'}];
 
 /* ---------- ýatda saklamak ---------- */
 const KEY='rejep1448-gije1',KG='rejep1448-gun';
