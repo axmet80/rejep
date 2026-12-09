@@ -87,7 +87,8 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 <body>
 <header class="top"><div class="in">
   <h1>Rejebiň 1-nji gijesi</h1>
-  <p class="sub">Çarşenbe, 9-njy dekabr · Aşgabat · Agşam <b id="tA">17:47</b> · Ýassy <b id="tY">19:16</b></p>
+  <p class="sub">Çarşenbe, 9-njy dekabr agşamy · Aşgabat</p>
+  <p class="sub" style="font-style:italic">💡 Yslam güni agşamda başlaýar: gijäniň ybadatlary öňki günüň agşamynda okalýar.</p>
   <button class="prog" id="prog" aria-expanded="false"><span class="tr"><i id="pbar"></i></span><span id="ptxt">0 / 9 okaldy</span><span aria-hidden="true">›</span></button>
   <div class="done" id="done" hidden></div>
 </div></header>
@@ -105,7 +106,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 <main><div class="in">
   <div id="W"></div>
   <div id="G" hidden></div>
-  <p class="foot">Wagtlar Aşgabat üçin hasaplandy, metjidiň senenamasyndan 1–3 minut tapawutly bolup biler. Tekstler: Evrâd-ı Mahmûdiyye, «Recep Ayı Mecmûası». Bellikler diňe şu telefonda saklanýar.</p>
+  <p class="foot">Tekstler: Evrâd-ı Mahmûdiyye, «Recep Ayı Mecmûası». Bellikler diňe şu telefonda saklanýar.</p>
 </div></main>
 
 <script>
@@ -180,7 +181,7 @@ function times(y,m,d){const J=jd(y,m,d)-LON/360;
  const adj=h=>h+TZ-LON/15;return{mag:adj(at(.833,.75)),isha:adj(at(17,.75))}}
 const hm=h=>{const m=Math.round(h*60);return String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
 const T=times(2026,12,9);
-document.getElementById('tA').textContent=hm(T.mag);document.getElementById('tY').textContent=hm(T.isha);
+
 
 /* ---------- çyzmak ---------- */
 const W=document.getElementById('W'),GD=document.getElementById('G'),DONE=document.getElementById('done');
@@ -205,7 +206,7 @@ function cardH(it){
 }
 function render(){
  let h='',last='';
- ITEMS.forEach(it=>{if(st(it.id).d)return;if(it.sec!==last){const s=SECS[it.sec];h+='<div class="sec'+(it.sec==='Y'?' big':'')+'">'+s[0]+'<span>'+hm(s[1]==='tA'?T.mag:T.isha)+s[2]+'</span></div>';last=it.sec}h+=cardH(it)});
+ ITEMS.forEach(it=>{if(st(it.id).d)return;if(it.sec!==last){const s=SECS[it.sec];h+='<div class="sec'+(it.sec==='Y'?' big':'')+'">'+s[0]+'</div>';last=it.sec}h+=cardH(it)});
  W.innerHTML=h||'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>';
  const dn=ITEMS.filter(i=>st(i.id).d);
  document.getElementById('ptxt').textContent=dn.length+' / '+ITEMS.length+' okaldy';
