@@ -206,7 +206,7 @@ function cardH(it){
 }
 function render(){
  let h='',last='';
- ITEMS.forEach(it=>{if(st(it.id).d)return;if(it.sec!==last){const s=SECS[it.sec];h+='<div class="sec'+(it.sec==='Y'?' big':'')+'">'+s[0]+'</div>';last=it.sec}h+=cardH(it)});
+ ITEMS.forEach(it=>{if(st(it.id).d)return;if(it.sec!==last){const s=SECS[it.sec];h+='<div class="sec'+(it.sec==='Y'||it.sec==='A1'?' big':'')+'">'+s[0]+'</div>';last=it.sec}h+=cardH(it)});
  W.innerHTML=h||'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>';
  const dn=ITEMS.filter(i=>st(i.id).d);
  document.getElementById('ptxt').textContent=dn.length+' / '+ITEMS.length+' okaldy';
