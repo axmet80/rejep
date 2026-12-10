@@ -439,6 +439,8 @@ async function toggleWake(b){
   lock.addEventListener('release',()=>{b.classList.remove('on');lock=null});
  }catch(x){b.textContent='Ekran açyk ✗'}
 }
+/* 3 sagatdan köp arakesmeden soň sahypa täzelenýär (täze nusga gelsin) */
+let HID=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)HID=Date.now();else if(HID&&Date.now()-HID>3*3600e3&&navigator.onLine!==false)location.reload()});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&$('wake').classList.contains('on')&&!lock)toggleWake($('wake'))});
 try{if(localStorage.getItem('rejep-mode')==='ok'){document.body.classList.add('okm');$('mode').textContent='Arapça'}const z=localStorage.getItem('rejep-z');if(z)document.body.style.setProperty('--z',z)}catch(x){}
 
