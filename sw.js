@@ -1,5 +1,5 @@
 // Rejep sahypasy: internet ýok wagty hem açylmagy üçin
-const C='rejep-v8';
+const C='rejep-v9';
 const FILES=['./','./index.html','./fonts/scheherazade-ar.woff2','./manifest.json','./days.json','https://evradimahmudiyye.com/assets/fonts/ShaikhHamdullahMushaf.ttf'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});
