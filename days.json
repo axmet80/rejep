@@ -29,7 +29,67 @@
    ],
    "reminders": [
     "Ertir namazyndan soň — Ýasin süresi 1 gezek"
-   ]
+   ],
+   "wird": {
+    "t": "Her günüň wirdi",
+    "note": "Rejep aýynyň her güni we gijesi okalýar, şu tertip bilen.",
+    "src": "el-Hârzemî, el-Câmi‘u’l-behiyy, s. 392 (cubbeliahmethoca.com.tr)",
+    "parts": [
+     {
+      "t": "s",
+      "lab": "Her biri 1 gezek",
+      "items": [
+       "Fatiha süresi",
+       "Aýatul-Kürsi",
+       "Kafirun süresi",
+       "Yhlas süresi",
+       "Felak süresi",
+       "Nas süresi"
+      ]
+     },
+     {
+      "t": "x",
+      "head": "Soňra 1 gezek",
+      "lab": "Okadym",
+      "ar": [
+       "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ."
+      ],
+      "ok": "Subhanallahi wel-hamdu lillahi we la ilahe illallahu wallahu ekber, we la hawle we la kuwwete illa billahil-aliýýil-azym.",
+      "mn": "Allah ähli kemçiliklerden päkdir, hamd Allaha mahsusdyr, Allahdan başga ilah ýokdur, Allah iň beýikdir. Güýç-kuwwat diňe Beýik we Uly Allahdandyr."
+     },
+     {
+      "t": "x",
+      "head": "Soňra 1 gezek salawat",
+      "lab": "Okadym",
+      "ar": [
+       "اللَّهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ، وَعَلٰى كُلِّ مَلَكٍ مُقَرَّبٍ وَنَبِيٍّ مُرْسَلٍ."
+      ],
+      "ok": "Allahumme salli ala Muhammedin we ala äli Muhammed, we ala kulli melekin mukarrabin we nebiýýin mursel.",
+      "mn": "Eý Allah! Muhammede we Muhammediň maşgalasyna, ähli ýakyn perişdelere we iberilen pygamberlere salawat aýt."
+     },
+     {
+      "t": "b",
+      "n": 3,
+      "head": "Soňra 3 gezek",
+      "lab": "",
+      "ar": [
+       "اللَّهُمَّ اغْفِرْ لِلْمُؤْمِنٖينَ وَالْمُؤْمِنَاتِ."
+      ],
+      "ok": "Allahummagfir lil-muminine wel-muminat.",
+      "mn": "Eý Allah! Erkek we aýal möminleri bagyşla."
+     },
+     {
+      "t": "c",
+      "n": 400,
+      "head": "Soňra 400 gezek",
+      "ar": [
+       "أَسْتَغْفِرُ اللّٰهَ."
+      ],
+      "ok": "Estagfirullah.",
+      "mn": "Allahym bagyşla meni."
+     }
+    ]
+   }
   }
  },
  "nights": [
@@ -49,7 +109,11 @@
      "label": "Agşamdan öň",
      "w": "Agşamdan öň",
      "p": "Rejep aýyna giriş dogasy",
-     "at": "Agşam"
+     "at": "Agşam",
+     "win": [
+      null,
+      "Agşam"
+     ]
     },
     {
      "k": "A1",
@@ -57,7 +121,11 @@
      "big": true,
      "w": "Agşamdan soň",
      "p": "Aly dogasy · 20 rekagat · Geýlany dogasy · 2 rekagat",
-     "at": "Agşam"
+     "at": "Agşam",
+     "win": [
+      "Agşam",
+      "Ýassy"
+     ]
     },
     {
      "k": "Y",
@@ -65,7 +133,11 @@
      "big": true,
      "w": "Ýassydan soň",
      "p": "2 + 10 + 10 + 4 rekagat",
-     "at": "Ýassy"
+     "at": "Ýassy",
+     "win": [
+      "Ýassy",
+      "Ertir+"
+     ]
     }
    ],
    "items": [
@@ -489,14 +561,22 @@
      "k": "D",
      "label": "Gündiz · 10 dekabr (1 Rejep, penşenbe)",
      "w": "Gündiz",
-     "p": "Penşenbe orazasy"
+     "p": "Penşenbe orazasy",
+     "win": [
+      "Ertir",
+      "Agşam"
+     ]
     },
     {
      "k": "I",
      "label": "Agşam · iftar wagty",
      "w": "Iftar",
      "p": "Iftar dogasy",
-     "at": "Agşam"
+     "at": "Agşam",
+     "win": [
+      "Agşam",
+      "Agşam"
+     ]
     },
     {
      "k": "A1",
@@ -504,14 +584,22 @@
      "big": true,
      "w": "Agşamdan soň",
      "p": "2 rekagat · Regaib 12 rekagat",
-     "at": "Agşam"
+     "at": "Agşam",
+     "win": [
+      "Agşam",
+      "Ýassy"
+     ]
     },
     {
      "k": "G",
      "label": "Gije dowamynda",
      "big": true,
      "w": "Gije",
-     "p": "Gorag istigfary"
+     "p": "Gorag istigfary",
+     "win": [
+      "Ýassy",
+      "Ertir+"
+     ]
     }
    ],
    "items": [
@@ -622,7 +710,11 @@
        "n": 1,
        "lab": "Salamdan soň basyň"
       }
-     ]
+     ],
+     "faz": {
+      "t": "Her rekagat üçin altmyş ýyllyk ybadatyň sogaby ýazylar we ýetmiş müň perişde gelýän ýyla çenli oňa istigfar eder.",
+      "src": "№27"
+     }
     },
     {
      "id": "regaib",
@@ -717,7 +809,11 @@
        "ok": "Bismillahir-Rahmanir-Rahim. Allahumme inni salleýtu häzihis-salätelleti emertehä abdeke we rasuleke we hirateke min halkyk, şefigal-ummeti we kaşifel-gummeti sallallahu aleýhi we sellem. We in kuntu mukassyran fi ikameti hakaikyha gafilen an takwimi şeraitiha kemä tuhibbu we terda, we men ýestetigu min ibadike en ýagbudeke we ýutigake kemä ýenbagi lek?! Fe izagteraftu bi taksiri we killeti juhdi we ekrartu bi dagfi we agzi, fe la tahrimni jezae tasdiki rasulike we sewäbe husnir-ragbeti we sydkyn-niýýeti fi sunneti nebiýýike aleýhis-salätu wes-selam, li enneke zu fadlin we magfiratin ala ibadike, we sallallahu tegala ala haýri halkyhi Muhammedin we älihi we ashabihi ejmagin. Amin.",
        "mn": "Rahman we Rahim Allahyň ady bilen. Eý Allah! Men Seniň guluň, Resulyň, ýaradanlaryňdan saýlanyň, ümmetiň şepagatçysy we ähli kynçylyklary aýryjy Resulullaha (s.a.w.) buýran bu namazyňy okadym. Gerçi bu namazyň hakykatlaryny berjaý etmekde kemçilik goýdum, Seniň söýýän we razy bolýan görnüşiňde şertlerini ýerine ýetirmekden gapyl galdym. Hawa, Seniň bendeleriňden kim Saňa mynasyp görnüşde ybadat we tagat edip bilsin?! Men kemçiligimi we tagallamyň azdygyny boýun aldym, ejizligimi we gowşaklygymy ykrar etdim; şonuň üçin meni Resulyňy tassyklamagymyň sylagyndan, gowy höwesimiň we Pygamberiň (s.a.w.) sünnetine bolan dogry niýetimiň sogabyndan mahrum etme. Şübhesiz, Sen bendeleriňe uly merhemet we bagyşlama eýesisiň. Allah ýaradylanlaryň iň haýyrlysy Muhammede, onuň maşgalasyna we ähli sahabalaryna salawat aýtsyn. Amin!"
       }
-     ]
+     ],
+     "faz": {
+      "t": "Günäleri deňiz köpügi we gum dänesi ýaly köp bolsa-da, Allah hemmesini bagyşlar.",
+      "src": "№28"
+     }
     },
     {
      "id": "istigfar16",
