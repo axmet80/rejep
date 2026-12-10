@@ -78,6 +78,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .bar .in{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;padding:8px max(14px,env(safe-area-inset-right)) 8px max(14px,env(safe-area-inset-left))}
 .b{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px var(--sys);cursor:pointer}
 .b.on{background:var(--green2);border-color:var(--green2);color:#fff}
+#tabW,#tabG{flex:1 1 40%}
 
 /* ---- kartoçkalar ---- */
 main{padding:4px max(14px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
@@ -124,7 +125,13 @@ body.okm .ar{display:none}body:not(.okm) .ok{display:none}
 .days i.half{background:linear-gradient(90deg,var(--gold) 50%,transparent 50%);color:var(--ink)}
 .days i.now{outline:2px solid var(--green2);outline-offset:1px;color:var(--ink);font-weight:700}
 .dcap{font:12px var(--sys);color:var(--mut);text-align:center;margin:6px 0 0}
-.rem{margin:12px 0 0;padding:8px 12px;border-left:2px solid var(--gold);font-size:15px;font-style:italic}
+.rem{margin:6px 0;padding:4px 0 4px 12px;border-left:2px solid var(--gold);font-size:16px}
+.ar{cursor:zoom-in}
+.fs{position:fixed;inset:0;z-index:50;background:var(--card);overflow-y:auto;padding:max(56px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+.fs .ar{border:0;padding:0;margin:0 auto;max-width:760px;font-size:calc(38px*var(--z,1));line-height:2.2;cursor:zoom-out}
+.fs .ok{display:block;margin:0 auto;max-width:760px;font-size:calc(26px*var(--z,1));cursor:zoom-out}
+.fsx{position:fixed;top:max(10px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));width:44px;height:44px;border-radius:999px;border:1px solid var(--gold);background:var(--card);color:var(--ink);font-size:20px}
+body.fso{overflow:hidden}
 .empty{text-align:center;padding:28px 16px;font-weight:600;color:var(--green2)}
 .foot{font-size:13px;color:var(--mut);margin-top:24px}
 @media (prefers-reduced-motion:reduce){.cd,.prog .tr i{transition:none}}
@@ -147,6 +154,8 @@ body.okm .ar{display:none}body:not(.okm) .ok{display:none}
 </div></header>
 
 <div class="bar"><div class="in">
+  <button class="b on" id="tabW">Wagtlar</button>
+  <button class="b" id="tabG">Gün dowamynda</button>
   <button class="b" id="mode">Okalyşy</button>
   <button class="b" id="zm" aria-label="Harpy kiçelt">A−</button>
   <button class="b" id="zp" aria-label="Harpy ulalt">A+</button>
@@ -155,8 +164,10 @@ body.okm .ar{display:none}body:not(.okm) .ok{display:none}
 
 <main><div class="in">
   <div id="W"><div class="cd empty">Ýüklenýär…</div></div>
+  <div id="GD" hidden></div>
   <p class="foot">Tekstler: Evrâd-ı Mahmûdiyye, «Recep Ayı Mecmûası». Namaz wagtlary: «Namaz wagty» programmasy (Türkmenistanda tassyklanan). Bellikler diňe şu telefonda saklanýar.</p>
 </div></main>
+<div class="fs" id="fs" hidden role="dialog" aria-label="Uly tekst"><button class="fsx" id="fsx" aria-label="Ýap">✕</button><div id="fsc"></div></div>
 
 <script>
 {
@@ -223,12 +234,12 @@ function zikrH(){
  for(let d=1;d<=30;d++){const x=zv(iso(add(Z.first,d-1)));dots+='<i class="'+(x>=100?'ok':x>0?'half':'')+(d===Z.day?' now':'')+'">'+d+'</i>'}
  return '<article class="cd" id="c-zikr"><div class="hd"><h3>Günüň zikri</h3><span class="pill">100 gezek</span></div>'+
   '<p class="note">Rejebiň '+Z.z.from+'–'+Z.z.to+'-njy günleri · bu gün '+Z.day+'-nji gün</p>'+txt(Z.z)+
-  '<button class="cnt" id="gz">'+v+' <small>/ 100</small></button><div class="row"><button class="b" id="gm">−1</button><button class="b" id="g0">Nola</button></div>'+
+  '<button class="cnt'+(v>=100?' full':'')+'" id="gz">'+(v>=100?'✓ Okaldy · ':'')+v+' <small>/ 100</small></button><div class="row"><button class="b" id="gm">−1</button><button class="b" id="g0">Nola</button></div>'+
   '<div class="days" aria-label="Aýyň günleri">'+dots+'</div><p class="dcap">altyn — okaldy · ýarym — 100-e ýetmedi</p></article>';
 }
-function itemsOf(n){const l=n.items.slice();if(zikrInfo())l.unshift({id:'zikr',sec:'Z',t:'Günüň zikri ×100',parts:[]});return l}
+function itemsOf(n){return n.items.slice()}
 function secsOf(n){const s=n.secs.slice();if(zikrInfo())s.unshift({k:'Z',label:'Gün dowamynda',w:'Gün dowamynda',p:'Günüň zikri ×100'});return s}
-const isDone=it=>it.id==='zikr'?zv(zikrInfo().date)>=100:st(it.id).d;
+const isDone=it=>st(it.id).d;
 function times(){
  const n=night(),T=DATA.times,t=T&&T.ashgabat[n.eve];
  if(!t){$('times').innerHTML='';return}
@@ -249,8 +260,8 @@ function header(){
 function plan(){
  const n=night(),T=DATA.times&&DATA.times.ashgabat[n.eve],nm=DATA.times?DATA.times.names:[];
  const rows=secsOf(n).filter(s=>s.w).map(s=>{
-  const its=ITEMS.filter(i=>i.sec===s.k);if(!its.length)return '';
-  const ok=its.every(isDone),tm=s.at&&T?T[nm.indexOf(s.at)]:'';
+  const its=s.k==='Z'?[1]:ITEMS.filter(i=>i.sec===s.k);if(!its.length)return '';
+  const ok=s.k==='Z'?zv(zikrInfo().date)>=100:its.every(isDone),tm=s.at&&T?T[nm.indexOf(s.at)]:'';
   return '<button class="pr'+(ok?' ok':'')+'" data-go="'+s.k+'"><span class="w">'+esc(s.w)+(tm?'<b>'+tm+'</b>':'')+'</span><span class="t">'+esc(s.p||'')+'</span><span class="ck">'+(ok?'✓':'○')+'</span></button>';
  }).join('');
  $('plan').hidden=!rows;$('plan').innerHTML='<h2>'+esc(n.planTitle||'Plan')+'</h2>'+rows;
@@ -258,34 +269,43 @@ function plan(){
 function render(){
  const n=night(),secs=secsOf(n);ITEMS=itemsOf(n);let h='',last='';
  ITEMS.forEach(it=>{if(isDone(it))return;if(it.sec!==last){const s=secs.find(z=>z.k===it.sec)||{label:it.sec};h+='<div class="sec'+(s.big?' big':'')+'" id="s-'+s.k+'">'+esc(s.label)+'</div>';last=it.sec}h+=cardH(it)});
- const Z=zikrInfo();
- if(Z&&Z.m.reminders&&Z.m.reminders.length)h+='<div class="rem">'+Z.m.reminders.map(r=>'📌 '+esc(r)).join('<br>')+'</div>';
  W.innerHTML=h||'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>';
  const dn=ITEMS.filter(isDone);
  $('ptxt').textContent=dn.length+' / '+ITEMS.length+' okaldy';
  $('pbar').style.width=(dn.length/ITEMS.length*100)+'%';
  DONE.innerHTML=dn.length?dn.map(i=>'<div class="dr"><span>✓ '+esc(i.t)+'</span><button data-back="'+i.id+'">Gaýtar</button></div>').join(''):'<div class="dr"><span>Entek hiç zat okalmady.</span></div>';
- plan();
+ plan();renderG();
 }
+function renderG(){
+ const Z=zikrInfo(),m=DATA.months[night().hy+'-'+String(night().hm).padStart(2,'0')]||{};let h='';
+ if(Z)h+='<div class="sec">Günüň zikri</div>'+zikrH();
+ if(m.reminders&&m.reminders.length)h+='<div class="sec">Ýatlatmalar</div><div class="cd">'+m.reminders.map(r=>'<p class="rem">'+esc(r)+'</p>').join('')+'</div>';
+ $('GD').innerHTML=h||'<div class="cd empty">Bu gün üçin aýratyn zikr ýok.</div>';
+}
+function tab(w){W.hidden=!w;$('GD').hidden=w;$('tabW').classList.toggle('on',w);$('tabG').classList.toggle('on',!w)}
 function full(it){const s=st(it.id);const ok=(p,k)=>p.t==='x'?!!s.p[k]:(s.p[k]||0)>=p.n;return it.any?it.parts.some(ok):it.parts.every(ok)}
 function out(id,fn){const c=$('c-'+id);if(c)c.classList.add('out');setTimeout(fn,280)}
 function check(it){if(full(it))out(it.id,()=>{st(it.id).d=true;save();render()})}
 const byId=id=>night().items.find(i=>i.id===id);
-function show(i){NI=i;S=load(night().store);DONE.hidden=true;header();render()}
+function show(i){NI=i;S=load(night().store);DONE.hidden=true;tab(true);header();render()}
 function go(k){const a=$('s-'+k);if(!a)return;window.scrollTo(0,a.getBoundingClientRect().top+scrollY-60);const c=a.nextElementSibling;if(c&&c.classList.contains('cd')){c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),900)}}
 const vib=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(x){}};
 
 /* ---------- basyşlar ---------- */
+function fsClose(){$('fs').hidden=true;document.body.classList.remove('fso')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')fsClose()});
 document.addEventListener('click',e=>{
+ if(e.target.closest('#fs')){fsClose();return}
+ const t=e.target.closest('.ar,.ok');if(t&&!e.target.closest('button')){$('fsc').innerHTML='';$('fsc').appendChild(t.cloneNode(true));$('fs').hidden=false;$('fs').scrollTop=0;document.body.classList.add('fso');return}
  const b=e.target.closest('button');if(!b||!DATA)return;
- if(b.dataset.go){go(b.dataset.go);return}
+ if(b.dataset.go){if(b.dataset.go==='Z'){tab(false);window.scrollTo(0,$('GD').getBoundingClientRect().top+scrollY-60)}else{tab(true);go(b.dataset.go)}return}
  if(b.dataset.i){const it=byId(b.dataset.i),k=+b.dataset.k,p=it.parts[k],s=st(it.id);let v=s.p[k]||0;
   if(b.dataset.j!==undefined){const j=+b.dataset.j;v=(v===j+1)?j:j+1;s.p[k]=v;save();
    b.parentNode.querySelectorAll('.bead').forEach((x,q)=>x.classList.toggle('on',q<v));check(it);return}
   if(b.dataset.x){s.p[k]=s.p[k]?0:1;save();b.classList.toggle('on',!!s.p[k]);check(it);return}
   const c=+b.dataset.c;if(c===1){if(v<p.n)v++;vib(v>=p.n?60:8)}else if(c===-1)v=Math.max(0,v-1);else v=0;
   s.p[k]=v;save();const btn=b.closest('.part').querySelector('.cnt');btn.innerHTML=v+' <small>/ '+p.n+'</small>';btn.classList.toggle('full',v>=p.n);check(it);return}
- if(b.dataset.back){if(b.dataset.back==='zikr'){G[zikrInfo().date]=0}else{const s=st(b.dataset.back);s.d=false;s.p=[]}save();render();return}
+ if(b.dataset.back){const s=st(b.dataset.back);s.d=false;s.p=[];save();render();return}
  switch(b.id){
   case 'pv':if(NI>0)show(NI-1);break;
   case 'nx':if(NI<DATA.nights.length-1)show(NI+1);break;
@@ -295,9 +315,9 @@ document.addEventListener('click',e=>{
   case 'wake':toggleWake(b);break;
   case 'gz':case 'gm':case 'g0':{const k=zikrInfo().date;let v=zv(k);
    if(b.id==='gz'){if(v<100)v++;vib(v>=100?60:8)}else if(b.id==='gm')v=Math.max(0,v-1);else v=0;
-   G[k]=v;save();$('gz').innerHTML=v+' <small>/ 100</small>';
-   const now=document.querySelector('#c-zikr .days i.now');if(now)now.className=(v>=100?'ok':v>0?'half':'')+' now';
-   if(v>=100)out('zikr',render);break}
+   G[k]=v;save();renderG();plan();break}
+  case 'tabW':tab(true);break;
+  case 'tabG':tab(false);break;
  }
 });
 let lock=null;
