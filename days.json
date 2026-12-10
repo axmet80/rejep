@@ -846,6 +846,91 @@
    ],
    "about": "Rejebiň ilkinji anna gijesi. Penşenbe oraza tutup, bu gije 12 rekagat okan kişiniň günäleri bagyşlanýar.",
    "planTitle": "Günüň plany"
+  },
+  {
+   "key": "1448-07-03",
+   "eve": "2026-12-11",
+   "hy": 1448,
+   "hm": 7,
+   "hd": 3,
+   "title": "Rejebiň ilkinji annasy",
+   "short": "Ilkinji anna",
+   "store": "rejep1448-gije3",
+   "planTitle": "Günüň plany",
+   "secs": [
+    {
+     "k": "D",
+     "label": "Gündiz · 11 dekabr (2 Rejep, anna)",
+     "w": "Gündiz",
+     "p": "Anna güni 4 rekagat",
+     "win": [
+      "Öýle",
+      "Ikindi"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "anna4",
+     "sec": "D",
+     "t": "4 rekagat · Rejebiň ilkinji anna güni",
+     "pill": "1 salam",
+     "faz": {
+      "t": "Seýid Muhammed en-Nazilliniň (rahimehullah) beýanyna görä.",
+      "src": "№30"
+     },
+     "note": "Öýle bilen ikindiniň arasynda. Dört rekagat bir salam bilen, ikindiniň sünneti ýaly: 2-nji rekagatdan soň oturyp Ettehiýýatu, Allahumme salli we Allahumme barik okalýar; 3-nji rekagata turanda Subhaneke bilen başlanýar.",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Aýatul-Kürsi",
+         7
+        ],
+        [
+         "Yhlas",
+         5
+        ],
+        [
+         "Felak",
+         5
+        ],
+        [
+         "Nas",
+         5
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 1,
+       "lab": "Salamdan soň basyň"
+      },
+      {
+       "t": "c",
+       "n": 25,
+       "head": "Salam berenden soň 25 gezek",
+       "ok": "La hawle we la kuwwete illa billahil-aliýýil-azymil-kebiril-muteal.",
+       "mn": "Güýç-kuwwat diňe Beýik, Uly, Iň Uly we Iň Ýokary Allahdandyr."
+      },
+      {
+       "t": "c",
+       "n": 10,
+       "head": "Soňunda 10 gezek toba we istigfar",
+       "ok": "Estagfirullahe we etubu ileýh.",
+       "mn": "Allahdan bagyşlanmak dileýärin we Oňa toba edýärin."
+      }
+     ]
+    }
+   ],
+   "special": true
   }
  ],
  "times": {
