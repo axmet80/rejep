@@ -150,6 +150,7 @@ body.fso{overflow:hidden}
 .src{font:11.5px var(--sys);color:var(--mut);margin:8px 0 0;text-align:center}
 body:not(.okm) .ok.ok1{display:block}
 .sp{color:var(--gold);font-weight:400}
+.ykh{margin:6px 0 0;font-size:.82em;color:var(--mut);font-style:italic}
 .empty{text-align:center;padding:28px 16px;font-weight:600;color:var(--green2)}
 .foot{font-size:13px;color:var(--mut);margin-top:24px}
 @media (prefers-reduced-motion:reduce){.cd,.prog .tr i{transition:none}}
@@ -166,7 +167,7 @@ body:not(.okm) .ok.ok1{display:block}
   <p class="about" id="about" hidden></p>
   <div class="plan" id="plan" hidden></div>
   <div id="times"></div>
-  <p class="hint">💡 Yslam güni agşamda başlaýar: gijäniň ybadatlary öňki günüň agşamynda okalýar.</p>
+  <p class="hint" id="hint">💡 Yslam güni agşamda başlaýar: gijäniň ybadatlary öňki günüň agşamynda okalýar.</p>
   <button class="prog" id="prog" aria-expanded="false"><span class="tr"><i id="pbar"></i></span><span id="ptxt"></span><span aria-hidden="true">›</span></button>
   <div class="done" id="done" hidden></div>
 </div></header>
@@ -253,6 +254,7 @@ function cardH(it){
  if(it.faz)h+='<p class="faz">'+esc(it.faz.t)+' <small>(Evrâd-ı Mahmûdiyye, '+esc(it.faz.src)+')</small></p>';
  if(it.note)h+='<p class="note">'+esc(it.note)+'</p>';
  if(it.rk)h+=it.rk.map(([l,s])=>'<div class="rk"><b>'+esc(l)+'</b><div class="su">'+s.map(([n,c])=>'<span>'+esc(n)+' <i>×'+c+'</i></span>').join('')+'</div></div>').join('');
+ if(it.rk)h+='<p class="ykh">Bilmeýän süräňiziň ýerine Yhlas süresini okaň.</p>';
  if(it.sal)h+='<div class="sal"><b>Salawat (öňünden we soňundan):</b>'+txt(it.sal)+'</div>';
  h+=txt(it);
  (it.info||[]).forEach(b=>{h+=box(b)});
@@ -316,6 +318,7 @@ function header(){
  $('pvl').innerHTML=p?lb(p):'';
  $('nxl').innerHTML=x?lb(x):'';
  $('dots').hidden=true;
+ $('hint').style.display=n.plain?'none':'';
  $('about').hidden=!n.about;$('about').textContent=n.about||'';
  times();
 }

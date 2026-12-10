@@ -918,14 +918,16 @@
        "n": 25,
        "head": "Salam berenden soň 25 gezek",
        "ok": "La hawle we la kuwwete illa billahil-aliýýil-azymil-kebiril-muteal.",
-       "mn": "Güýç-kuwwat diňe Beýik, Uly, Iň Uly we Iň Ýokary Allahdandyr."
+       "mn": "Güýç-kuwwat diňe Beýik, Uly, Iň Uly we Iň Ýokary Allahdandyr.",
+       "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ الْكَبِيرِ الْمُتَعَالِ"
       },
       {
        "t": "c",
        "n": 10,
        "head": "Soňunda 10 gezek toba we istigfar",
        "ok": "Estagfirullahe we etubu ileýh.",
-       "mn": "Allahdan bagyşlanmak dileýärin we Oňa toba edýärin."
+       "mn": "Allahdan bagyşlanmak dileýärin we Oňa toba edýärin.",
+       "ar": "أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ"
       }
      ]
     }
