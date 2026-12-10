@@ -148,12 +148,6 @@
      "t": "Abdulkadir Geýlany dogasy",
      "pill": "1 gezek",
      "note": "20 rekagatdan soň. Öňünden we soňundan salawat aýdylýar.",
-     "sal": {
-      "ar": [
-       "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ"
-      ],
-      "ok": "Allahumme salli ala seýýidina Muhammedin we ala äli seýýidina Muhammed"
-     },
      "ar": [
       "إِلٰه۪ي تَعَرَّضَ لَكَ ف۪ي هٰذِهِ اللَّيْلَةِ الْمُتَعَرِّضُونَ",
       "وَقَصَدَكَ الْقَاصِدُونَ",
@@ -174,7 +168,13 @@
        "t": "x",
        "lab": "Okadym"
       }
-     ]
+     ],
+     "sal": {
+      "ar": [
+       "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ"
+      ],
+      "ok": "Allahumme salli ala seýýidina Muhammedin we ala äli seýýidina Muhammed"
+     }
     },
     {
      "id": "n2a",
@@ -289,11 +289,12 @@
       {
        "t": "c",
        "n": 30,
-       "lab": "Soňra 30 gezek salawat",
+       "lab": "Soňra 30 gezek salawat (islendik salawat)",
        "ar": [
-        "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ"
+        "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَعَلٰى اٰلِهِ وَسَلِّمْ"
        ],
-       "ok": "Allahumme salli ala seýýidina Muhammedin we ala äli seýýidina Muhammed"
+       "ok": "Mysal üçin: Allahumme salli ala Muhammedinin-nebiýýil-ummiýýi we ala älihi we sellim.",
+       "mn": "Eý Allah! Ümmi Pygamber Muhammede we onuň maşgalasyna salawat we salam aýt."
       }
      ]
     },
@@ -365,7 +366,7 @@
        "head": "Soňky salamdan soň eller galdyrylyp okalýar, soňra eller ýüze sylynýar:",
        "ar": [
         "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ",
-        "لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْي۪ي وَيُم۪يتُ",
+        "لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ",
         "وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ",
         "وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ",
         "اَللّٰهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ",
@@ -502,24 +503,26 @@
      "t": "Rejebiň ilkinji penşenbe orazasy",
      "pill": "oraza",
      "note": "Regaib namazy bu oraza bilen baglanyşykly: «Kim Rejebiň ilkinji penşenbesini oraza tutup, soňra anna gijesi… on iki rekagat okasa». Niýet we sähur — ertir namazyndan öň.",
-     "info": [
-      {
-       "head": "Oraza tutup bilmeseň: her gün bir çörek sadaka ber. Ony hem bolmasa şu tesbihi aýt:",
-       "ar": [
-        "سُبْحَانَ مَنْ لَا يَنْبَغِي التَّسْبِيحُ إِلَّا لَهُ",
-        "سُبْحَانَ الْأَعَزِّ الْأَكْرَمِ",
-        "سُبْحَانَ مَنْ لَهُ الْعِزُّ وَهُوَ لَهُ أَهْلٌ"
-       ],
-       "ok": "Subhane men la ýenbagit-tesbihu illa leh, subhanel-egazzil-ekram, subhane men lehul-izzu we huwe lehu ehl.",
-       "mn": "Özünden başgasyny tesbih etmek dogry bolmadyk Zaty tesbih ederin. Iň gudratly, iň sahy Allahy tesbih ederin. Izzet Onuňkydyr we Ol oňa mynasypdyr — Ony tesbih ederin."
-      }
-     ],
      "parts": [
       {
        "t": "x",
        "lab": "Oraza tutdum"
+      },
+      {
+       "t": "c",
+       "n": 100,
+       "head": "Oraza tutup bilmeseň: oraza niýetine 100 gezek şu dogany oka (es-Safûrî, Nüzhetü'l-mecâlis, 1/139)",
+       "ar": [
+        "سُبْحَانَ الْإِلٰهِ الْجَلٖيلِ،",
+        "سُبْحَانَ مَنْ لَا يَنْبَغِي التَّسْبٖيحُ إِلَّا لَهُ،",
+        "سُبْحَانَ الْأَعَزِّ الْأَكْرَمِ،",
+        "سُبْحَانَ مَنْ لَبِسَ الْعِزَّ وَهُوَ لَهُ أَهْلٌ."
+       ],
+       "ok": "Subhanel-ilahil-jelil, subhane men la ýenbagit-tesbihu illa leh, subhanel-egazzil-ekram, subhane men lebisel-izze we huwe lehu ehl.",
+       "mn": "Beýik Ilahy tesbih ederin. Özünden başgasyny tesbih etmek dogry bolmadyk Zaty tesbih ederin. Iň gudratly, iň sahy Allahy tesbih ederin. Izzeti Özüne eşik edinen we oňa mynasyp bolan Zaty tesbih ederin."
       }
-     ]
+     ],
+     "any": true
     },
     {
      "id": "iftar",

@@ -194,7 +194,7 @@ function render(){
  $('pbar').style.width=(dn.length/n.items.length*100)+'%';
  DONE.innerHTML=dn.length?dn.map(i=>'<div class="dr"><span>✓ '+esc(i.t)+'</span><button data-back="'+i.id+'">Gaýtar</button></div>').join(''):'<div class="dr"><span>Entek hiç zat okalmady.</span></div>';
 }
-function full(it){const s=st(it.id);return it.parts.every((p,k)=>p.t==='x'?!!s.p[k]:(s.p[k]||0)>=p.n)}
+function full(it){const s=st(it.id);const ok=(p,k)=>p.t==='x'?!!s.p[k]:(s.p[k]||0)>=p.n;return it.any?it.parts.some(ok):it.parts.every(ok)}
 function check(it){if(full(it)){const c=$('c-'+it.id);if(c)c.classList.add('out');setTimeout(()=>{st(it.id).d=true;save();render()},280)}}
 const byId=id=>night().items.find(i=>i.id===id);
 function show(i){NI=i;S=load(night().store);DONE.hidden=true;header();render();renderG()}
