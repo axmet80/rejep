@@ -1,6 +1,6 @@
 // Rejep sahypasy: internet ýok wagty hem açylmagy üçin
-const C='rejep-v9';
-const FILES=['./','./index.html','./fonts/scheherazade-ar.woff2','./manifest.json','./days.json','https://evradimahmudiyye.com/assets/fonts/ShaikhHamdullahMushaf.ttf'];
+const C='rejep-v10';
+const FILES=['./','./index.html','./fonts/scheherazade-ar.woff2','./fonts/ebg.woff2','./fonts/ebg-ext.woff2','./fonts/ebg-i.woff2','./fonts/ebg-i-ext.woff2','./fonts/corm-700.woff2','./fonts/corm-700-ext.woff2','./manifest.json','./days.json','https://evradimahmudiyye.com/assets/fonts/ShaikhHamdullahMushaf.ttf'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});
 // Internet bar bolsa täze nusga, ýok bolsa ýatdaky nusga
