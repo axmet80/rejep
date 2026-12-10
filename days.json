@@ -89,6 +89,92 @@
       "mn": "Allahym bagyşla meni."
      }
     ]
+   },
+   "timed": {
+    "secs": [
+     {
+      "k": "MI",
+      "label": "Irden",
+      "w": "Irden",
+      "p": "Istigfar 70",
+      "win": [
+       "Ertir",
+       "Gün"
+      ]
+     },
+     {
+      "k": "MA",
+      "label": "Agşam",
+      "w": "Agşam",
+      "p": "La hawle 40 · Istigfar 70",
+      "win": [
+       "Ikindi",
+       "Ýassy"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "id": "g-ist1",
+      "sec": "MI",
+      "t": "Istigfar · 70 gezek",
+      "pill": "70 gezek",
+      "faz": {
+       "t": "Kim Rejepde irden we agşam 70 gezek okasa we indiki Rejebe çenli aradan çyksa, Allahyň razylygyna ýetip öler we oňa ot degmez.",
+       "by": "Wehb ibn Munebbih; Cübbeli Ahmet Hoca, 5.12.2026"
+      },
+      "note": "Imam Nesefiniň aýtmagyna görä, elleriňizi galdyryp okaň we tesbih bilen däl, barmaklaryňyz bilen sanaň.",
+      "parts": [
+       {
+        "t": "c",
+        "n": 70,
+        "ar": "أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ",
+        "ok": "Estagfirullahe we etubu ileýh.",
+        "mn": "Allahdan bagyşlanmak dileýärin we Oňa toba edýärin."
+       }
+      ]
+     },
+     {
+      "id": "g-hawle",
+      "sec": "MA",
+      "t": "La hawle · 40 gezek",
+      "pill": "40 gezek",
+      "faz": {
+       "t": "Allah onuň kyrk ýyllyk günälerini bagyşlar we oňa dowzahlyk kyrk adama şefagat etmäge izin berer.",
+       "by": "İbnü's-Sünnî; Cübbeli Ahmet Hoca, 5.12.2026"
+      },
+      "note": "Ikindi bilen ýassynyň arasynda islendik wagt.",
+      "parts": [
+       {
+        "t": "c",
+        "n": 40,
+        "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ",
+        "ok": "La hawle we la kuwwete illa billahil-aliýýil-azym.",
+        "mn": "Güýç-kuwwat diňe Beýik we Uly Allahdandyr."
+       }
+      ]
+     },
+     {
+      "id": "g-ist2",
+      "sec": "MA",
+      "t": "Istigfar · 70 gezek",
+      "pill": "70 gezek",
+      "faz": {
+       "t": "Kim Rejepde irden we agşam 70 gezek okasa we indiki Rejebe çenli aradan çyksa, Allahyň razylygyna ýetip öler we oňa ot degmez.",
+       "by": "Wehb ibn Munebbih; Cübbeli Ahmet Hoca, 5.12.2026"
+      },
+      "note": "Imam Nesefiniň aýtmagyna görä, elleriňizi galdyryp okaň we tesbih bilen däl, barmaklaryňyz bilen sanaň.",
+      "parts": [
+       {
+        "t": "c",
+        "n": 70,
+        "ar": "أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ",
+        "ok": "Estagfirullahe we etubu ileýh.",
+        "mn": "Allahdan bagyşlanmak dileýärin we Oňa toba edýärin."
+       }
+      ]
+     }
+    ]
    }
   }
  },

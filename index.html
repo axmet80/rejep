@@ -122,7 +122,7 @@ body.okm .ar{display:none}body:not(.okm) .ok{display:none}
 .sal .ar,.box .ar{font-size:calc(21px*var(--z,1));margin:4px 0;background:var(--card)}
 .days{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin-top:12px}
 .days i{aspect-ratio:1;border-radius:50%;border:1px solid var(--gold);font:500 10px var(--sys);font-style:normal;display:flex;align-items:center;justify-content:center;color:var(--mut)}
-.days i.ok{background:var(--gold);color:var(--goldink)}
+.days i.dk{background:var(--gold);color:var(--goldink)}
 .days i.half{background:linear-gradient(90deg,var(--gold) 50%,transparent 50%);color:var(--ink)}
 .days i.now{outline:2px solid var(--green2);outline-offset:1px;color:var(--ink);font-weight:700}
 .dcap{font:12px var(--sys);color:var(--mut);text-align:center;margin:6px 0 0}
@@ -151,6 +151,7 @@ body.fso{overflow:hidden}
 body:not(.okm) .ok.ok1{display:block}
 .sp{color:var(--gold);font-weight:400}
 .ykh{margin:6px 0 0;font-size:.82em;color:var(--mut);font-style:italic}
+.cd.mini{padding-top:12px;padding-bottom:12px}.cd.mini .hd{margin:0;align-items:center}.cd.mini h3{color:var(--gold);font-size:1.05em}.hideb{width:100%;margin-top:12px}
 .empty{text-align:center;padding:28px 16px;font-weight:600;color:var(--green2)}
 .foot{font-size:13px;color:var(--mut);margin-top:24px}
 @media (prefers-reduced-motion:reduce){.cd,.prog .tr i{transition:none}}
@@ -251,7 +252,7 @@ function partH(it,p,k){
 function cardH(it){
  if(it.id==='zikr')return zikrH();
  let h='<article class="cd" id="c-'+it.id+'"><div class="hd"><h3>'+esc(it.t)+'</h3>'+(it.pill?'<span class="pill">'+esc(it.pill)+'</span>':'')+'</div>';
- if(it.faz)h+='<p class="faz">'+esc(it.faz.t)+' <small>(Evrâd-ı Mahmûdiyye, '+esc(it.faz.src)+')</small></p>';
+ if(it.faz)h+='<p class="faz">'+esc(it.faz.t)+' <small>('+esc(it.faz.by||'Evrâd-ı Mahmûdiyye, '+it.faz.src)+')</small></p>';
  if(it.note)h+='<p class="note">'+esc(it.note)+'</p>';
  if(it.rk)h+=it.rk.map(([l,s])=>'<div class="rk"><b>'+esc(l)+'</b><div class="su">'+s.map(([n,c])=>'<span>'+esc(n)+' <i>×'+c+'</i></span>').join('')+'</div></div>').join('');
  if(it.rk)h+='<p class="ykh">Bilmeýän süräňiziň ýerine Yhlas süresini okaň.</p>';
@@ -261,16 +262,23 @@ function cardH(it){
  it.parts.forEach((p,k)=>{h+=partH(it,p,k)});
  return h+'</article>';
 }
+const OPEN={};
+const mini=(id,t)=>'<article class="cd mini" id="c-'+id+'"><div class="hd"><h3>✓ '+t+'</h3><button class="b" data-open="'+id+'">Görkez</button></div></article>';
+const hide=id=>'<button class="b hideb" data-close="'+id+'">Gizle</button>';
 function zikrH(){
  const Z=zikrInfo(),v=zv(Z.date);let dots='';
- for(let d=1;d<=30;d++){const x=zv(iso(add(Z.first,d-1)));dots+='<i class="'+(x>=100?'ok':x>0?'half':'')+(d===Z.day?' now':'')+'">'+d+'</i>'}
+ if(v>=100&&!OPEN.zikr)return mini('zikr','Günüň zikri okaldy · 100');
+ for(let d=1;d<=30;d++){const x=zv(iso(add(Z.first,d-1)));dots+='<i class="'+(x>=100?'dk':x>0?'half':'')+(d===Z.day?' now':'')+'">'+d+'</i>'}
  return '<article class="cd" id="c-zikr"><div class="hd"><h3>Günüň zikri</h3><span class="pill">100 gezek</span></div>'+
   '<p class="note">Rejebiň '+Z.z.from+'–'+Z.z.to+'-njy günleri · bu gün '+Z.day+'-nji gün</p>'+txt(Z.z)+
   '<button class="cnt'+(v>=100?' full':'')+'" id="gz">'+(v>=100?'✓ Okaldy · ':'')+v+' <small>/ 100</small></button><div class="row"><button class="b" id="gm">−1</button><button class="b" id="g0">Nola</button></div>'+
-  '<div class="days" aria-label="Aýyň günleri">'+dots+'</div><p class="dcap">altyn — okaldy · ýarym — 100-e ýetmedi</p></article>';
+  '<div class="days" aria-label="Aýyň günleri">'+dots+'</div><p class="dcap">altyn — okaldy · ýarym — 100-e ýetmedi</p>'+(v>=100?hide('zikr'):'')+'</article>';
 }
-function itemsOf(n){return n.items.slice()}
-function secsOf(n){const s=n.secs.slice();if(zikrInfo())s.unshift({k:'Z',label:'Gün dowamynda',w:'Gün dowamynda',p:'Günüň zikri ×100'+(zikrInfo().m.wird?' · Günüň wirdi':'')});return s}
+function DT(n){const m=DATA.months[n.hy+'-'+String(n.hm).padStart(2,'0')];return m&&m.timed&&n.hd>=2?m.timed:null}
+function secO(s){const N=DATA.times?DATA.times.names:[];if(!s.win)return 50;const a=s.win[0];if(a==null)return -1;return N.indexOf(a.replace('+',''))+(a.endsWith('+')?6:0)}
+function baseSecs(n){const T=DT(n);const s=(T?T.secs:[]).concat(n.secs);return s.map((x,i)=>[x,i]).sort((a,b)=>secO(a[0])-secO(b[0])||a[1]-b[1]).map(a=>a[0])}
+function itemsOf(n){const T=DT(n),ks=baseSecs(n).map(s=>s.k);return (T?T.items:[]).concat(n.items).map((x,i)=>[x,i]).sort((a,b)=>ks.indexOf(a[0].sec)-ks.indexOf(b[0].sec)||a[1]-b[1]).map(a=>a[0])}
+function secsOf(n){const s=baseSecs(n);if(zikrInfo())s.unshift({k:'Z',label:'Gün dowamynda',w:'Gün dowamynda',p:'Günüň zikri ×100'+(zikrInfo().m.wird?' · Günüň wirdi':'')});return s}
 const isDone=it=>st(it.id).d;
 /* ---------- namaz wagtlary: häzirki namaz, galan wagt, bölümleriň wagty ---------- */
 const DAT={Ertir:'Ertire',Gün:'Gün dogmagyna',Öýle:'Öýlä',Ikindi:'Ikindä',Agşam:'Agşama',Ýassy:'Ýassa'};
@@ -334,7 +342,7 @@ function plan(){
 function render(){
  const n=night(),secs=secsOf(n);ITEMS=itemsOf(n);let h='',last='';
  ITEMS.forEach(it=>{if(isDone(it))return;if(it.sec!==last){const s=secs.find(z=>z.k===it.sec)||{label:it.sec};const W=s.win?secWin(s):null;h+='<div class="sec'+(s.big?' big':'')+(s.win&&secNow(s)?' now':'')+'" id="s-'+s.k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>';last=it.sec}h+=cardH(it)});
- W.innerHTML=h||(n.plain?'<div class="cd empty">Bu gün aýratyn namaz ýok.<br>Günüň zikri we wirdi — «Gün dowamynda».</div>':'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>');
+ W.innerHTML=h||(n.plain?'<div class="cd empty">Şu günüň hemmesi okaldy.<br>Allah kabul etsin.</div>':'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>');
  $('prog').style.display=ITEMS.length?'':'none';
  const dn=ITEMS.filter(isDone);
  $('ptxt').textContent=dn.length+' / '+ITEMS.length+' okaldy';
@@ -347,7 +355,8 @@ const wSt=k=>WD[k]||(WD[k]={s:[],p:[]});
 function wPartOk(p,k,st){if(p.t==='s')return p.items.every((_,j)=>st.s[j]);const v=st.p[k]||0;return p.t==='x'?!!v:v>=p.n}
 function wDone(k){const w=zikrInfo().m.wird,st=WD[k];if(!st)return false;return w.parts.every((p,i)=>wPartOk(p,i,st))}
 function wirdH(Z){
- const w=Z.m.wird,k=Z.date,st=wSt(k),done=wDone(k);let h='<article class="cd" id="c-wird"><div class="hd"><h3>'+esc(w.t)+'</h3><span class="pill">'+(done?'✓ okaldy':'her gün')+'</span></div><p class="note">'+esc(w.note)+'</p>';
+ const w=Z.m.wird,k=Z.date,st=wSt(k),done=wDone(k);
+ if(done&&!OPEN.wird)return mini('wird',w.t+' okaldy');let h='<article class="cd" id="c-wird"><div class="hd"><h3>'+esc(w.t)+'</h3><span class="pill">'+(done?'✓ okaldy':'her gün')+'</span></div><p class="note">'+esc(w.note)+'</p>';
  w.parts.forEach((p,i)=>{
   h+='<div class="part">'+(p.head?'<p class="plab">'+esc(p.head)+'</p>':'');
   if(p.t==='s'){h+='<p class="plab">'+esc(p.lab)+'</p><div class="sura">'+p.items.map((nm,j)=>'<button class="bead sb'+(st.s[j]?' on':'')+'" data-w="'+i+'" data-ws="'+j+'">'+esc(nm)+'</button>').join('')+'</div>'}
@@ -356,8 +365,8 @@ function wirdH(Z){
    else if(p.t==='b'){h+='<div class="beads">';for(let j=0;j<p.n;j++)h+='<button class="bead'+(j<v?' on':'')+'" data-w="'+i+'" data-wj="'+j+'">'+(j+1)+'</button>';h+='</div>'}
    else h+='<button class="cnt'+(v>=p.n?' full':'')+'" data-w="'+i+'" data-wc="1">'+v+' <small>/ '+p.n+'</small></button><div class="row"><button class="b" data-w="'+i+'" data-wc="-1">−1</button><button class="b" data-w="'+i+'" data-wc="0">Nola</button></div>'}
   h+='</div>'});
- let dots='';for(let d=1;d<=30;d++){const kk=iso(add(Z.first,d-1)),x=WD[kk];const part=x&&(x.s.some(Boolean)||x.p.some(Boolean));dots+='<i class="'+(wDone(kk)?'ok':part?'half':'')+(d===Z.day?' now':'')+'">'+d+'</i>'}
- return h+'<div class="days">'+dots+'</div><p class="dcap">altyn — doly okaldy · ýarym — başlandy</p><p class="src">Çeşme: '+esc(w.src)+'</p></article>';
+ let dots='';for(let d=1;d<=30;d++){const kk=iso(add(Z.first,d-1)),x=WD[kk];const part=x&&(x.s.some(Boolean)||x.p.some(Boolean));dots+='<i class="'+(wDone(kk)?'dk':part?'half':'')+(d===Z.day?' now':'')+'">'+d+'</i>'}
+ return h+'<div class="days">'+dots+'</div><p class="dcap">altyn — doly okaldy · ýarym — başlandy</p><p class="src">Çeşme: '+esc(w.src)+'</p>'+(done?hide('wird'):'')+'</article>';
 }
 function wClick(b){const Z=zikrInfo(),w=Z.m.wird,st=wSt(Z.date),i=+b.dataset.w,p=w.parts[i];
  if(b.dataset.ws!==undefined){const j=+b.dataset.ws;st.s[j]=!st.s[j]}
@@ -378,7 +387,7 @@ function full(it){const s=st(it.id);const ok=(p,k)=>p.t==='x'?!!s.p[k]:(s.p[k]||
 function out(id,fn){const c=$('c-'+id);if(c)c.classList.add('out');setTimeout(fn,280)}
 function check(it){if(full(it))out(it.id,()=>{st(it.id).d=true;save();render()})}
 const byId=id=>night().items.find(i=>i.id===id);
-function show(i){NI=i;S=load(night().store);DONE.hidden=true;tab(!night().plain);header();render()}
+function show(i){NI=i;S=load(night().store);DONE.hidden=true;tab(true);header();render()}
 function go(k){const a=$('s-'+k);if(!a)return;window.scrollTo(0,a.getBoundingClientRect().top+scrollY-60);const c=a.nextElementSibling;if(c&&c.classList.contains('cd')){c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),900)}}
 const vib=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(x){}};
 
@@ -398,6 +407,8 @@ document.addEventListener('click',e=>{
  const t=e.target.closest('.ar,.ok');if(t&&!e.target.closest('button')){fsOpen(t);return}
  const b=e.target.closest('button');if(!b||!DATA)return;
  if(b.dataset.w!==undefined){wClick(b.closest('[data-w]'));return}
+ if(b.dataset.open){OPEN[b.dataset.open]=true;renderG();return}
+ if(b.dataset.close){OPEN[b.dataset.close]=false;renderG();window.scrollTo(0,$('c-'+b.dataset.close).getBoundingClientRect().top+scrollY-80);return}
  if(b.dataset.go){if(b.dataset.go==='Z'){tab(false);window.scrollTo(0,$('GD').getBoundingClientRect().top+scrollY-60)}else{tab(true);go(b.dataset.go)}return}
  if(b.dataset.i){const it=byId(b.dataset.i),k=+b.dataset.k,p=it.parts[k],s=st(it.id);let v=s.p[k]||0;
   if(b.dataset.j!==undefined){const j=+b.dataset.j;v=(v===j+1)?j:j+1;s.p[k]=v;save();
