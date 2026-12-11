@@ -57,6 +57,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .plan h2{margin:0 0 2px;font:600 12px var(--sys);letter-spacing:.08em;text-transform:uppercase;text-align:center;color:var(--gold)}
 .pr{display:grid;grid-template-columns:96px minmax(0,1fr) 18px;gap:8px;align-items:baseline;width:100%;padding:7px 0;border:0;border-top:1px dashed rgba(255,255,255,.2);background:none;color:var(--paper);text-align:left;cursor:pointer;font:15px/1.3 var(--serif)}
 .pr:first-of-type{border-top:0}
+.pg{margin:12px 0 2px;font:700 11.5px var(--sys);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}.pg+.pr{border-top:0}
 .pr .w{color:var(--hl);font-size:13.5px;font-style:italic}
 .pr .w b{display:block;font:600 12px var(--sys);font-style:normal;color:var(--gold);margin-top:1px}
 .pr .ck{color:var(--gold);text-align:right}
@@ -174,8 +175,8 @@ body:not(.okm) .ok.ok1{display:block}
 </div></header>
 
 <div class="bar"><div class="in">
-  <button class="b on" id="tabW">Wagtlar</button>
-  <button class="b" id="tabG">Gün dowamynda</button>
+  <button class="b on" id="tabW">Namazlar</button>
+  <button class="b" id="tabG">Günlük zikrler</button>
   <button class="b" id="mode">Okalyşy</button>
   <button class="b" id="zm" aria-label="Harpy kiçelt">A−</button>
   <button class="b" id="zp" aria-label="Harpy ulalt">A+</button>
@@ -196,7 +197,7 @@ const WEEK=['Ýekşenbe','Duşenbe','Sişenbe','Çarşenbe','Penşenbe','Anna','
 const MONTHS=['Muharram','Sapar','Rebiulewwel','Rebiulahyr','Jumadelula','Jumadelahyr','Rejep','Şagban','Remezan','Şewwal','Zulkada','Zulhijje'];
 const $=id=>document.getElementById(id);
 const W=$('W'),DONE=$('done');
-let DATA=null,NI=0,S={},G={},ITEMS=[];
+let DATA=null,NI=0,S={},G={},ITEMS=[];const ZK=new Set(['MI','MA']);
 
 /* ---------- ýatda saklamak ---------- */
 const load=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')||{}}catch(e){return {}}};
@@ -314,7 +315,7 @@ function times(){
  if(P)now='<p class="tnow">'+(P.cur?'<b>'+P.cur+' wagty</b> · ':'')+(P.left!=null?DAT[P.next]+' <b>'+left(P.left)+'</b> galdy':'')+'</p>';
  $('times').innerHTML='<div class="times">'+T.names.map((nm,i)=>'<div class="'+(P&&P.cur===nm?'on':'')+'"><span>'+nm+'</span><b>'+t[i]+'</b></div>').join('')+'</div>'+now+'<p class="tcap">'+cap+'</p>';
 }
-function tick(){if(!DATA)return;times();plan();document.querySelectorAll('#W .sec[id]').forEach(el=>{const s=secsOf(night()).find(z=>'s-'+z.k===el.id);el.classList.toggle('now',!!(s&&secNow(s)))})}
+function tick(){if(!DATA)return;times();plan();document.querySelectorAll('.sec[id]').forEach(el=>{const s=secsOf(night()).find(z=>'s-'+z.k===el.id);el.classList.toggle('now',!!(s&&secNow(s)))})}
 setInterval(tick,30000);
 function header(){
  const n=night(),p=DATA.nights[NI-1],x=DATA.nights[NI+1],e=pd(n.eve);
@@ -332,17 +333,20 @@ function header(){
 }
 function plan(){
  const n=night(),T=DATA.times&&DATA.times.ashgabat[n.eve],nm=DATA.times?DATA.times.names:[];
- const rows=secsOf(n).filter(s=>s.w).map(s=>{
+ const row=s=>{
   const its=s.k==='Z'?[1]:ITEMS.filter(i=>i.sec===s.k);if(!its.length)return '';
   const ok=s.k==='Z'?zv(zikrInfo().date)>=100&&(!zikrInfo().m.wird||wDone(zikrInfo().date)):its.every(isDone),W=secWin(s),tm=W?W.text:'';
   return '<button class="pr'+(ok?' ok':'')+(secNow(s)?' cur':'')+'" data-go="'+s.k+'"><span class="w">'+esc(s.w)+(tm?'<b>'+tm+'</b>':'')+'</span><span class="t">'+esc(s.p||'')+'</span><span class="ck">'+(ok?'✓':'○')+'</span></button>';
- }).join('');
+ };
+ const all=secsOf(n).filter(s=>s.w),zs=['MI','Z','MA'].map(k=>all.find(s=>s.k===k)).filter(Boolean);
+ const nr=all.filter(s=>s.k!=='Z'&&!ZK.has(s.k)).map(row).join(''),zr=zs.map(row).join('');
+ const rows=(nr?'<p class="pg">Namazlar</p>'+nr:'')+(zr?'<p class="pg">Zikrler</p>'+zr:'');
  $('plan').hidden=!rows;$('plan').innerHTML='<h2>'+esc(n.planTitle||'Plan')+'</h2>'+rows;
 }
 function render(){
  const n=night(),secs=secsOf(n);ITEMS=itemsOf(n);let h='',last='';
- ITEMS.forEach(it=>{if(isDone(it))return;if(it.sec!==last){const s=secs.find(z=>z.k===it.sec)||{label:it.sec};const W=s.win?secWin(s):null;h+='<div class="sec'+(s.big?' big':'')+(s.win&&secNow(s)?' now':'')+'" id="s-'+s.k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>';last=it.sec}h+=cardH(it)});
- W.innerHTML=h||(n.plain?'<div class="cd empty">Şu günüň hemmesi okaldy.<br>Allah kabul etsin.</div>':'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>');
+ ITEMS.forEach(it=>{if(isDone(it)||ZK.has(it.sec))return;if(it.sec!==last){const s=secs.find(z=>z.k===it.sec)||{label:it.sec};const W=s.win?secWin(s):null;h+='<div class="sec'+(s.big?' big':'')+(s.win&&secNow(s)?' now':'')+'" id="s-'+s.k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>';last=it.sec}h+=cardH(it)});
+ W.innerHTML=h||(ITEMS.some(i=>!ZK.has(i.sec))?'':'<div class="cd empty">Bu gün üçin aýratyn namaz ýok.</div>')||(n.plain?'<div class="cd empty">Şu günüň hemmesi okaldy.<br>Allah kabul etsin.</div>':'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>');
  $('prog').style.display=ITEMS.length?'':'none';
  const dn=ITEMS.filter(isDone);
  $('ptxt').textContent=dn.length+' / '+ITEMS.length+' okaldy';
@@ -375,10 +379,13 @@ function wClick(b){const Z=zikrInfo(),w=Z.m.wird,st=wSt(Z.date),i=+b.dataset.w,p
  else{const c=+b.dataset.wc;let v=st.p[i]||0;if(c===1){if(v<p.n)v++;vib(v>=p.n?60:8)}else if(c===-1)v=Math.max(0,v-1);else v=0;st.p[i]=v;
   save();b.innerHTML=v+' <small>/ '+p.n+'</small>';b.classList.toggle('full',v>=p.n);if(v>=p.n||c!==1){renderG();plan()}return}
  save();const y=scrollY;renderG();plan();scrollTo(0,y)}
+function zsec(k){const s=secsOf(night()).find(z=>z.k===k);const its=ITEMS.filter(i=>i.sec===k&&!isDone(i));if(!s||!its.length)return '';const W=s.win?secWin(s):null;
+ return '<div class="sec'+(secNow(s)?' now':'')+'" id="s-'+k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>'+its.map(cardH).join('')}
 function renderG(){
- const Z=zikrInfo(),m=DATA.months[night().hy+'-'+String(night().hm).padStart(2,'0')]||{};let h='';
+ const Z=zikrInfo(),m=DATA.months[night().hy+'-'+String(night().hm).padStart(2,'0')]||{};let h=zsec('MI');
  if(Z)h+='<div class="sec">Günüň zikri</div>'+zikrH();
  if(Z&&Z.m.wird)h+='<div class="sec">Günüň wirdi</div>'+wirdH(Z);
+ h+=zsec('MA');
  if(m.reminders&&m.reminders.length)h+='<div class="sec">Ýatlatmalar</div><div class="cd">'+m.reminders.map(r=>'<p class="rem">'+esc(r)+'</p>').join('')+'</div>';
  $('GD').innerHTML=h||'<div class="cd empty">Bu gün üçin aýratyn zikr ýok.</div>';
 }
@@ -409,7 +416,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.w!==undefined){wClick(b.closest('[data-w]'));return}
  if(b.dataset.open){OPEN[b.dataset.open]=true;renderG();return}
  if(b.dataset.close){OPEN[b.dataset.close]=false;renderG();window.scrollTo(0,$('c-'+b.dataset.close).getBoundingClientRect().top+scrollY-80);return}
- if(b.dataset.go){if(b.dataset.go==='Z'){tab(false);window.scrollTo(0,$('GD').getBoundingClientRect().top+scrollY-60)}else{tab(true);go(b.dataset.go)}return}
+ if(b.dataset.go){if(b.dataset.go==='Z'){tab(false);window.scrollTo(0,$('GD').getBoundingClientRect().top+scrollY-60)}else{const z=ZK.has(b.dataset.go);tab(!z);go(b.dataset.go)}return}
  if(b.dataset.i){const it=byId(b.dataset.i),k=+b.dataset.k,p=it.parts[k],s=st(it.id);let v=s.p[k]||0;
   if(b.dataset.j!==undefined){const j=+b.dataset.j;v=(v===j+1)?j:j+1;s.p[k]=v;save();
    b.parentNode.querySelectorAll('.bead').forEach((x,q)=>x.classList.toggle('on',q<v));check(it);return}
