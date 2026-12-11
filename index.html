@@ -386,7 +386,7 @@ function tab(w){W.hidden=!w;$('GD').hidden=w;$('tabW').classList.toggle('on',w);
 function full(it){const s=st(it.id);const ok=(p,k)=>p.t==='x'?!!s.p[k]:(s.p[k]||0)>=p.n;return it.any?it.parts.some(ok):it.parts.every(ok)}
 function out(id,fn){const c=$('c-'+id);if(c)c.classList.add('out');setTimeout(fn,280)}
 function check(it){if(full(it))out(it.id,()=>{st(it.id).d=true;save();render()})}
-const byId=id=>night().items.find(i=>i.id===id);
+const byId=id=>ITEMS.find(i=>i.id===id);
 function show(i){NI=i;S=load(night().store);DONE.hidden=true;tab(true);header();render()}
 function go(k){const a=$('s-'+k);if(!a)return;window.scrollTo(0,a.getBoundingClientRect().top+scrollY-60);const c=a.nextElementSibling;if(c&&c.classList.contains('cd')){c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),900)}}
 const vib=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(x){}};
