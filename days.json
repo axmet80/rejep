@@ -111,6 +111,16 @@
        "Ikindi",
        "Ýassy"
       ]
+     },
+     {
+      "k": "R60",
+      "label": "Günüň 2 rekagaty",
+      "w": "Günüň 2 rekagaty",
+      "p": "Fatiha, Yhlas ×3, Kafirun ×3 · doga",
+      "win": [
+       "Ertir",
+       "Ýassy"
+      ]
      }
     ],
     "items": [
@@ -171,6 +181,53 @@
         "ar": "أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ",
         "ok": "Estagfirullahe we etubu ileýh.",
         "mn": "Allahdan bagyşlanmak dileýärin we Oňa toba edýärin."
+       }
+      ]
+     },
+     {
+      "id": "g-rak60",
+      "sec": "R60",
+      "t": "Günüň 2 rekagaty",
+      "pill": "her gün",
+      "faz": {
+       "t": "Kim Rejep aýynda her gün iki rekagatdan jemi altmyş rekagat okap, soňunda şu dogany okasa, Allah dogasyny kabul eder we oňa kabul bolan altmyş hajyň we altmyş umranyň sogaby berler.",
+       "by": "Ömer el-Mewsili, Wesiletül-müteabbidin, 5/153"
+      },
+      "note": "Rejebiň her güni 2 rekagat, aýyň dowamynda jemi 60 rekagat. Kafirun süresini bilmeýän her rekagatda 6 Yhlas okap biler.",
+      "rk": [
+       [
+        "Her rekagatda",
+        [
+         [
+          "Fatiha",
+          1
+         ],
+         [
+          "Yhlas",
+          3
+         ],
+         [
+          "Kafirun",
+          3
+         ]
+        ]
+       ]
+      ],
+      "info": [
+       {
+        "head": "Okalmadyk gün",
+        "mn": "Bir gün okalmasa, ertesi 4 rekagat okalýar (2 – şol günüň, 2 – geçen günüň)."
+       }
+      ],
+      "parts": [
+       {
+        "t": "x",
+        "head": "Salam berenden soň elleri açyp okalýar:",
+        "ar": "لَا إِلٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرٖيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيٖي وَيُمٖيتُ وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ كُلُّهُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدٖيرٌ وَإِلَيْهِ الْمَصٖيرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَلِيِّ الْعَظٖيمِ، اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَآلِهِ!",
+        "ok": "La ilahe illallahu wahdehu la şerike leh, lehul-mulku we lehul-hamd, ýuhýi we ýumitu we huwe haýýun la ýemut, bi-ýedihil-haýru kulluh, we huwe ala kulli şeý'in kadir, we ileýhil-masyr, we la hawle we la kuwwete illa billahil-aliýýil-azym. Allahumme salli ala Muhammedin we ala ali Muhammedinin-nebiýýil-ummiýýi we alih.",
+        "mn": "Allahdan başga hudaý ýokdur, Ol ýeke-täkdir, Onuň şerigi ýokdur. Mülk hem Onuňkydyr, hamd hem Oňa mahsusdyr. Direldýän we öldürýän Oldur, Özi bolsa ölmeýän diridir. Ähli haýyr Onuň elindedir we Ol her zada güýji ýetýändir. Gaýdyş hem diňe Oňadyr. Beýik we Uly Allahdan başga hiç güýç-kuwwat ýokdur. Allahym! Ümmi Pygamber Muhammede we onuň maşgalasyna salawat eýle!",
+        "post": "Soňra elleri ýüze sürüp, Allahdan isleýän zadyňy dile.",
+        "lab": "2 rekagat we doga okaldy"
        }
       ]
      }

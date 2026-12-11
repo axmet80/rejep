@@ -246,7 +246,7 @@ function partH(it,p,k){
  if(p.head)h+='<p class="plab">'+esc(p.head)+'</p>';
  if(p.t==='b'){h+='<p class="plab">'+esc(p.lab)+'</p><div class="beads">';for(let j=0;j<p.n;j++)h+='<button class="bead'+(p.n===1?' one':'')+(j<v?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-j="'+j+'">'+(j+1)+'</button>';h+='</div>'}
  else if(p.t==='c'){if(p.lab)h+='<p class="plab">'+esc(p.lab)+'</p>';h+=txt(p)+'<button class="cnt'+(v>=p.n?' full':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-c="1">'+v+' <small>/ '+p.n+'</small></button><div class="row"><button class="b" data-i="'+it.id+'" data-k="'+k+'" data-c="-1">−1</button><button class="b" data-i="'+it.id+'" data-k="'+k+'" data-c="0">Nola</button></div>'}
- else h+=txt(p)+'<button class="chk'+(v?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-x="1">✓ '+esc(p.lab)+'</button>';
+ else h+=txt(p)+(p.post?'<p class="note">'+esc(p.post)+'</p>':'')+'<button class="chk'+(v?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-x="1">✓ '+esc(p.lab)+'</button>';
  return h+'</div>';
 }
 function cardH(it){
