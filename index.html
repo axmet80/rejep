@@ -157,6 +157,24 @@ body:not(.okm) .ok.ok1{display:block}
 .foot{font-size:13px;color:var(--mut);margin-top:24px}
 @media (prefers-reduced-motion:reduce){.cd,.prog .tr i{transition:none}}
 </style>
+<style>/* namazdan soňky zikirler */
+#times .times>div.tp{cursor:pointer}
+#times .times>div.tp::after{content:"";display:block;height:14px;font:700 11px var(--sys);color:var(--gold)}
+#times .times>div.tp.dn::after{content:"✓"}
+#times .times>div.on.tp.dn::after{color:var(--goldink)}
+.thint{margin:4px 0 0;text-align:center;font:12px var(--sys);color:var(--hl)}
+#ts .fcard{display:flex;flex-direction:column;max-height:100%;overflow:hidden;padding-bottom:14px}
+#tsb{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;padding:0 6px;-webkit-overflow-scrolling:touch;min-height:60px}
+#tsb::-webkit-scrollbar{display:none}
+#tsf{padding-top:10px;border-top:1px solid var(--line)}
+.tsn{margin:0 0 4px;text-align:center;font:600 12px var(--sys);color:var(--mut)}
+.tsd{display:flex;justify-content:center;gap:6px;margin:2px 0 4px}.tsd i{width:9px;height:9px;border-radius:9px;border:1px solid var(--gold)}.tsd i.on{background:var(--gold)}
+#tsb .ar>span{display:block;text-align:center;margin-bottom:6px}
+#tsb .ar{text-align:center}
+body.okm #tsb .ar.keep{display:block}
+#tsb{position:relative}.mdc{position:absolute;margin:0!important;color:#ff5a4e!important;pointer-events:none}
+.tsno{padding:24px 8px;text-align:center;font:15px var(--sys);color:var(--mut)}
+</style>
 </head>
 <body>
 <header class="top"><div class="in">
@@ -313,7 +331,7 @@ function times(){
  let cap='Aşgabat · '+fmt(pd(n.eve))+' · Türkmenistanda tassyklanan wagtlar';
  let now='';
  if(P)now='<p class="tnow">'+(P.cur?'<b>'+P.cur+' wagty</b> · ':'')+(P.left!=null?DAT[P.next]+' <b>'+left(P.left)+'</b> galdy':'')+'</p>';
- $('times').innerHTML='<div class="times">'+T.names.map((nm,i)=>'<div class="'+(P&&P.cur===nm?'on':'')+'"><span>'+nm+'</span><b>'+t[i]+'</b></div>').join('')+'</div>'+now+'<p class="tcap">'+cap+'</p>';
+ $('times').dataset.d=n.eve;$('times').innerHTML='<div class="times">'+T.names.map((nm,i)=>'<div class="'+(P&&P.cur===nm?'on':'')+'"><span>'+nm+'</span><b>'+t[i]+'</b></div>').join('')+'</div>'+now+'<p class="tcap">'+cap+'</p>';window.tesDeco&&tesDeco();
 }
 function tick(){if(!DATA)return;times();plan();document.querySelectorAll('.sec[id]').forEach(el=>{const s=secsOf(night()).find(z=>'s-'+z.k===el.id);el.classList.toggle('now',!!(s&&secNow(s)))})}
 setInterval(tick,30000);
@@ -451,11 +469,53 @@ let HID=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)H
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&$('wake').classList.contains('on')&&!lock)toggleWake($('wake'))});
 try{if(localStorage.getItem('rejep-mode')==='ok'){document.body.classList.add('okm');$('mode').textContent='Arapça'}const z=localStorage.getItem('rejep-z');if(z)document.body.style.setProperty('--z',z)}catch(x){}
 
-fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;fillDays();show(pickNight())})
+fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};fillDays();show(pickNight())})
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 }
 </script>
 <script data-goatcounter="https://rejep.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<div class="fs" id="ts" hidden><div class="fcard"><button class="fsx" id="tsx">✕</button><p class="fttl" id="tst"></p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="tsh"></div><div id="tsb"></div><div id="tsf"></div></div></div>
+<script>{
+const TES=()=>window.REJEP_TES||{};
+const P=['Ertir','Öýle','Ikindi','Agşam','Ýassy'];
+const K='rejep1448-tesbih',ld=()=>{try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return {}}};
+let D=ld(),cur=null,S=[],i=0,c=[];
+const day=()=>document.getElementById('times').dataset.d||'';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const vib=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(x){}};
+function deco(){const cells=document.querySelectorAll('#times .times>div');if(!cells.length)return;const d=D[day()]||{};
+ cells.forEach(el=>{const nm=el.querySelector('span').textContent;if(P.includes(nm)){el.classList.add('tp');el.classList.toggle('dn',!!d[nm])}});
+ if(!document.querySelector('.thint')){const p=document.createElement('p');p.className='thint';p.textContent='Namazdan soňky zikirler üçin namazyň wagtyna basyň';document.querySelector('#times .times').after(p)}}
+window.tesDeco=deco;
+function madd(){const b=$('tsb');b.querySelectorAll('.mdc').forEach(x=>x.remove());const a=b.querySelector('.ar.keep');if(!a)return;
+ const ar=a.getBoundingClientRect(),fs=parseFloat(getComputedStyle(a).fontSize),R=[];
+ const tw=document.createTreeWalker(a,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode()){const s=n.data;for(let i=1;i<s.length;i++)if(s[i]==='\u0653'){
+  const r=document.createRange();r.setStart(n,i-1);r.setEnd(n,i);const q=r.getBoundingClientRect();if(!q.width)continue;
+  const x0=q.left-ar.left-fs*0.12,x1=q.right-ar.left+fs*0.12,y0=q.top-ar.top,y1=q.top-ar.top+(q.height*0.36);
+  R.push('M'+x0+' '+y0+'H'+x1+'V'+y1+'H'+x0+'Z')}}
+ if(!R.length)return;const c=a.cloneNode(true);c.classList.add('mdc');c.style.left=a.offsetLeft+'px';c.style.top=a.offsetTop+'px';c.style.width=a.offsetWidth+'px';
+ c.style.clipPath=c.style.webkitClipPath="path('"+R.join('')+"')";b.appendChild(c)}
+addEventListener('resize',()=>{if(!$('ts').hidden)madd()});
+function draw(top){
+ if(!S.length){$('tsh').innerHTML='';$('tsb').innerHTML='<p class="tsno">Bu namaz üçin zikirler entek goşulmady.</p>';$('tsf').innerHTML='';return}
+ const s=S[i],v=c[i]||0,last=i===S.length-1;
+ $('tsh').innerHTML=S.length>1?'<div class="tsd">'+S.map((_,j)=>'<i class="'+(j<=i?'on':'')+'"></i>').join('')+'</div><p class="tsn">'+(i+1)+' / '+S.length+'</p>':'';
+ $('tsb').innerHTML=(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'');
+ if(top)$('tsb').scrollTop=0;requestAnimationFrame(madd);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(madd));
+ $('tsf').innerHTML=(s.n?'<button class="cnt'+(v>=s.n?' full':'')+'" id="tsc">'+v+' <small>/ '+s.n+'</small></button>':'')+
+ '<div class="row">'+(S.length>1?'<button class="b" id="tsp"'+(i?'':' disabled')+'>‹ Öňki</button>':'')+(last?'<button class="b" id="tsok" style="background:var(--gold);color:var(--goldink)">✓ Okaldy</button>':'<button class="b" id="tsn">Indiki ›</button>')+'</div>'}
+function open(nm){cur=nm;S=TES()[nm]||[];i=0;c=[];$('tst').textContent=nm+' namazyndan soň';draw(true);const t=$('ts');t.hidden=false;document.body.classList.add('fso');requestAnimationFrame(()=>t.classList.add('show'))}
+function close(){const t=$('ts');t.classList.remove('show');setTimeout(()=>{t.hidden=true;document.body.classList.remove('fso')},300)}
+document.addEventListener('click',e=>{
+ const cell=e.target.closest('#times .times>div.tp');if(cell){open(cell.querySelector('span').textContent);return}
+ if(!e.target.closest('#ts'))return;e.stopPropagation();const id=e.target.closest('button')?.id;
+ if(id==='tsx'||e.target.id==='ts')close();
+ else if(id==='tsc'){const s=S[i];c[i]=Math.min(s.n,(c[i]||0)+1);if(c[i]>=s.n){vib(60);draw();if(i<S.length-1)setTimeout(()=>{i++;draw(true)},350)}else{vib(8);draw()}}
+ else if(id==='tsn'){i++;draw(true)}else if(id==='tsp'){i--;draw(true)}
+ else if(id==='tsok'){(D[day()]=D[day()]||{})[cur]=true;localStorage.setItem(K,JSON.stringify(D));close();deco()}
+},true);
+}</script>
 </body>
 </html>

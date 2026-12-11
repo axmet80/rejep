@@ -223,7 +223,7 @@
        {
         "t": "x",
         "head": "Salam berenden soň elleri açyp okalýar:",
-        "ar": "لَا إِلٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرٖيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيٖي وَيُمٖيتُ وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ كُلُّهُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدٖيرٌ وَإِلَيْهِ الْمَصٖيرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَلِيِّ الْعَظٖيمِ، اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَآلِهِ!",
+        "ar": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرٖيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيٖي وَيُمٖيتُ وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ كُلُّهُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدٖيرٌ وَإِلَيْهِ الْمَصٖيرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ، اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَآلِهِ!",
         "ok": "La ilahe illallahu wahdehu la şerike leh, lehul-mulku we lehul-hamd, ýuhýi we ýumitu we huwe haýýun la ýemut, bi-ýedihil-haýru kulluh, we huwe ala kulli şeý'in kadir, we ileýhil-masyr, we la hawle we la kuwwete illa billahil-aliýýil-azym. Allahumme salli ala Muhammedin we ala ali Muhammedinin-nebiýýil-ummiýýi we alih.",
         "mn": "Allahdan başga hudaý ýokdur, Ol ýeke-täkdir, Onuň şerigi ýokdur. Mülk hem Onuňkydyr, hamd hem Oňa mahsusdyr. Direldýän we öldürýän Oldur, Özi bolsa ölmeýän diridir. Ähli haýyr Onuň elindedir we Ol her zada güýji ýetýändir. Gaýdyş hem diňe Oňadyr. Beýik we Uly Allahdan başga hiç güýç-kuwwat ýokdur. Allahym! Ümmi Pygamber Muhammede we onuň maşgalasyna salawat eýle!",
         "post": "Soňra elleri ýüze sürüp, Allahdan isleýän zadyňy dile.",
@@ -1266,5 +1266,39 @@
     "19:27"
    ]
   }
+ },
+ "tesbih": {
+  "Ikindi": [
+   {
+    "ar": "اَللّٰهُمَّ إِنّ۪ي أَعُوذُ بِكَ مِنَ الشِّقَاقِ وَالنِّفَاقِ وَسُوءِ الْأَخْلاَقِ",
+    "ok": "Allahumme inni e'uzu bike mineş-şikaky wen-nifaky we su'il-ahlaky.",
+    "mn": "Allahym! Agzalalykdan, ikiýüzlülikden we erbet ahlakdan Saňa sygynýaryn."
+   },
+   {
+    "ar": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ كَمَا أَمَرْتَنَا أَنْ نُصَلِّيَ عَلَيْهِ، اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ كَمَا هُوَ أَهْلُهُ، اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ كَمَا تُحِبُّ وَتَرْضٰى لَهُ، اَللّٰهُمَّ صَلِّ عَلٰى رُوحِ مُحَمَّدٍ فِي الْأَرْوَاحِ، اَللّٰهُمَّ صَلِّ عَلٰى جَسَدِ مُحَمَّدٍ فِي الْأَجْسَادِ، اَللّٰهُمَّ صَلِّ عَلٰى قَبْرِ مُحَمَّدٍ فِي الْقُبُورِ وَعَلٰى اٰلِهِ وَصَحْبِهِ وَسَلِّمْ، اَللّٰهُمَّ بَلِّغْ رُوحَ مُحَمَّدٍ مِنِّي تَحِيَّةً وَسَلَامًا.",
+    "ok": "Allahumme salli ala Muhammedin kema emertena en nusalliýe aleýh. Allahumme salli ala Muhammedin kema huwe ehluh. Allahumme salli ala Muhammedin kema tuhibbu we terda leh. Allahumme salli ala ruhy Muhammedin fil-erwah. Allahumme salli ala jesedi Muhammedin fil-ejsad. Allahumme salli ala kabri Muhammedin fil-kubur, we ala älihi we sahbihi we sellim. Allahumme bellig ruha Muhammedin minni tehiýýeten we selama.",
+    "mn": "Eý Allah! Bize buýruşyň ýaly Muhammede salawat aýt. Eý Allah! Muhammede Onuň mynasyp bolşy ýaly salawat aýt. Eý Allah! Muhammede Seniň söýşüň we razy bolşuň ýaly salawat aýt. Eý Allah! Ruhlaryň arasynda Muhammediň ruhuna salawat aýt. Eý Allah! Bedenleriň arasynda Muhammediň bedenine salawat aýt. Eý Allah! Gabyrlaryň arasynda Muhammediň gabryna, onuň maşgalasyna we sahabalaryna salawat we salam aýt. Eý Allah! Menden Muhammediň ruhuna hormat we salam ýetir."
+   },
+   {
+    "ar": [
+     "لاَ إِلٰهَ إِلاَّ اللّٰهُ وَحْدَهُ وَاللّٰهُ أَكْبَرُ",
+     "لاَ إِلٰهَ إِلاَّ اللّٰهُ وَحْدَهُ",
+     "لاَ إِلٰهَ إِلاَّ اللّٰهُ لاَ شَرِيكَ لَهُ",
+     "لاَ إِلٰهَ إِلاَّ اللّٰهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ",
+     "لاَ إِلٰهَ إِلاَّ اللّٰهُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللّٰهِ"
+    ],
+    "ok": [
+     "La ilahe illallahu wahdehu wallahu ekber.",
+     "La ilahe illallahu wahdeh.",
+     "La ilahe illallahu la şerike leh.",
+     "La ilahe illallahu lehul-mulku we lehul-hamd.",
+     "La ilahe illallahu we la hawle we la kuwwete illa billah."
+    ]
+   },
+   {
+    "ar": "إِنَّ لِلْمُتَّقِينَ مَفَازًا ﴿٣١﴾ حَدَآئِقَ وَأَعْنَابًا ﴿٣٢﴾ وَكَوَاعِبَ أَتْرَابًا ﴿٣٣﴾ وَكَأْسًا دِهَاقًا ﴿٣٤﴾ لَّا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا كِذَّابًا ﴿٣٥﴾ جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا ﴿٣٦﴾ رَّبِّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا الرَّحْمَٰنِ ۖ لَا يَمْلِكُونَ مِنْهُ خِطَابًا ﴿٣٧﴾ يَوْمَ يَقُومُ الرُّوحُ وَالْمَلَآئِكَةُ صَفًّا ۖ لَّا يَتَكَلَّمُونَ إِلَّا مَنْ أَذِنَ لَهُ الرَّحْمَٰنُ وَقَالَ صَوَابًا ﴿٣٨﴾ ذَٰلِكَ الْيَوْمُ الْحَقُّ ۖ فَمَن شَآءَ اتَّخَذَ إِلَىٰ رَبِّهِ مَآبًا ﴿٣٩﴾ إِنَّآ أَنذَرْنَاكُمْ عَذَابًا قَرِيبًا يَوْمَ يَنظُرُ الْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ الْكَافِرُ يَا لَيْتَنِي كُنتُ تُرَابًا ﴿٤٠﴾",
+    "keep": 1
+   }
+  ]
  }
 }
