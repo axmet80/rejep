@@ -171,6 +171,7 @@ body:not(.okm) .ok.ok1{display:block}
 .tsd{display:flex;justify-content:center;gap:6px;margin:2px 0 4px}.tsd i{width:9px;height:9px;border-radius:9px;border:1px solid var(--gold)}.tsd i.on{background:var(--gold)}
 #tsb .ar>span{display:block;text-align:center;margin-bottom:6px}
 #tsb .ar{text-align:center}
+.tsimg{display:block;width:100%;height:auto;border-radius:10px;margin:4px 0 8px}
 body.okm #tsb .ar.keep{display:block}
 #tsb{position:relative}.mdc{position:absolute;margin:0!important;color:#ff5a4e!important;pointer-events:none}
 .tsno{padding:24px 8px;text-align:center;font:15px var(--sys);color:var(--mut)}
@@ -502,7 +503,7 @@ function draw(top){
  if(!S.length){$('tsh').innerHTML='';$('tsb').innerHTML='<p class="tsno">Bu namaz üçin zikirler entek goşulmady.</p>';$('tsf').innerHTML='';return}
  const s=S[i],v=c[i]||0,last=i===S.length-1;
  $('tsh').innerHTML=S.length>1?'<div class="tsd">'+S.map((_,j)=>'<i class="'+(j<=i?'on':'')+'"></i>').join('')+'</div><p class="tsn">'+(i+1)+' / '+S.length+'</p>':'';
- $('tsb').innerHTML=(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'');
+ $('tsb').innerHTML=(s.img?'<img class="tsimg" src="'+esc(s.img)+'" alt="'+esc(s.alt||'')+'">':'')+(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'');
  if(top)$('tsb').scrollTop=0;requestAnimationFrame(madd);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(madd));
  $('tsf').innerHTML=(s.n?'<button class="cnt'+(v>=s.n?' full':'')+'" id="tsc">'+v+' <small>/ '+s.n+'</small></button>':'')+
  '<div class="row">'+(S.length>1?'<button class="b" id="tsp"'+(i?'':' disabled')+'>‹ Öňki</button>':'')+(last?'<button class="b" id="tsok" style="background:var(--gold);color:var(--goldink)">✓ Okaldy</button>':'<button class="b" id="tsn">Indiki ›</button>')+'</div>'}
