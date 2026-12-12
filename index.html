@@ -181,6 +181,7 @@ body.okm #tsb .ar.keep{display:block}
 </style>
 </head>
 <body>
+<div class="gyb" id="gyb" hidden><img src="icons/icon-180.png" alt="" width="36" height="36"><p><b>Telefona goýuň</b><span>Nyşandan açylýar, internetsiz hem işleýär</span></p><button class="gyn" id="gyn">Nädip?</button><button class="gyx" id="gyx" aria-label="Ýap">×</button></div>
 <header class="top"><div class="in">
   <div class="nav">
     <button class="arw" id="pv" aria-label="Öňki gije"><span class="k">‹</span><small id="pvl"></small></button>
@@ -209,6 +210,7 @@ body.okm #tsb .ar.keep{display:block}
   <div id="W"><div class="cd empty">Ýüklenýär…</div></div>
   <div id="GD" hidden></div>
   <p class="foot">Tekstler: Evrâd-ı Mahmûdiyye, «Recep Ayı Mecmûası». Namaz wagtlary: «Namaz wagty» programmasy (Türkmenistanda tassyklanan). Bellikler diňe şu telefonda saklanýar.</p>
+  <button class="gyl" id="gyl"><img src="icons/icon-180.png" alt="" width="30" height="30"><span>Telefona nädip goýmaly?</span><i aria-hidden="true">›</i></button>
 </div></main>
 <div class="fs" id="fs" hidden role="dialog" aria-label="Uly tekst"><div class="fcard" id="fcard"><button class="fsx" id="fsx" aria-label="Ýap">✕</button><p class="fttl" id="fttl"></p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="fsc"></div></div></div>
 
@@ -535,6 +537,55 @@ document.addEventListener('click',e=>{
  else if(id==='tsn'){i++;draw(true)}else if(id==='tsp'){i--;draw(true)}
  else if(id==='tsok'){(D[day()]=D[day()]||{})[cur]=true;localStorage.setItem(K,JSON.stringify(D));close();deco();window.plan&&window.plan()}
 },true);
+}</script>
+<style>
+.gyb{display:flex;align-items:center;gap:10px;background:#0a2f2a;color:var(--ink);border-bottom:1px solid var(--line);padding:9px max(6px,env(safe-area-inset-right)) 9px max(14px,env(safe-area-inset-left))}
+.gyb[hidden],.gyl[hidden]{display:none}
+.gyb img{border-radius:9px;flex:none}
+.gyb p{flex:1;margin:0;font:13px/1.3 system-ui,sans-serif;color:var(--mut)}
+.gyb p b{display:block;font-size:14px;color:var(--ink)}
+.gyn{border:0;background:var(--gold);color:var(--goldink);border-radius:999px;padding:0 14px;min-height:36px;font:600 14px system-ui,sans-serif;cursor:pointer}
+.gyx{border:0;background:transparent;color:var(--mut);font:22px system-ui,sans-serif;width:40px;height:40px;cursor:pointer}
+.gyl{display:flex;align-items:center;gap:10px;margin:14px auto 0;border:1px solid var(--line);background:transparent;border-radius:14px;padding:7px 14px 7px 7px;min-height:44px;color:var(--gold);font:600 14px system-ui,sans-serif;cursor:pointer}
+.gyl img{border-radius:8px}
+#gy .fcard{gap:14px;padding:22px 16px 16px;overflow-y:auto}
+.gyh{display:flex;align-items:center;gap:14px;font:14px/1.4 system-ui,sans-serif;color:var(--mut)}
+.gyh img{border-radius:15px;flex:none}.gyh b{color:var(--ink)}
+.gyt{display:flex;gap:4px;background:var(--soft);border-radius:999px;padding:4px}
+.gyt button{flex:1;min-height:40px;border:0;border-radius:999px;background:transparent;color:var(--gold);font:600 14px system-ui,sans-serif;cursor:pointer}
+.gyt button.on{background:var(--gold);color:var(--goldink)}
+.gys{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;counter-reset:g}
+.gys li{display:flex;gap:12px;font:15px/1.45 system-ui,sans-serif;color:var(--ink);counter-increment:g}
+.gys li::before{content:counter(g);flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center;font:600 14px system-ui,sans-serif;margin-top:-2px}
+.gys svg{vertical-align:-3px}
+.gyf{font:13px/1.45 system-ui,sans-serif;color:var(--mut);background:var(--soft);border-radius:12px;padding:10px 12px}
+.gyf b{color:var(--ink)}
+.gyi{text-align:center;font:12px system-ui,sans-serif;color:var(--mut);margin:0}
+.gyok{width:100%;flex:none;border:0;background:var(--gold);color:var(--goldink);border-radius:999px;min-height:46px;font:600 16px system-ui,sans-serif;cursor:pointer}
+</style>
+<div class="fs" id="gy" hidden role="dialog" aria-label="Telefona goýmak"><div class="fcard"><button class="fsx" id="gyc" aria-label="Ýap">✕</button><p class="fttl">Telefona goýmak</p>
+<div class="gyh"><img src="icons/icon-180.png" alt="" width="64" height="64"><span>Baş ekranda <b>Namazlar</b> nyşany peýda bolar. Internetsiz hem açylýar.</span></div>
+<div class="gyt"><button id="gti">iPhone</button><button id="gta">Android</button></div>
+<div id="gpi"><ol class="gys"><li><span>Salgyny <b>Safari</b>-de açyň.</span></li><li><span>Aşakda ortadaky <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="#c9a227" stroke-width="2" stroke-linecap="round"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M6 11H5v10h14V11h-1"/></svg> <b>«Поделиться»</b> düwmesine basyň.</span></li><li><span>Sanawy aşak sürüň we <b>«На экран "Домой"»</b> saýlaň.</span></li><li><span>Sag ýokarda <b>«Добавить»</b> basyň.</span></li></ol>
+<p class="gyf" style="margin:14px 0 0">Telegram ýa-da WhatsApp içinden açan bolsaňyz: <b>«Открыть в Safari»</b> saýlaň, soň şu ädimleri ýerine ýetiriň.</p></div>
+<div id="gpa" hidden><ol class="gys"><li><span>Salgyny <b>Chrome</b>-da açyň.</span></li><li><span>Sag ýokarda <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="#c9a227"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg> basyň.</span></li><li><span><b>«Установить приложение»</b> saýlaň (ýok bolsa — <b>«Добавить на главный экран»</b>).</span></li><li><span><b>«Установить»</b> basyň.</span></li></ol>
+<p class="gyf" style="margin:14px 0 0">Samsung Internet: <b>☰ → «Добавить страницу» → «Главный экран»</b>. Telegram içinden açan bolsaňyz: <b>«Открыть в браузере»</b>.</p></div>
+<p class="gyi">Ilkinji gezek internet bilen açyň.</p>
+<button class="gyok" id="gyo">Düşnükli</button></div></div>
+<script>{
+const $=id=>document.getElementById(id),K='rejep1448-goy';
+const app=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+let off=false;try{off=localStorage.getItem(K)==='1'}catch(e){}
+if(!app&&!off)$('gyb').hidden=false;
+const tab=i=>{$('gpi').hidden=!i;$('gpa').hidden=i;$('gti').classList.toggle('on',i);$('gta').classList.toggle('on',!i)};
+const gy=$('gy');
+const open=()=>{tab(ios);gy.hidden=false;requestAnimationFrame(()=>gy.classList.add('show'))};
+const close=()=>{gy.classList.remove('show');setTimeout(()=>{gy.hidden=true},300)};
+$('gyn').onclick=open;$('gyl').onclick=open;$('gyc').onclick=close;$('gyo').onclick=close;
+gy.addEventListener('click',e=>{if(e.target===gy)close()});
+$('gti').onclick=()=>tab(true);$('gta').onclick=()=>tab(false);
+$('gyx').onclick=()=>{$('gyb').hidden=true;try{localStorage.setItem(K,'1')}catch(e){}};
 }</script>
 </body>
 </html>
