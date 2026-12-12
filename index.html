@@ -61,6 +61,8 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .pr .w{color:var(--hl);font-size:13.5px;font-style:italic}
 .pr .w b{display:block;font:600 12px var(--sys);font-style:normal;color:var(--gold);margin-top:1px}
 .pr .ck{color:var(--gold);text-align:right}
+.pr .ac{font:600 12px var(--sys);font-style:normal;white-space:nowrap;border:1px solid var(--gold);border-radius:999px;padding:3px 8px}
+.pr:has(.ac){grid-template-columns:96px minmax(0,1fr) auto}
 .pr.ok{opacity:.55}.pr.ok .t{text-decoration:line-through}
 .times{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;margin-top:12px;padding:8px 4px;border-radius:12px;background:rgba(255,255,255,.08);text-align:center}
 .times span{font:11px var(--sys);color:var(--hl)}
@@ -174,6 +176,7 @@ body:not(.okm) .ok.ok1{display:block}
 .tsimg{display:block;width:100%;height:auto;border-radius:10px;margin:4px 0 8px}
 body.okm #tsb .ar.keep{display:block}
 #tsb{position:relative}.mdc{position:absolute;margin:0!important;color:#ff5a4e!important;pointer-events:none}
+#tsb .ar{font-size:calc(34px*var(--z,1)*var(--k,1))}#tsb .ok{font-size:calc(24px*var(--z,1)*var(--k,1))}#tsb .mn{font-size:calc(16px*var(--z,1)*var(--k,1))}
 .tsno{padding:24px 8px;text-align:center;font:15px var(--sys);color:var(--mut)}
 </style>
 </head>
@@ -295,7 +298,7 @@ function zikrH(){
   '<div class="days" aria-label="Aýyň günleri">'+dots+'</div><p class="dcap">altyn — okaldy · ýarym — 100-e ýetmedi</p>'+(v>=100?hide('zikr'):'')+'</article>';
 }
 function DT(n){const m=DATA.months[n.hy+'-'+String(n.hm).padStart(2,'0')];return m&&m.timed&&n.hd>=2?m.timed:null}
-function secO(s){const N=DATA.times?DATA.times.names:[];if(!s.win)return 50;const a=s.win[0];if(a==null)return -1;return N.indexOf(a.replace('+',''))+(a.endsWith('+')?6:0)}
+function secO(s){const N=DATA.times?DATA.times.names:[];if(!s.win)return 50;const a=s.win[0];if(a==null)return -1;const m=/^(.+)\+(\d+)$/.exec(a);if(m)return N.indexOf(m[1])+.5;return N.indexOf(a.replace('+',''))+(a.endsWith('+')?6:0)}
 function baseSecs(n){const T=DT(n);const s=(T?T.secs:[]).concat(n.secs);return s.map((x,i)=>[x,i]).sort((a,b)=>secO(a[0])-secO(b[0])||a[1]-b[1]).map(a=>a[0])}
 function itemsOf(n){const T=DT(n),ks=baseSecs(n).map(s=>s.k);return (T?T.items:[]).concat(n.items).map((x,i)=>[x,i]).sort((a,b)=>ks.indexOf(a[0].sec)-ks.indexOf(b[0].sec)||a[1]-b[1]).map(a=>a[0])}
 function secsOf(n){const s=baseSecs(n);if(zikrInfo())s.unshift({k:'Z',label:'Gün dowamynda',w:'Gün dowamynda',p:'Günüň zikri ×100'+(zikrInfo().m.wird?' · Günüň wirdi':'')});return s}
@@ -316,10 +319,13 @@ function prayerNow(){
  const tm=TT(add(day,1));return {cur,next:'Ertir',left:tm?at(add(day,1),tm[0])-now:null};
 }
 const isToday=()=>night().eve===iso(todayEve());
+// "Gün+30" = Gün wagtyndan 30 minut soň
+const tOf=(r,nm)=>{const m=/^(.+)\+(\d+)$/.exec(nm);if(!m)return r[tIdx(nm)];const b=r[tIdx(m[1])];if(!b)return null;const [h,mi]=b.split(':').map(Number),x=h*60+mi+ +m[2];return String(Math.floor(x/60)%24).padStart(2,'0')+':'+String(x%60).padStart(2,'0')};
 function secWin(s){
  const n=night(),e=pd(n.eve),r=TT(e);if(!s.win||!r)return null;
  const [a,b]=s.win,nx=TT(add(e,1))||r;
- const tA=a?r[tIdx(a)]:null,tB=b==='Ertir+'?nx[0]:b?r[tIdx(b)]:null;
+ const tA=a?tOf(r,a):null,tB=b==='Ertir+'?nx[0]:b?tOf(r,b):null;
+ if(a&&!b)return {text:tA+' – …',from:at(e,tA),to:at(e,tA),point:true};
  const text=a===b?tA:(tA?tA:'…')+' – '+tB;
  const from=a?at(e,tA):new Date(e),to=b==='Ertir+'?at(add(e,1),tB):at(e,tB);
  return {text,from,to,point:a===b};
@@ -350,9 +356,12 @@ function header(){
  $('about').hidden=!n.about;$('about').textContent=n.about||'';
  times();
 }
+const tesD=()=>{try{return JSON.parse(localStorage.getItem('rejep1448-tesbih')||'{}')}catch(e){return {}}};
 function plan(){
  const n=night(),T=DATA.times&&DATA.times.ashgabat[n.eve],nm=DATA.times?DATA.times.names:[];
  const row=s=>{
+  if(s.tes){const W=secWin(s),tm=W?W.text:'',ok=!!((tesD()[n.eve]||{})[s.tes]);
+   return '<button class="pr'+(ok?' ok':'')+'" data-tes="'+esc(s.tes)+'"><span class="w">'+esc(s.w)+(tm?'<b>'+tm+'</b>':'')+'</span><span class="t">'+esc(s.p||'')+'</span><span class="ck">'+(ok?'✓':'<i class="ac">aç ›</i>')+'</span></button>'}
   const its=s.k==='Z'?[1]:ITEMS.filter(i=>i.sec===s.k);if(!its.length)return '';
   const ok=s.k==='Z'?zv(zikrInfo().date)>=100&&(!zikrInfo().m.wird||wDone(zikrInfo().date)):its.every(isDone),W=secWin(s),tm=W?W.text:'';
   return '<button class="pr'+(ok?' ok':'')+(secNow(s)?' cur':'')+'" data-go="'+s.k+'"><span class="w">'+esc(s.w)+(tm?'<b>'+tm+'</b>':'')+'</span><span class="t">'+esc(s.p||'')+'</span><span class="ck">'+(ok?'✓':'○')+'</span></button>';
@@ -362,6 +371,7 @@ function plan(){
  const rows=(nr?'<p class="pg">Namazlar</p>'+nr:'')+(zr?'<p class="pg">Zikrler</p>'+zr:'');
  $('plan').hidden=!rows;$('plan').innerHTML='<h2>'+esc(n.planTitle||'Plan')+'</h2>'+rows;
 }
+window.plan=()=>{try{plan()}catch(e){}};
 function render(){
  const n=night(),secs=secsOf(n);ITEMS=itemsOf(n);let h='',last='';
  ITEMS.forEach(it=>{if(isDone(it)||ZK.has(it.sec))return;if(it.sec!==last){const s=secs.find(z=>z.k===it.sec)||{label:it.sec};const W=s.win?secWin(s):null;h+='<div class="sec'+(s.big?' big':'')+(s.win&&secNow(s)?' now':'')+'" id="s-'+s.k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>';last=it.sec}h+=cardH(it)});
@@ -435,6 +445,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.w!==undefined){wClick(b.closest('[data-w]'));return}
  if(b.dataset.open){OPEN[b.dataset.open]=true;renderG();return}
  if(b.dataset.close){OPEN[b.dataset.close]=false;renderG();window.scrollTo(0,$('c-'+b.dataset.close).getBoundingClientRect().top+scrollY-80);return}
+ if(b.dataset.tes){window.tesOpen&&window.tesOpen(b.dataset.tes);return}
  if(b.dataset.go){if(b.dataset.go==='Z'){tab(false);window.scrollTo(0,$('GD').getBoundingClientRect().top+scrollY-60)}else{const z=ZK.has(b.dataset.go);tab(!z);go(b.dataset.go)}return}
  if(b.dataset.i){const it=byId(b.dataset.i),k=+b.dataset.k,p=it.parts[k],s=st(it.id);let v=s.p[k]||0;
   if(b.dataset.j!==undefined){const j=+b.dataset.j;v=(v===j+1)?j:j+1;s.p[k]=v;save();
@@ -489,7 +500,7 @@ const vib=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(x){}};
 function deco(){const cells=document.querySelectorAll('#times .times>div');if(!cells.length)return;const d=D[day()]||{};
  cells.forEach(el=>{const nm=el.querySelector('span').textContent;if(P.includes(nm)){el.classList.add('tp');el.classList.toggle('dn',!!d[nm])}});
  if(!document.querySelector('.thint')){const p=document.createElement('p');p.className='thint';p.textContent='Namazdan soňky zikirler üçin namazyň wagtyna basyň';document.querySelector('#times .times').after(p)}}
-window.tesDeco=deco;
+window.tesDeco=deco;window.tesOpen=nm=>open(nm);
 function madd(){const b=$('tsb');b.querySelectorAll('.mdc').forEach(x=>x.remove());const a=b.querySelector('.ar.keep');if(!a)return;
  const ar=a.getBoundingClientRect(),fs=parseFloat(getComputedStyle(a).fontSize),R=[];
  const tw=document.createTreeWalker(a,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode()){const s=n.data;for(let i=1;i<s.length;i++)if(s[i]==='\u0653'){
@@ -498,16 +509,23 @@ function madd(){const b=$('tsb');b.querySelectorAll('.mdc').forEach(x=>x.remove(
   R.push('M'+x0+' '+y0+'H'+x1+'V'+y1+'H'+x0+'Z')}}
  if(!R.length)return;const c=a.cloneNode(true);c.classList.add('mdc');c.style.left=a.offsetLeft+'px';c.style.top=a.offsetTop+'px';c.style.width=a.offsetWidth+'px';
  c.style.clipPath=c.style.webkitClipPath="path('"+R.join('')+"')";b.appendChild(c)}
-addEventListener('resize',()=>{if(!$('ts').hidden)madd()});
+function fit(){const b=$('tsb');b.style.setProperty('--k',1);if($('ts').hidden)return;
+ const z=parseFloat(getComputedStyle(document.body).getPropertyValue('--z'))||1,kmin=Math.min(1,Math.max(.45,19/(34*z)));
+ let lo=kmin,hi=1;if(b.scrollHeight<=b.clientHeight+1)return;
+ for(let g=0;g<8;g++){const m=(lo+hi)/2;b.style.setProperty('--k',m);if(b.scrollHeight<=b.clientHeight+1)lo=m;else hi=m}
+ b.style.setProperty('--k',lo)}
+const refit=()=>{fit();madd()};
+addEventListener('resize',()=>{if(!$('ts').hidden)refit()});
+new MutationObserver(()=>{if(!$('ts').hidden)requestAnimationFrame(refit)}).observe(document.body,{attributes:true,attributeFilter:['class','style']});
 function draw(top){
  if(!S.length){$('tsh').innerHTML='';$('tsb').innerHTML='<p class="tsno">Bu namaz üçin zikirler entek goşulmady.</p>';$('tsf').innerHTML='';return}
  const s=S[i],v=c[i]||0,last=i===S.length-1;
  $('tsh').innerHTML=S.length>1?'<div class="tsd">'+S.map((_,j)=>'<i class="'+(j<=i?'on':'')+'"></i>').join('')+'</div><p class="tsn">'+(i+1)+' / '+S.length+'</p>':'';
  $('tsb').innerHTML=(s.img?'<img class="tsimg" src="'+esc(s.img)+'" alt="'+esc(s.alt||'')+'">':'')+(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'');
- if(top)$('tsb').scrollTop=0;requestAnimationFrame(madd);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(madd));
+ if(top)$('tsb').scrollTop=0;requestAnimationFrame(refit);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(refit));
  $('tsf').innerHTML=(s.n?'<button class="cnt'+(v>=s.n?' full':'')+'" id="tsc">'+v+' <small>/ '+s.n+'</small></button>':'')+
  '<div class="row">'+(S.length>1?'<button class="b" id="tsp"'+(i?'':' disabled')+'>‹ Öňki</button>':'')+(last?'<button class="b" id="tsok" style="background:var(--gold);color:var(--goldink)">✓ Okaldy</button>':'<button class="b" id="tsn">Indiki ›</button>')+'</div>'}
-function open(nm){cur=nm;S=TES()[nm]||[];i=0;c=[];$('tst').textContent=nm+' namazyndan soň';draw(true);const t=$('ts');t.hidden=false;document.body.classList.add('fso');requestAnimationFrame(()=>t.classList.add('show'))}
+function open(nm){cur=nm;S=TES()[nm]||[];i=0;c=[];$('tst').textContent=P.includes(nm)?nm+' namazyndan soň':nm;draw(true);const t=$('ts');t.hidden=false;document.body.classList.add('fso');requestAnimationFrame(()=>{t.classList.add('show');refit()})}
 function close(){const t=$('ts');t.classList.remove('show');setTimeout(()=>{t.hidden=true;document.body.classList.remove('fso')},300)}
 document.addEventListener('click',e=>{
  const cell=e.target.closest('#times .times>div.tp');if(cell){open(cell.querySelector('span').textContent);return}
@@ -515,7 +533,7 @@ document.addEventListener('click',e=>{
  if(id==='tsx'||e.target.id==='ts')close();
  else if(id==='tsc'){const s=S[i];c[i]=Math.min(s.n,(c[i]||0)+1);if(c[i]>=s.n){vib(60);draw();if(i<S.length-1)setTimeout(()=>{i++;draw(true)},350)}else{vib(8);draw()}}
  else if(id==='tsn'){i++;draw(true)}else if(id==='tsp'){i--;draw(true)}
- else if(id==='tsok'){(D[day()]=D[day()]||{})[cur]=true;localStorage.setItem(K,JSON.stringify(D));close();deco()}
+ else if(id==='tsok'){(D[day()]=D[day()]||{})[cur]=true;localStorage.setItem(K,JSON.stringify(D));close();deco();window.plan&&window.plan()}
 },true);
 }</script>
 </body>

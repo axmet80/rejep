@@ -113,12 +113,23 @@
       ]
      },
      {
+      "k": "IS",
+      "label": "Işrak",
+      "w": "Işrak",
+      "p": "Işrak zikirleri",
+      "tes": "Işrak",
+      "win": [
+       "Gün+30",
+       null
+      ]
+     },
+     {
       "k": "R60",
       "label": "Günüň 2 rekagaty",
       "w": "Günüň 2 rekagaty",
       "p": "Fatiha, Yhlas ×3, Kafirun ×3 · doga",
       "win": [
-       "Ertir",
+       "Gün+30",
        "Ýassy"
       ]
      }
