@@ -116,11 +116,11 @@
       "k": "IS",
       "label": "Işrak",
       "w": "Işrak",
-      "p": "Işrak zikirleri",
-      "tes": "Işrak",
+      "p": "Işraga çenli zikrler",
+      "tes": "Işraga çenli zikrler",
       "win": [
        "Gün+30",
-       null
+       "Gün+30"
       ]
      },
      {
@@ -131,6 +131,17 @@
       "win": [
        "Gün+30",
        "Ýassy"
+      ]
+     },
+     {
+      "k": "IF",
+      "label": "Agşam · iftar wagty",
+      "w": "Iftar",
+      "p": "Iftar dogasy",
+      "tes": "Iftar",
+      "win": [
+       "Agşam",
+       "Agşam"
       ]
      }
     ],
@@ -722,17 +733,6 @@
      ]
     },
     {
-     "k": "I",
-     "label": "Agşam · iftar wagty",
-     "w": "Iftar",
-     "p": "Iftar dogasy",
-     "at": "Agşam",
-     "win": [
-      "Agşam",
-      "Agşam"
-     ]
-    },
-    {
      "k": "A1",
      "label": "Agşam namazyndan soň",
      "big": true,
@@ -783,26 +783,6 @@
       }
      ],
      "any": true
-    },
-    {
-     "id": "iftar",
-     "sec": "I",
-     "t": "Iftar dogasy",
-     "pill": "1 gezek",
-     "note": "Iftar edilýän wagty okalýar.",
-     "ar": [
-      "يَا عَظ۪يمُ يَا عَظ۪يمُ! أَنْتَ إِلٰه۪ي لاَ إِلٰهَ غَيْرُكَ",
-      "اِغْفِرْ لِي الذَّنْبَ الْعَظ۪يمَ",
-      "فَإِنَّهُ لَا يَغْفِرُ الذَّنْبَ الْعَظ۪يمَ إِلَّا الْعَظ۪يمُ"
-     ],
-     "ok": "Ýä Azym, ýä Azym! Ente ilähi la ilähe gaýruk, igfir liz-zenbel-azym, fe innehu la ýagfiruz-zenbel-azyme illel-Azym.",
-     "mn": "Eý Beýik Allah! Eý Beýik Allah! Meniň Ilähym diňe Sensiň, Senden başga hudaý ýokdur. Meniň uly günämi bagyşla, çünki uly günäni Beýikden (Senden) başga hiç kim bagyşlap bilmez.",
-     "parts": [
-      {
-       "t": "x",
-       "lab": "Okadym"
-      }
-     ]
     },
     {
      "id": "n27b",
@@ -1349,6 +1329,58 @@
     "ok": "Ýa Haýýu ýa Kaýýum, bi-rahmetike estegys, fe-aslyh li şe'ni kullehu, we la tekilni ila nefsi tarfete aýn.",
     "mn": "Eý Haý we Kaýýum bolan Allahym! Diňe Seniň rahmetiňe sygynýaryn. Ähli işlerimi düzet we meni göz açyp-ýumasy salym hem nebsime goýma."
    }
+  ],
+  "Iftar": [
+   {
+    "ar": [
+     "يَا عَظ۪يمُ يَا عَظ۪يمُ! أَنْتَ إِلٰه۪ي لاَ إِلٰهَ غَيْرُكَ",
+     "اِغْفِرْ لِي الذَّنْبَ الْعَظ۪يمَ",
+     "فَإِنَّهُ لَا يَغْفِرُ الذَّنْبَ الْعَظ۪يمَ إِلَّا الْعَظ۪يمُ"
+    ],
+    "ok": "Ýä Azym, ýä Azym! Ente ilähi la ilähe gaýruk, igfir liz-zenbel-azym, fe innehu la ýagfiruz-zenbel-azyme illel-Azym.",
+    "mn": "Eý Beýik Allah! Eý Beýik Allah! Meniň Ilähym diňe Sensiň, Senden başga hudaý ýokdur. Meniň uly günämi bagyşla, çünki uly günäni Beýikden (Senden) başga hiç kim bagyşlap bilmez."
+   }
   ]
- }
+ },
+ "yatlatma": [
+  {
+   "_bellik": "onden — näçe gün öňünden görkezmeli (null = görkezme). gije:true — gijesi agşam başlaýar. Tekst we çeşme ulanyjydan."
+  },
+  {
+   "eve": "2026-12-23",
+   "ad": "Istiftah gijesi",
+   "bel": "Rejebiň 15-nji gijesi",
+   "gije": true,
+   "onden": null,
+   "tx": "",
+   "src": ""
+  },
+  {
+   "eve": "2026-12-24",
+   "ad": "Rejebiň 15-nji güni",
+   "bel": "Rejebiň ortasy",
+   "gije": false,
+   "onden": null,
+   "tx": "",
+   "src": ""
+  },
+  {
+   "eve": "2027-01-04",
+   "ad": "Miraç gijesi",
+   "bel": "Rejebiň 27-nji gijesi",
+   "gije": true,
+   "onden": null,
+   "tx": "",
+   "src": ""
+  },
+  {
+   "eve": "2027-01-05",
+   "ad": "Miraç güni",
+   "bel": "Rejebiň 27-nji güni",
+   "gije": false,
+   "onden": null,
+   "tx": "",
+   "src": ""
+  }
+ ]
 }

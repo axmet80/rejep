@@ -181,6 +181,7 @@ body.okm #tsb .ar.keep{display:block}
 </style>
 </head>
 <body>
+<button class="yt" id="yt" hidden><span class="yts">✦</span><span class="ytp"><b id="ytb"></b><small id="ytd"></small></span><i>›</i></button>
 <div class="gyb" id="gyb" hidden><img src="icons/icon-180.png" alt="" width="36" height="36"><p><b>Telefona goýuň</b><span>Nyşandan açylýar, internetsiz hem işleýär</span></p><button class="gyn" id="gyn">Nädip?</button><button class="gyx" id="gyx" aria-label="Ýap">×</button></div>
 <header class="top"><div class="in">
   <div class="nav">
@@ -483,7 +484,33 @@ let HID=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)H
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&$('wake').classList.contains('on')&&!lock)toggleWake($('wake'))});
 try{if(localStorage.getItem('rejep-mode')==='ok'){document.body.classList.add('okm');$('mode').textContent='Arapça'}const z=localStorage.getItem('rejep-z');if(z)document.body.style.setProperty('--z',z)}catch(x){}
 
-fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};fillDays();show(pickNight())})
+/* ---------- ýatlatma: ýakyn gelýän aýratyn gün (ýokarky altyn zolak + penjire) ---------- */
+let YT=null;
+function yat(){
+ const b=document.getElementById('yt');if(!b)return;const td=todayEve();YT=null;
+ for(const y of (DATA.yatlatma||[])){if(!y.eve||y.onden==null)continue;const k=Math.round((pd(y.eve)-td)/864e5);if(k<0||k>y.onden)continue;if(!YT||k<YT.k)YT={y,k}}
+ if(!YT){b.hidden=true;return}
+ const {y,k}=YT,g=y.gije,d=pd(y.eve);
+ YT.when=k===0?(g?'Şu agşam':'Şu gün'):k===1?(g?'Ertir agşam':'Ertir'):k+' günden';
+ YT.date=d.getDate()+' '+GREG[d.getMonth()]+(g?' agşamy':'');
+ document.getElementById('ytb').textContent=YT.when+': '+y.ad;document.getElementById('ytd').textContent=YT.date;b.hidden=false;
+}
+function yatOpen(){
+ if(!YT)return;const {y,k}=YT,r=TT(y.eve),$$=id=>document.getElementById(id),w=$$('yw');
+ $$('ywt').textContent=k>1?'Ýakynda · '+YT.when:YT.when;$$('ywn').textContent=y.ad;
+ $$('ywd').textContent=(y.bel?y.bel+' · ':'')+YT.date.replace(' agşamy','')+(y.gije&&r?', Agşam '+r[4]:'');
+ $$('ywx').textContent=y.tx||'';$$('ywx').hidden=!y.tx;$$('yws').textContent=y.src||'';$$('yws').hidden=!y.src;
+ $$('ywg').hidden=DATA.nights.findIndex(n=>n.eve===y.eve)<0;
+ w.hidden=false;requestAnimationFrame(()=>w.classList.add('show'));
+}
+function yatClose(){const w=document.getElementById('yw');w.classList.remove('show');setTimeout(()=>{w.hidden=true},300)}
+document.addEventListener('click',e=>{
+ if(e.target.closest('#yt')){yatOpen();return}
+ const w=document.getElementById('yw');if(!w||w.hidden||!e.target.closest('#yw'))return;
+ if(e.target===w||e.target.closest('#ywc'))yatClose();
+ else if(e.target.closest('#ywg')){const i=DATA.nights.findIndex(n=>n.eve===YT.y.eve);yatClose();if(i>=0){show(i);window.scrollTo(0,0)}}
+});
+fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};fillDays();show(pickNight());yat()})
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 }
@@ -587,5 +614,19 @@ gy.addEventListener('click',e=>{if(e.target===gy)close()});
 $('gti').onclick=()=>tab(true);$('gta').onclick=()=>tab(false);
 $('gyx').onclick=()=>{$('gyb').hidden=true;try{localStorage.setItem(K,'1')}catch(e){}};
 }</script>
+<style>
+.yt{display:flex;align-items:center;gap:10px;width:100%;border:0;background:var(--gold);color:var(--goldink);padding:10px max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left));text-align:left;cursor:pointer;font:600 14px/1.25 system-ui,sans-serif}
+.yt[hidden],#ywx[hidden],#yws[hidden],#ywg[hidden]{display:none}
+.yts{font-size:17px}.ytp{flex:1}.ytp small{display:block;font-weight:400;font-size:12.5px}.yt i{font-style:normal;font-size:20px}
+#yw .fcard{display:flex;flex-direction:column;gap:10px;padding:24px 18px 18px}
+.ywn{margin:0;text-align:center;font:600 24px/1.25 var(--serif);color:var(--ink)}
+.ywd{margin:0;text-align:center;font:13px system-ui,sans-serif;color:var(--mut)}
+.ywx{margin:6px 0 0;font:17px/1.55 var(--serif);color:var(--ink)}
+.yws{margin:0;font:12px system-ui,sans-serif;color:var(--mut)}
+.ywg{margin-top:8px;width:100%;border:0;background:var(--gold);color:var(--goldink);border-radius:999px;min-height:46px;font:600 16px system-ui,sans-serif;cursor:pointer}
+</style>
+<div class="fs" id="yw" hidden role="dialog" aria-label="Ýatlatma"><div class="fcard"><button class="fsx" id="ywc" aria-label="Ýap">✕</button><p class="fttl" id="ywt"></p><p class="forn">✦ ─── ✦ ─── ✦</p>
+<p class="ywn" id="ywn"></p><p class="ywd" id="ywd"></p><p class="ywx" id="ywx"></p><p class="yws" id="yws"></p>
+<button class="ywg" id="ywg">Şol güne geç ›</button></div></div>
 </body>
 </html>
