@@ -188,6 +188,7 @@ body.okm #tsb .ar.keep{display:block}
 </style>
 </head>
 <body>
+<button class="yt up" id="up" hidden><span class="yts">⟳</span><span class="ytp"><b>Täze wersiýa bar</b><small>Basyň — sahypa täzelenýär</small></span><span class="upb">Täzele</span></button>
 <button class="yt" id="yt" hidden><span class="yts">✦</span><span class="ytp"><b id="ytb"></b><small id="ytd"></small></span><i>›</i></button>
 <div class="gyb" id="gyb" hidden><img src="icons/icon-180.png" alt="" width="36" height="36"><p><b>Telefona goýuň</b><span>Nyşandan açylýar, internetsiz hem işleýär</span></p><button class="gyn" id="gyn">Nädip?</button><button class="gyx" id="gyx" aria-label="Ýap">×</button></div>
 <header class="top"><div class="in">
@@ -539,6 +540,7 @@ function yatOpen(){
 }
 function yatClose(){const w=document.getElementById('yw');w.classList.remove('show');setTimeout(()=>{w.hidden=true},300)}
 document.addEventListener('click',e=>{
+ if(e.target.closest('#up')){const go=()=>location.reload();try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}return}
  if(e.target.closest('#yt')){yatOpen();return}
  const w=document.getElementById('yw');if(!w||w.hidden||!e.target.closest('#yw'))return;
  if(e.target===w||e.target.closest('#ywc'))yatClose();
@@ -547,6 +549,10 @@ document.addEventListener('click',e=>{
 fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};fillDays();show(pickNight());yat()})
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
+/* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
+const VER=31;
+function verCheck(){if(navigator.onLine===false)return;fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(s=>{const m=/rejep-v(\d+)/.exec(s);const b=document.getElementById('up');if(b&&m)b.hidden=!(+m[1]>VER)}).catch(()=>{})}
+setTimeout(verCheck,2500);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')verCheck()});
 }
 </script>
 <script data-goatcounter="https://rejep.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -651,6 +657,7 @@ $('gyx').onclick=()=>{$('gyb').hidden=true;try{localStorage.setItem(K,'1')}catch
 }</script>
 <style>
 .yt{display:flex;align-items:center;gap:10px;width:100%;border:0;background:var(--gold);color:var(--goldink);padding:10px max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left));text-align:left;cursor:pointer;font:600 14px/1.25 system-ui,sans-serif}
+.yt.up{background:var(--green);color:#fff;border-bottom:1px solid var(--gold)}.upb{background:var(--gold);color:var(--goldink);border-radius:999px;padding:7px 14px;font-weight:700}
 .yt[hidden],#ywx[hidden],#yws[hidden],#ywg[hidden]{display:none}
 .yts{font-size:17px}.ytp{flex:1}.ytp small{display:block;font-weight:400;font-size:12.5px}.yt i{font-style:normal;font-size:20px}
 #yw .fcard{display:flex;flex-direction:column;gap:10px;padding:24px 18px 18px}
