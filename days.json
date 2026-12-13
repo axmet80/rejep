@@ -1615,5 +1615,19 @@
   "src": "Muhammed Hakky en-Nazilli · Cübbeli Hoca, «Yasin Cüzü», s. 28",
   "sura": "Fatiha-i şerif",
   "sura_ar": "سُورَةُ الْفَاتِحَةِ"
- }
+ },
+ "fazilet": [
+  {
+   "id": "rejep-4-gun-oraza",
+   "date": "2026-12-13",
+   "ad": "Rejepde 4 gün oraza",
+   "tx": [
+    "Resulullah (sallallahu aleýhi we sellem) şeýle buýurdy:",
+    "«Rejepden dört gün oraza tutan adam ähli beladan, dälilikden, pes we alapes keselinden we Mesih-Dejjalyň fitnesinden aman galar.",
+    "Ýokarda agzalanlaryň sogaby ýaly sogap alar; mundan başga-da halys akyl eýesi, köp toba edýän bendeleriň sogabyny hem alar we ilkinji halas bolanlaryň arasynda amal depderi oňa berler.»"
+   ],
+   "src": "Receb risalesinden"
+  }
+ ],
+ "_bellik_fazilet": "fazilet: ulanyjy iberýär (türkçe), Claude türkmençä terjime edýär. Her tekst bir gezek görkezilýär (date-den başlap, günde biri)."
 }

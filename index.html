@@ -538,6 +538,17 @@ function yatOpen(){
  $$('ywg').hidden=DATA.nights.findIndex(n=>n.eve===y.eve)<0;
  w.hidden=false;requestAnimationFrame(()=>w.classList.add('show'));
 }
+/* ---------- fazilet: günde bir gezek, ilkinji açylanda (görkezilen tekst gaýtalanmaýar) ---------- */
+function faz(){
+ try{
+  const L=DATA.fazilet||[],td=iso(todayEve());if(!L.length||!window.tesOpen)return;
+  const k='rejep1448-faz',s=JSON.parse(localStorage.getItem(k)||'{}');s.seen=s.seen||[];
+  if(s.last===td)return;
+  const f=L.find(x=>x.id&&x.date<=td&&!s.seen.includes(x.id));if(!f)return;
+  s.seen.push(f.id);s.last=td;localStorage.setItem(k,JSON.stringify(s));
+  window.REJEP_TES[f.ad]=[{mn:f.tx,src:f.src,btn:'Ýap'}];tesOpen(f.ad);
+ }catch(x){}
+}
 function yatClose(){const w=document.getElementById('yw');w.classList.remove('show');setTimeout(()=>{w.hidden=true},300)}
 document.addEventListener('click',e=>{
  if(e.target.closest('#up')){const go=()=>location.reload();try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}return}
@@ -546,11 +557,11 @@ document.addEventListener('click',e=>{
  if(e.target===w||e.target.closest('#ywc'))yatClose();
  else if(e.target.closest('#ywg')){const i=DATA.nights.findIndex(n=>n.eve===YT.y.eve);yatClose();if(i>=0){show(i);window.scrollTo(0,0)}}
 });
-fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};fillDays();show(pickNight());yat()})
+fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};fillDays();show(pickNight());yat();setTimeout(faz,700)})
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=31;
+const VER=32;
 function verCheck(){if(navigator.onLine===false)return;fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(s=>{const m=/rejep-v(\d+)/.exec(s);const b=document.getElementById('up');if(b&&m)b.hidden=!(+m[1]>VER)}).catch(()=>{})}
 setTimeout(verCheck,2500);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')verCheck()});
 }
@@ -594,7 +605,7 @@ function draw(top){
  $('tsb').innerHTML=(s.img?'<img class="tsimg" src="'+esc(s.img)+'" alt="'+esc(s.alt||'')+'">':'')+(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'')+(s.src?'<p class="src">'+esc(s.src)+'</p>':'');
  if(top)$('tsb').scrollTop=0;requestAnimationFrame(refit);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(refit));
  $('tsf').innerHTML=(s.n?'<button class="cnt'+(v>=s.n?' full':'')+'" id="tsc">'+v+' <small>/ '+s.n+'</small></button>':'')+
- '<div class="row">'+(S.length>1?'<button class="b" id="tsp"'+(i?'':' disabled')+'>‹ Öňki</button>':'')+(last?'<button class="b" id="tsok" style="background:var(--gold);color:var(--goldink)">✓ Okaldy</button>':'<button class="b" id="tsn">Indiki ›</button>')+'</div>'}
+ '<div class="row">'+(S.length>1?'<button class="b" id="tsp"'+(i?'':' disabled')+'>‹ Öňki</button>':'')+(last?'<button class="b" id="tsok" style="background:var(--gold);color:var(--goldink)">'+(s.btn?esc(s.btn):'✓ Okaldy')+'</button>':'<button class="b" id="tsn">Indiki ›</button>')+'</div>'}
 function open(nm){cur=nm;S=TES()[nm]||[];i=0;c=[];$('tst').textContent=P.includes(nm)?nm+' namazyndan soň':nm;draw(true);const t=$('ts');t.hidden=false;document.body.classList.add('fso');requestAnimationFrame(()=>{t.classList.add('show');refit()})}
 function close(){const t=$('ts');t.classList.remove('show');setTimeout(()=>{t.hidden=true;document.body.classList.remove('fso')},300)}
 document.addEventListener('click',e=>{
