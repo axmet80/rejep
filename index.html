@@ -83,6 +83,10 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .b{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid rgba(201,162,39,.6);background:transparent;color:#fff;font:600 14px var(--sys);cursor:pointer}
 .b.on{background:var(--gold);border-color:var(--gold);color:var(--goldink)}
 #tabW,#tabG{flex:1 1 40%}
+.bar .brk{flex-basis:100%;height:0}
+.b.dg{width:48px;padding:0;border:1.5px solid var(--gold);color:var(--gold);display:inline-flex;align-items:center;justify-content:center}
+.b.dg svg{width:26px;height:26px}
+.b.dg.dn{background:var(--gold);color:var(--goldink)}
 
 /* ---- kartoçkalar ---- */
 main{padding:4px max(14px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
@@ -201,6 +205,8 @@ body.okm #tsb .ar.keep{display:block}
 <div class="bar"><div class="in">
   <button class="b on" id="tabW">Namazlar</button>
   <button class="b" id="tabG">Günlük zikrler</button>
+  <span class="brk" aria-hidden="true"></span>
+  <button class="b dg" id="dg" aria-label="Günüň dogasy" title="Günüň dogasy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C9.5 5 6.5 5 3.5 6v9.5c3-1 6-1 8.5.5 2.5-1.5 5.5-1.5 8.5-.5V6c-3-1-6-1-8.5.5zM12 6.5V16"/><path d="M6 21l12-4.5M18 21L6 16.5"/></svg></button>
   <button class="b" id="mode">Okalyşy</button>
   <button class="b" id="zm" aria-label="Harpy kiçelt">A−</button>
   <button class="b" id="zp" aria-label="Harpy ulalt">A+</button>
@@ -260,6 +266,23 @@ function zikrInfo(){
  return {z,day,date:n.eve,first:add(pd(n.eve),-(day-1)),m};
 }
 const zv=k=>+G[k]||0;
+/* ---------- Fatiha wirdi: hijri aýyň ilkinji ýekşenbesinden 7 gün (70→10) ---------- */
+function fwInfo(){
+ const F=DATA.fatiha,n=night();if(!F||!F.start)return null;
+ const i=Math.round((pd(n.eve)-pd(F.start))/864e5);if(i<0||i>=F.counts.length)return null;
+ return {F,i,n:F.counts[i],date:n.eve,k:'fw:'+n.eve};
+}
+function fwH(f){
+ const v=zv(f.k),F=f.F;
+ if(v>=f.n&&!OPEN.fw)return mini('fw','Fatiha wirdi okaldy · '+f.n);
+ const d0=pd(F.start),d1=add(d0,F.counts.length-1);let dots='';
+ F.counts.forEach((c,j)=>{const x=zv('fw:'+iso(add(d0,j)));dots+='<i class="'+(x>=c?'dk':x>0?'half':'')+(j===f.i?' now':'')+'">'+c+'</i>'});
+ return '<article class="cd" id="c-fw"><div class="hd"><h3>Fatiha wirdi</h3><span class="pill">'+f.n+' gezek</span></div>'+
+  '<p class="note">'+esc(F.note)+' Bu gün '+ORD(f.i+1)+' gün.</p>'+
+  (F.faz?'<p class="faz">'+esc(F.faz)+(F.src?' <small>('+esc(F.src)+')</small>':'')+'</p>':'')+
+  '<button class="cnt'+(v>=f.n?' full':'')+'" id="fz">'+(v>=f.n?'✓ Okaldy · ':'')+v+' <small>/ '+f.n+'</small></button><div class="row"><button class="b" id="fm">−1</button><button class="b" id="f0">Nola</button></div>'+
+  '<div class="days" aria-label="Wirdiň günleri">'+dots+'</div><p class="dcap">'+d0.getDate()+'–'+d1.getDate()+' '+GREG[d1.getMonth()]+' · ýekşenbe → şenbe</p>'+(v>=f.n?hide('fw'):'')+'</article>';
+}
 
 /* ---------- çyzmak ---------- */
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -304,7 +327,7 @@ function DT(n){const m=DATA.months[n.hy+'-'+String(n.hm).padStart(2,'0')];return
 function secO(s){const N=DATA.times?DATA.times.names:[];if(!s.win)return 50;const a=s.win[0];if(a==null)return -1;const m=/^(.+)\+(\d+)$/.exec(a);if(m)return N.indexOf(m[1])+.5;return N.indexOf(a.replace('+',''))+(a.endsWith('+')?6:0)}
 function baseSecs(n){const T=DT(n);const s=(T?T.secs:[]).concat(n.secs);return s.map((x,i)=>[x,i]).sort((a,b)=>secO(a[0])-secO(b[0])||a[1]-b[1]).map(a=>a[0])}
 function itemsOf(n){const T=DT(n),ks=baseSecs(n).map(s=>s.k);return (T?T.items:[]).concat(n.items).map((x,i)=>[x,i]).sort((a,b)=>ks.indexOf(a[0].sec)-ks.indexOf(b[0].sec)||a[1]-b[1]).map(a=>a[0])}
-function secsOf(n){const s=baseSecs(n);if(zikrInfo())s.unshift({k:'Z',label:'Gün dowamynda',w:'Gün dowamynda',p:'Günüň zikri ×100'+(zikrInfo().m.wird?' · Günüň wirdi':'')});return s}
+function secsOf(n){const s=baseSecs(n),Z=zikrInfo(),f=fwInfo();if(Z||f)s.unshift({k:'Z',label:'Gün dowamynda',w:'Gün dowamynda',p:[f?'Fatiha wirdi ×'+f.n:'',Z?'Günüň zikri ×100':'',Z&&Z.m.wird?'Günüň wirdi':''].filter(Boolean).join(' · ')});return s}
 const isDone=it=>st(it.id).d;
 /* ---------- namaz wagtlary: häzirki namaz, galan wagt, bölümleriň wagty ---------- */
 const DAT={Ertir:'Ertire',Gün:'Gün dogmagyna',Öýle:'Öýlä',Ikindi:'Ikindä',Agşam:'Agşama',Ýassy:'Ýassa'};
@@ -336,6 +359,7 @@ function secWin(s){
 const secNow=s=>{if(!isToday())return false;const w=secWin(s);if(!w||w.point)return false;const now=new Date();return now>=w.from&&now<w.to};
 function times(){
  const n=night(),T=DATA.times,t=T&&T.ashgabat[n.eve];
+ $('times').dataset.d=n.eve;
  if(!t){$('times').innerHTML='';return}
  const P=isToday()?prayerNow():null;
  let cap='Aşgabat · '+fmt(pd(n.eve))+' · Türkmenistanda tassyklanan wagtlar';
@@ -366,7 +390,7 @@ function plan(){
   if(s.tes){const W=secWin(s),tm=W?W.text:'',ok=!!((tesD()[n.eve]||{})[s.tes]);
    return '<button class="pr'+(ok?' ok':'')+'" data-tes="'+esc(s.tes)+'"><span class="w">'+esc(s.w)+(tm?'<b>'+tm+'</b>':'')+'</span><span class="t">'+esc(s.p||'')+'</span><span class="ck">'+(ok?'✓':'<i class="ac">aç ›</i>')+'</span></button>'}
   const its=s.k==='Z'?[1]:ITEMS.filter(i=>i.sec===s.k);if(!its.length)return '';
-  const ok=s.k==='Z'?zv(zikrInfo().date)>=100&&(!zikrInfo().m.wird||wDone(zikrInfo().date)):its.every(isDone),W=secWin(s),tm=W?W.text:'';
+  const ok=s.k==='Z'?zOk():its.every(isDone),W=secWin(s),tm=W?W.text:'';
   return '<button class="pr'+(ok?' ok':'')+(secNow(s)?' cur':'')+'" data-go="'+s.k+'"><span class="w">'+esc(s.w)+(tm?'<b>'+tm+'</b>':'')+'</span><span class="t">'+esc(s.p||'')+'</span><span class="ck">'+(ok?'✓':'○')+'</span></button>';
  };
  const all=secsOf(n).filter(s=>s.w),zs=['MI','Z','MA'].map(k=>all.find(s=>s.k===k)).filter(Boolean);
@@ -375,6 +399,7 @@ function plan(){
  $('plan').hidden=!rows;$('plan').innerHTML='<h2>'+esc(n.planTitle||'Plan')+'</h2>'+rows;
 }
 window.plan=()=>{try{plan()}catch(e){}};
+function zOk(){const Z=zikrInfo(),f=fwInfo();return (!Z||zv(Z.date)>=100&&(!Z.m.wird||wDone(Z.date)))&&(!f||zv(f.k)>=f.n)}
 function render(){
  const n=night(),secs=secsOf(n);ITEMS=itemsOf(n);let h='',last='';
  ITEMS.forEach(it=>{if(isDone(it)||ZK.has(it.sec))return;if(it.sec!==last){const s=secs.find(z=>z.k===it.sec)||{label:it.sec};const W=s.win?secWin(s):null;h+='<div class="sec'+(s.big?' big':'')+(s.win&&secNow(s)?' now':'')+'" id="s-'+s.k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>';last=it.sec}h+=cardH(it)});
@@ -415,7 +440,7 @@ function zsec(k){const s=secsOf(night()).find(z=>z.k===k);const its=ITEMS.filter
  return '<div class="sec'+(secNow(s)?' now':'')+'" id="s-'+k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>'+its.map(cardH).join('')}
 function renderG(){
  const Z=zikrInfo(),m=DATA.months[night().hy+'-'+String(night().hm).padStart(2,'0')]||{};let h=zsec('MI');
- if(Z)h+='<div class="sec">Günüň zikri</div>'+zikrH();
+ const f=fwInfo();if(Z||f)h+='<div class="sec">Günüň zikri</div>'+(f?fwH(f):'')+(Z?zikrH():'');
  if(Z&&Z.m.wird)h+='<div class="sec">Günüň wirdi</div>'+wirdH(Z);
  h+=zsec('MA');
  if(m.reminders&&m.reminders.length)h+='<div class="sec">Ýatlatmalar</div><div class="cd">'+m.reminders.map(r=>'<p class="rem">'+esc(r)+'</p>').join('')+'</div>';
@@ -464,9 +489,14 @@ document.addEventListener('click',e=>{
   case 'mode':document.body.classList.toggle('okm');b.textContent=document.body.classList.contains('okm')?'Arapça':'Okalyşy';try{localStorage.setItem('rejep-mode',document.body.classList.contains('okm')?'ok':'ar')}catch(x){}break;
   case 'zm':case 'zp':{let z=+(getComputedStyle(document.body).getPropertyValue('--z')||1);z=Math.min(1.6,Math.max(.8,Math.round((z+(b.id==='zp'?.1:-.1))*10)/10));document.body.style.setProperty('--z',z);try{localStorage.setItem('rejep-z',z)}catch(x){}break}
   case 'wake':toggleWake(b);break;
+  case 'dg':{const L=(DATA.doga&&DATA.doga.items)||[];if(!L.length||!window.tesOpen)break;
+   window.REJEP_TES['Günüň dogasy']=[L[Math.max(0,(night().hd||2)-2)%L.length]];tesOpen('Günüň dogasy');break}
   case 'gz':case 'gm':case 'g0':{const k=zikrInfo().date;let v=zv(k);
    if(b.id==='gz'){if(v<100)v++;vib(v>=100?60:8)}else if(b.id==='gm')v=Math.max(0,v-1);else v=0;
    G[k]=v;save();renderG();plan();break}
+  case 'fz':case 'fm':case 'f0':{const f=fwInfo();if(!f)break;let v=zv(f.k);
+   if(b.id==='fz'){if(v<f.n)v++;vib(v>=f.n?60:8)}else if(b.id==='fm')v=Math.max(0,v-1);else v=0;
+   G[f.k]=v;save();renderG();plan();break}
   case 'tabW':tab(true);break;
   case 'tabG':tab(false);break;
  }
@@ -526,7 +556,8 @@ const day=()=>document.getElementById('times').dataset.d||'';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
 const vib=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(x){}};
-function deco(){const cells=document.querySelectorAll('#times .times>div');if(!cells.length)return;const d=D[day()]||{};
+function deco(){const g=document.getElementById('dg');if(g)g.classList.toggle('dn',!!(D[day()]||{})['Günüň dogasy']);
+ const cells=document.querySelectorAll('#times .times>div');if(!cells.length)return;const d=D[day()]||{};
  cells.forEach(el=>{const nm=el.querySelector('span').textContent;if(P.includes(nm)){el.classList.add('tp');el.classList.toggle('dn',!!d[nm])}});
  if(!document.querySelector('.thint')){const p=document.createElement('p');p.className='thint';p.textContent='Namazdan soňky zikirler üçin namazyň wagtyna basyň';document.querySelector('#times .times').after(p)}}
 window.tesDeco=deco;window.tesOpen=nm=>open(nm);
@@ -550,7 +581,7 @@ function draw(top){
  if(!S.length){$('tsh').innerHTML='';$('tsb').innerHTML='<p class="tsno">Bu namaz üçin zikirler entek goşulmady.</p>';$('tsf').innerHTML='';return}
  const s=S[i],v=c[i]||0,last=i===S.length-1;
  $('tsh').innerHTML=S.length>1?'<div class="tsd">'+S.map((_,j)=>'<i class="'+(j<=i?'on':'')+'"></i>').join('')+'</div><p class="tsn">'+(i+1)+' / '+S.length+'</p>':'';
- $('tsb').innerHTML=(s.img?'<img class="tsimg" src="'+esc(s.img)+'" alt="'+esc(s.alt||'')+'">':'')+(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'');
+ $('tsb').innerHTML=(s.img?'<img class="tsimg" src="'+esc(s.img)+'" alt="'+esc(s.alt||'')+'">':'')+(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'')+(s.src?'<p class="src">'+esc(s.src)+'</p>':'');
  if(top)$('tsb').scrollTop=0;requestAnimationFrame(refit);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(refit));
  $('tsf').innerHTML=(s.n?'<button class="cnt'+(v>=s.n?' full':'')+'" id="tsc">'+v+' <small>/ '+s.n+'</small></button>':'')+
  '<div class="row">'+(S.length>1?'<button class="b" id="tsp"'+(i?'':' disabled')+'>‹ Öňki</button>':'')+(last?'<button class="b" id="tsok" style="background:var(--gold);color:var(--goldink)">✓ Okaldy</button>':'<button class="b" id="tsn">Indiki ›</button>')+'</div>'}

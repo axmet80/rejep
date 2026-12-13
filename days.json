@@ -1382,5 +1382,236 @@
    "tx": "",
    "src": ""
   }
- ]
+ ],
+ "doga": {
+  "_bellik": "Günüň dogasy: Rejebiň N-nji güni → items[N-1] (soň aýlanýar). Arapça: kuran.diyanet.gov.tr (2026-12-12), harplar şrift üçin 06CC→064A/0649, 0656→06EA. Okalyşy we manysy (Diyanet mealinden türkmençä) — Claude, ulanyjy barlamaly.",
+  "items": [
+   {
+    "ar": "رَبَّنَا تَقَبَّلْ مِنَّاؕ اِنَّكَ اَنْتَ السَّم۪يعُ الْعَل۪يمُ ﴿١٢٧﴾",
+    "ok": "Rabbena tekabbel minna, inneke entes-semiul-alim.",
+    "mn": "Eý Rabbimiz! Bizden muny kabul et. Hakykatdan-da, Sen eşidýänsiň, bilýänsiň.",
+    "src": "Bakara, 127",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَٓا اُمَّةً مُسْلِمَةً لَكَࣕ وَاَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَاۚ اِنَّكَ اَنْتَ التَّوَّابُ الرَّح۪يمُ ﴿١٢٨﴾",
+    "ok": "Rabbena wej'alna muslimeýni leke we min zurriýýetina ummeten muslimeten lek, we erina menasikena we tub aleýna, inneke entet-tewwabur-rahim.",
+    "mn": "Eý Rabbimiz! Bizi Saňa boýun egýänlerden et, nesilimizden hem Saňa boýun egýän bir ümmet çykar. Bize ybadat düzgünlerimizi görkez, tobamyzy kabul et. Hakykatdan-da, tobalary köp kabul edýän, örän rehimli diňe Sensiň.",
+    "src": "Bakara, 128",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اٰتِنَا فِى الدُّنْيَا حَسَنَةً وَفِى الْاٰخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴿٢٠١﴾",
+    "ok": "Rabbena atina fid-dunýa haseneten we fil-ahyrati haseneten we kyna azaben-nar.",
+    "mn": "Eý Rabbimiz! Bize dünýäde-de ýagşylyk ber, ahyretde-de ýagşylyk ber. Bizi dowzah azabyndan gora!",
+    "src": "Bakara, 201",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ اَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِر۪ينَؕ ﴿٢٥٠﴾",
+    "ok": "Rabbena efrig aleýna sabran we sebbit ekdamena wensurna alel-kawmil-kafirin.",
+    "mn": "Eý Rabbimiz! Ýüregimizi sabyr bilen doldur, bize durnuklylyk ber, kapyr kowma garşy bize kömek et.",
+    "src": "Bakara, 250",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَاۚ",
+    "ok": "Rabbena la tuahyzna in nesina ew ahta'na.",
+    "mn": "Rabbimiz! Unutsak ýa-da ýalňyşsak, bizi jogapkär etme.",
+    "src": "Bakara, 286",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَٓا اِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذ۪ينَ مِنْ قَبْلِنَاۚ",
+    "ok": "Rabbena we la tahmil aleýna ysran kema hameltehu alel-lezine min kablina.",
+    "mn": "Eý Rabbimiz! Bizden öňkülere ýükleýşiň ýaly, bize-de agyr ýük ýükleme.",
+    "src": "Bakara, 286",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِه۪ۚ وَاعْفُ عَنَّاࣞ وَاغْفِرْ لَنَاࣞ وَارْحَمْنَاࣞ اَنْتَ مَوْلٰينَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِر۪ينَ ﴿٢٨٦﴾",
+    "ok": "Rabbena we la tuhammilna ma la takate lena bih. Wa'fu anna, wagfir lena, warhamna. Ente mewlana fensurna alel-kawmil-kafirin.",
+    "mn": "Eý Rabbimiz! Güýjümiziň ýetmejek zadyny-da bize ýükleme! Günälerimizden geç! Bizi bagyşla! Bize rehim et! Sen biziň Mewlamyzsyň. Kapyrlar toparyna garşy bize kömek et!",
+    "src": "Bakara, 286",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ اِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةًۚ اِنَّكَ اَنْتَ الْوَهَّابُ ﴿٨﴾",
+    "ok": "Rabbena la tuzig kulubena ba'de iz hedeýtena we heb lena min ledunke rahmeten, inneke entel-wehhab.",
+    "mn": "Rabbimiz! Bizi dogry ýola salanyňdan soň kalplarymyzy egriltme. Bize Öz tarapyňdan rehimdarlyk bagyşla. Hakykatdan-da, iň köp bagyş edýän Sensiň.",
+    "src": "Âl-i Imran, 8",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اِنَّكَ جَامِعُ النَّاسِ لِيَوْمٍ لَا رَيْبَ ف۪يهِؕ اِنَّ اللّٰهَ لَا يُخْلِفُ الْم۪يعَادَࣖ ﴿٩﴾",
+    "ok": "Rabbena inneke jamiun-nasi li-ýewmin la raýbe fih, innallahe la ýuhliful-miad.",
+    "mn": "Rabbimiz! Gelmegine şübhe bolmadyk bir günde adamlary hökman jemleýän Sensiň. Allah hiç haçan wadasyndan dänmez.",
+    "src": "Âl-i Imran, 9",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اِنَّنَٓا اٰمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِۚ ﴿١٦﴾",
+    "ok": "Rabbena innena amenna fagfir lena zunubena we kyna azaben-nar.",
+    "mn": "Eý Rabbimiz! Biz iman getirdik; günälerimizi bagyşla, bizi dowzah azabyndan gora!",
+    "src": "Âl-i Imran, 16",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اٰمَنَّا بِمَٓا اَنْزَلْتَ وَاتَّبَعْنَا الرَّسُولَ فَاكْتُبْنَا مَعَ الشَّاهِد۪ينَ ﴿٥٣﴾",
+    "ok": "Rabbena amenna bima enzelte wettebe'nar-resule faktubna meaş-şahidin.",
+    "mn": "Rabbimiz! Iberen zadyňa iman getirdik we Pygambere eýerdik. Indi bizi şaýatlar bilen bile ýaz.",
+    "src": "Âl-i Imran, 53",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَاِسْرَافَنَا ف۪ٓى اَمْرِنَا وَثَبِّتْ اَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِر۪ينَ ﴿١٤٧﴾",
+    "ok": "Rabbenagfir lena zunubena we israfena fi emrina we sebbit ekdamena wensurna alel-kawmil-kafirin.",
+    "mn": "Eý Rabbimiz! Günälerimizi we işimizdäki çäkden aşmagymyzy bagyşla, aýaklarymyzy Seniň ýoluňda berk et, kapyrlar toparyna garşy bize ýeňiş ber!",
+    "src": "Âl-i Imran, 147",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا مَا خَلَقْتَ هٰذَا بَاطِلًاۚ سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ ﴿١٩١﴾",
+    "ok": "Rabbena ma halakte haza batyla, subhaneke fekyna azaben-nar.",
+    "mn": "Rabbimiz! Sen muny biderek ýaratmadyň. Sen ähli kemçiliklerden päksiň. Bizi dowzah azabyndan gora!",
+    "src": "Âl-i Imran, 191",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اِنَّكَ مَنْ تُدْخِلِ النَّارَ فَقَدْ اَخْزَيْتَهُؕ وَمَا لِلظَّالِم۪ينَ مِنْ اَنْصَارٍ ﴿١٩٢﴾",
+    "ok": "Rabbena inneke men tudhylin-nare fekad ahzeýteh, we ma liz-zalimine min ensar.",
+    "mn": "Eý Rabbimiz! Sen kimi dowzaha salsaň, hakykatdan-da, ony masgara edensiň. Zalymlaryň hiç kömekçisi ýokdur.",
+    "src": "Âl-i Imran, 192",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اِنَّنَا سَمِعْنَا مُنَادِيًا يُنَاد۪ى لِلْا۪يمَانِ اَنْ اٰمِنُوا بِرَبِّكُمْ فَاٰمَنَّاࣗ رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَىِّـَٔاتِنَا وَتَوَفَّنَا مَعَ الْاَبْرَارِۚ ﴿١٩٣﴾",
+    "ok": "Rabbena innena semi'na munadiýen ýunadi lil-imani en aminu bi-rabbikum fe-amenna. Rabbena fagfir lena zunubena we keffir anna seýýiatina we teweffena meal-ebrar.",
+    "mn": "Eý Rabbimiz! Biz «Rabbiňize iman getiriň!» diýip imana çagyrýan bir çagyryjyny eşitdik we derrew iman getirdik. Eý Rabbimiz! Günälerimizi bagyşla, ýamanlyklarymyzy ört, janymyzy ýagşylar bilen bile al!",
+    "src": "Âl-i Imran, 193",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا وَاٰتِنَا مَا وَعَدْتَنَا عَلٰى رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيٰمَةِؕ اِنَّكَ لَا تُخْلِفُ الْم۪يعَادَ ﴿١٩٤﴾",
+    "ok": "Rabbena we atina ma weadtena ala rusulike we la tuhzina ýewmel-kyýameh, inneke la tuhliful-miad.",
+    "mn": "Rabbimiz! Pygamberleriň arkaly wada beren zatlaryňy hem bize ber we kyýamat güni bizi masgara etme. Hakykatdan-da, Sen wadaňdan dänmersiň!",
+    "src": "Âl-i Imran, 194",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اٰمَنَّا فَاكْتُبْنَا مَعَ الشَّاهِد۪ينَ ﴿٨٣﴾",
+    "ok": "Rabbena amenna faktubna meaş-şahidin.",
+    "mn": "Rabbimiz! Iman getirdik, bizi hakykata şaýat bolanlar bilen bile ýaz.",
+    "src": "Maide, 83",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا ظَلَمْنَٓا اَنْفُسَنَا وَاِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِر۪ينَ ﴿٢٣﴾",
+    "ok": "Rabbena zalemna enfusena we in lem tagfir lena we terhamna lenekunenne minel-hasirin.",
+    "mn": "Eý Rabbimiz! Biz özümize zulum etdik. Eger bizi bagyşlamasaň we bize rehim etmeseň, hökman zyýan çekenlerden bolarys.",
+    "src": "A'raf, 23",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا لَا تَجْعَلْنَا مَعَ الْقَوْمِ الظَّالِم۪ينَࣖ ﴿٤٧﴾",
+    "ok": "Rabbena la tej'alna meal-kawmiz-zalimin.",
+    "mn": "Eý Rabbimiz! Bizi zalymlar topary bilen bile etme!",
+    "src": "A'raf, 47",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِم۪ينَࣖ ﴿١٢٦﴾",
+    "ok": "Rabbena efrig aleýna sabran we teweffena muslimin.",
+    "mn": "Eý Rabbimiz! Bize bol sabyr ber we janymyzy musulman hökmünde al!",
+    "src": "A'raf, 126",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِلْقَوْمِ الظَّالِم۪ينَۙ ﴿٨٥﴾ وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِر۪ينَ ﴿٨٦﴾",
+    "ok": "Rabbena la tej'alna fitneten lil-kawmiz-zalimin. We nejjina bi-rahmetike minel-kawmil-kafirin.",
+    "mn": "Eý Rabbimiz! Bizi zalymlar topary üçin synag serişdesi etme! Bizi Öz rehimiň bilen kapyrlar toparyndan halas et!",
+    "src": "Ýunus, 85–86",
+    "keep": 1
+   },
+   {
+    "ar": "رَبِّ اجْعَلْن۪ى مُق۪يمَ الصَّلٰوةِ وَمِنْ ذُرِّيَّت۪ىࣗ رَبَّنَا وَتَقَبَّلْ دُعَٓاءِ ﴿٤٠﴾ رَبَّنَا اغْفِرْ ل۪ى وَلِوَالِدَىَّ وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُࣖ ﴿٤١﴾",
+    "ok": "Rabbij'alni mukimes-salati we min zurriýýeti, Rabbena we tekabbel dua. Rabbenagfir li we li-walideýýe we lil-mu'minine ýewme ýekumul-hysab.",
+    "mn": "Eý Rabbim! Meni we nesilimden geljekleri namazy yzygiderli okaýanlardan et. Eý Rabbimiz! Dogamy kabul et! Eý Rabbimiz! Hasap görüljek güni meni, ata-enemi we möminleri bagyşla!",
+    "src": "Ibrahim, 40–41",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اٰتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ اَمْرِنَا رَشَدًا ﴿١٠﴾",
+    "ok": "Rabbena atina min ledunke rahmeten we heýýi' lena min emrina raşeda.",
+    "mn": "Rabbimiz! Bize Öz tarapyňdan rehimdarlyk ber we bize şu ýagdaýymyzdan halas bolmagyň ýoluny taýýarla!",
+    "src": "Kehf, 10",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اٰمَنَّا فَاغْفِرْ لَنَا وَارْحَمْنَا وَاَنْتَ خَيْرُ الرَّاحِم۪ينَۚ ﴿١٠٩﴾",
+    "ok": "Rabbena amenna fagfir lena warhamna we ente haýrur-rahimin.",
+    "mn": "Rabbimiz! Biz iman getirdik, onda bizi bagyşla, bize rehim et! Sen rehim edýänleriň iň ýagşysysyň.",
+    "src": "Mü'minun, 109",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا اصْرِفْ عَنَّا عَذَابَ جَهَنَّمَࣗ اِنَّ عَذَابَهَا كَانَ غَرَامًاࣗ ﴿٦٥﴾ اِنَّهَا سَٓاءَتْ مُسْتَقَرًّا وَمُقَامًا ﴿٦٦﴾",
+    "ok": "Rabbenasrif anna azabe jehennem, inne azabeha kane garama. Inneha sa'et mustekarren we mukama.",
+    "mn": "Rabbimiz! Dowzah azabyny bizden sowla. Hakykatdan-da, onuň azaby geçip gidiji däl, hemişelikdir. Ol nähili erbet duralga we ýaşaýyş ýeridir!",
+    "src": "Furkan, 65–66",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا هَبْ لَنَا مِنْ اَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ اَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّق۪ينَ اِمَامًا ﴿٧٤﴾",
+    "ok": "Rabbena heb lena min ezwajina we zurriýýatina kurrate a'ýunin wej'alna lil-muttakine imama.",
+    "mn": "Rabbimiz! Bize gözümizi aýdyňlaşdyrjak ýanýoldaşlar we nesiller bagyşla we bizi takwalara öňbaşçy et!",
+    "src": "Furkan, 74",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا وَسِعْتَ كُلَّ شَيْءٍ رَحْمَةً وَعِلْمًا فَاغْفِرْ لِلَّذ۪ينَ تَابُوا وَاتَّبَعُوا سَب۪يلَكَ وَقِهِمْ عَذَابَ الْجَح۪يمِ ﴿٧﴾ رَبَّنَا وَاَدْخِلْهُمْ جَنَّاتِ عَدْنٍࣙ الَّت۪ى وَعَدْتَهُمْ وَمَنْ صَلَحَ مِنْ اٰبَٓائِهِمْ وَاَزْوَاجِهِمْ وَذُرِّيَّاتِهِمْؕ اِنَّكَ اَنْتَ الْعَز۪يزُ الْحَك۪يمُۚ ﴿٨﴾",
+    "ok": "Rabbena wesi'te kulle şeý'in rahmeten we ilmen fagfir lillezine tabu wettebeu sebileke we kyhim azabel-jahim. Rabbena we edhilhum jennati adninilleti weadtehum we men saleha min abaihim we ezwajihim we zurriýýatihim, inneke entel-azizul-hakim.",
+    "mn": "Eý Rabbimiz! Seniň rehimiň we ylmyň ähli zady gurşap alýandyr. Onda toba edenleri we Seniň ýoluňa eýerenleri bagyşla, olary dowzah azabyndan gora! Rabbimiz! Olary hem, olaryň atalaryndan, ýanýoldaşlaryndan we nesillerinden ýagşy bolanlary hem wada beren Adn jennetleriňe giriz. Hakykatdan-da, Aziz we Hekim Sensiň!",
+    "src": "Mü'min, 7–8",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا اغْفِرْ لَنَا وَلِاِخْوَانِنَا الَّذ۪ينَ سَبَقُونَا بِالْا۪يمَانِ وَلَا تَجْعَلْ ف۪ى قُلُوبِنَا غِلًّا لِلَّذ۪ينَ اٰمَنُوا رَبَّنَٓا اِنَّكَ رَؤُ𐻿فٌ رَح۪يمٌࣖ ﴿١٠﴾",
+    "ok": "Rabbenagfir lena we li-ihwaninellezine sebekuna bil-imani we la tej'al fi kulubina gyllan lillezine amenu, Rabbena inneke raufun rahim.",
+    "mn": "Rabbimiz! Bizi we bizden öň iman bilen geçen doganlarymyzy bagyşla; kalplarymyzda iman getirenlere garşy hiç hili kine goýma! Rabbimiz! Hakykatdan-da, Sen örän şepagatly, örän rehimlisiň!",
+    "src": "Haşr, 10",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَاِلَيْكَ اَنَبْنَا وَاِلَيْكَ الْمَص۪يرُ ﴿٤﴾ رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِلَّذ۪ينَ كَفَرُوا وَاغْفِرْ لَنَا رَبَّنَاۚ اِنَّكَ اَنْتَ الْعَز۪يزُ الْحَك۪يمُ ﴿٥﴾",
+    "ok": "Rabbena aleýke tewekkelna we ileýke enebna we ileýkel-masyr. Rabbena la tej'alna fitneten lillezine keferu wagfir lena Rabbena, inneke entel-azizul-hakim.",
+    "mn": "Rabbimiz! Diňe Saňa bil bagladyk, Saňa ýüzlendik. Dolanyp barjak ýerimiz hem diňe Sensiň. Rabbimiz! Bizi inkär edýänler üçin synag serişdesi etme, bizi bagyşla! Eý Rabbimiz! Ýeke-täk ýeňiji we hikmet eýesi diňe Sensiň.",
+    "src": "Mümtehine, 4–5",
+    "keep": 1
+   },
+   {
+    "ar": "رَبَّنَٓا اَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَاۚ اِنَّكَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ ﴿٨﴾",
+    "ok": "Rabbena etmim lena nurena wagfir lena, inneke ala kulli şeý'in kadir.",
+    "mn": "Eý Rabbimiz! Nurumyzy biziň üçin tamamla, bizi bagyşla; çünki Sen ähli zada gadyrsyň.",
+    "src": "Tahrim, 8",
+    "keep": 1
+   }
+  ]
+ },
+ "fatiha": {
+  "_bellik": "Fatiha wirdi: ulanyjynyň iberen habaryndan (2026-12-13). start = hijri aýyň ilkinji ýekşenbesi.",
+  "start": "2026-12-13",
+  "counts": [
+   70,
+   60,
+   50,
+   40,
+   30,
+   20,
+   10
+  ],
+  "note": "Hijri aýyň ilkinji ýekşenbesinden başlap 7 gün: 70 gezekden başlanýar, her gün 10 gezek azaldylýar.",
+  "faz": "Rysk giňligi üçin.",
+  "src": "Muhammed Hakky en-Nazilli · Cübbeli Hoca, «Yasin Cüzü», s. 28"
+ }
 }
