@@ -624,7 +624,7 @@ function faz(){
   const L=DATA.fazilet||[],td=iso(calDay());if(!L.length||!window.tesOpen)return;
   const k='rejep1448-faz',s=JSON.parse(localStorage.getItem(k)||'{}');s.seen=s.seen||[];
   if(s.last===td)return;
-  const f=L.find(x=>x.id&&x.date<=td&&!s.seen.includes(x.id));if(!f)return;
+  const f=L.find(x=>x.id&&x.date<=td&&!(x.till&&new Date()>=new Date(x.till))&&!s.seen.includes(x.id));if(!f)return;
   s.seen.push(f.id);s.last=td;localStorage.setItem(k,JSON.stringify(s));
   window.REJEP_TES[f.ad]=[{mn:f.tx,src:f.src,btn:'Ýap'}];tesOpen(f.ad);
  }catch(x){}
@@ -641,7 +641,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=33;
+const VER=34;
 function verCheck(){if(navigator.onLine===false)return;fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(s=>{const m=/rejep-v(\d+)/.exec(s);const b=document.getElementById('up');if(b&&m)b.hidden=!(+m[1]>VER)}).catch(()=>{})}
 setTimeout(verCheck,2500);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')verCheck()});
 }
