@@ -631,7 +631,7 @@ function faz(){
 }
 function yatClose(){const w=document.getElementById('yw');w.classList.remove('show');setTimeout(()=>{w.hidden=true},300)}
 document.addEventListener('click',e=>{
- if(e.target.closest('#up')){const go=()=>location.reload();try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}return}
+ if(e.target.closest('#up')){upGo();return}
  if(e.target.closest('#yt')){yatOpen();return}
  const w=document.getElementById('yw');if(!w||w.hidden||!e.target.closest('#yw'))return;
  if(e.target===w||e.target.closest('#ywc'))yatClose();
@@ -641,7 +641,10 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=35;
+const VER=36;
+/* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
+function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
+try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
 function verCheck(){if(navigator.onLine===false)return;fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(s=>{const m=/rejep-v(\d+)/.exec(s);const b=document.getElementById('up');if(b&&m)b.hidden=!(+m[1]>VER)}).catch(()=>{})}
 setTimeout(verCheck,2500);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')verCheck()});
 }
