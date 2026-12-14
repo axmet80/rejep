@@ -208,7 +208,7 @@ body.okm #tsb .ar.keep{display:block}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="tesv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="3.6" r="1.6"/><circle cx="17" cy="5.3" r="1.6"/><circle cx="19.6" cy="9.6" r="1.6"/><circle cx="18.6" cy="14.4" r="1.6"/><circle cx="7" cy="5.3" r="1.6"/><circle cx="4.4" cy="9.6" r="1.6"/><circle cx="5.4" cy="14.4" r="1.6"/><circle cx="15" cy="17.6" r="1.6"/><circle cx="9" cy="17.6" r="1.6"/><path d="M12 19.2v1.6M10.6 23l1.4-2.2 1.4 2.2"/></g></symbol></defs></svg>
 <div class="bc" id="bc" hidden role="dialog" aria-label="Tesbih"><div class="bct"><button class="b" id="bcm">−1</button><button class="b" id="bcx">✕ Ýap</button></div><p class="bch" id="bch"></p><div class="bctx" id="bctx"></div><p class="bcs" id="bcs" hidden>↕ barmak bilen aşak süýşüriň</p><div class="bcr"><svg viewBox="0 0 270 270" aria-hidden="true"><circle cx="135" cy="135" r="125" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="10"/><circle id="bcp" cx="135" cy="135" r="125" fill="none" stroke="#c9a227" stroke-width="10" stroke-linecap="round" stroke-dasharray="785.4" stroke-dashoffset="785.4" transform="rotate(-90 135 135)"/></svg><div class="bcv"><b id="bcn">0</b><span id="bco"></span></div></div><p class="bchint">Ekranyň islendik ýerine basyň</p></div>
-<button class="yt up" id="up" hidden><span class="yts">⟳</span><span class="ytp"><b>Täze wersiýa bar</b><small>Basyň — sahypa täzelenýär</small></span><span class="upb">Täzele</span></button>
+<button class="yt up" id="up" hidden><span class="yts">⟳</span><span class="ytp"><b>Täze wersiýa bar</b><small>Basyň — sahypa täzelenýär</small></span><span class="upb">Täzele ↻</span></button>
 <button class="yt" id="yt" hidden><span class="yts">✦</span><span class="ytp"><b id="ytb"></b><small id="ytd"></small></span><i>›</i></button>
 <div class="gyb" id="gyb" hidden><img src="icons/icon-180.png" alt="" width="36" height="36"><p><b>Telefona goýuň</b><span>Nyşandan açylýar, internetsiz hem işleýär</span></p><button class="gyn" id="gyn">Nädip?</button><button class="gyx" id="gyx" aria-label="Ýap">×</button></div>
 <header class="top"><div class="in">
@@ -641,7 +641,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=34;
+const VER=35;
 function verCheck(){if(navigator.onLine===false)return;fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(s=>{const m=/rejep-v(\d+)/.exec(s);const b=document.getElementById('up');if(b&&m)b.hidden=!(+m[1]>VER)}).catch(()=>{})}
 setTimeout(verCheck,2500);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')verCheck()});
 }
