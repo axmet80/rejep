@@ -185,9 +185,29 @@ body.okm #tsb .ar.keep{display:block}
 #tsb{position:relative}.mdc{position:absolute;margin:0!important;color:#ff5a4e!important;pointer-events:none}
 #tsb .ar{font-size:calc(34px*var(--z,1)*var(--k,1))}#tsb .ok{font-size:calc(24px*var(--z,1)*var(--k,1))}#tsb .mn{font-size:calc(16px*var(--z,1)*var(--k,1))}
 .tsno{padding:24px 8px;text-align:center;font:15px var(--sys);color:var(--mut)}
+/* Tesbih — uly hasaplaýjy (tutuş ekran) */
+.b.tb{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid var(--gold);color:var(--gold)}.tsv{flex:none}
+.pold{border:1.5px dashed var(--gold);border-radius:12px;padding:0 10px 4px;margin:8px 0 4px;background:#0f4a3c}
+.bc{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column;padding:max(14px,env(safe-area-inset-top)) 14px max(16px,env(safe-area-inset-bottom));touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:pointer}
+.bc[hidden],.bcs[hidden]{display:none}
+.bct{display:flex;justify-content:space-between;flex:none}.bct .b{min-height:44px;min-width:68px;font-size:16px}
+.bch{margin:10px 0 0;text-align:center;font:600 20px/1.3 var(--serif);color:var(--ink);flex:none}
+.bctx{margin:8px 2px 0;text-align:center;overflow-y:auto;max-height:28vh;flex:none;-webkit-overflow-scrolling:touch}
+.bctx.long{border-radius:12px}
+#bctx .ar{font-size:calc(25px*var(--z,1));margin:0;background:none}#bctx .ok{font-size:calc(18px*var(--z,1));margin:4px 0 0;color:var(--mut)}
+.bcs{margin:4px 6px 0;text-align:right;font:600 12px var(--sys);color:var(--gold);flex:none}
+.bcr{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.bcr svg{width:min(76vw,44vh,320px);height:auto}.bc.lg .bcr svg{width:min(62vw,34vh,260px)}
+#bcp{transition:stroke-dashoffset .15s}
+.bcv{position:absolute;display:flex;flex-direction:column;align-items:center;pointer-events:none}
+.bcv b{font:700 clamp(56px,22vw,100px)/1 var(--sys);color:var(--ink);font-variant-numeric:tabular-nums}.bc.lg .bcv b{font-size:clamp(48px,17vw,76px)}
+.bcv span{font:600 22px var(--sys);color:var(--mut);margin-top:4px}.bc.full .bcv b,.bc.full .bcv span{color:var(--gold)}
+.bchint{text-align:center;font:15px var(--sys);color:var(--mut);margin:6px 0 4px;flex:none}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="tesv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="3.6" r="1.6"/><circle cx="17" cy="5.3" r="1.6"/><circle cx="19.6" cy="9.6" r="1.6"/><circle cx="18.6" cy="14.4" r="1.6"/><circle cx="7" cy="5.3" r="1.6"/><circle cx="4.4" cy="9.6" r="1.6"/><circle cx="5.4" cy="14.4" r="1.6"/><circle cx="15" cy="17.6" r="1.6"/><circle cx="9" cy="17.6" r="1.6"/><path d="M12 19.2v1.6M10.6 23l1.4-2.2 1.4 2.2"/></g></symbol></defs></svg>
+<div class="bc" id="bc" hidden role="dialog" aria-label="Tesbih"><div class="bct"><button class="b" id="bcm">−1</button><button class="b" id="bcx">✕ Ýap</button></div><p class="bch" id="bch"></p><div class="bctx" id="bctx"></div><p class="bcs" id="bcs" hidden>↕ barmak bilen aşak süýşüriň</p><div class="bcr"><svg viewBox="0 0 270 270" aria-hidden="true"><circle cx="135" cy="135" r="125" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="10"/><circle id="bcp" cx="135" cy="135" r="125" fill="none" stroke="#c9a227" stroke-width="10" stroke-linecap="round" stroke-dasharray="785.4" stroke-dashoffset="785.4" transform="rotate(-90 135 135)"/></svg><div class="bcv"><b id="bcn">0</b><span id="bco"></span></div></div><p class="bchint">Ekranyň islendik ýerine basyň</p></div>
 <button class="yt up" id="up" hidden><span class="yts">⟳</span><span class="ytp"><b>Täze wersiýa bar</b><small>Basyň — sahypa täzelenýär</small></span><span class="upb">Täzele</span></button>
 <button class="yt" id="yt" hidden><span class="yts">✦</span><span class="ytp"><b id="ytb"></b><small id="ytd"></small></span><i>›</i></button>
 <div class="gyb" id="gyb" hidden><img src="icons/icon-180.png" alt="" width="36" height="36"><p><b>Telefona goýuň</b><span>Nyşandan açylýar, internetsiz hem işleýär</span></p><button class="gyn" id="gyn">Nädip?</button><button class="gyx" id="gyx" aria-label="Ýap">×</button></div>
@@ -233,14 +253,22 @@ const MONTHS=['Muharram','Sapar','Rebiulewwel','Rebiulahyr','Jumadelula','Jumade
 const $=id=>document.getElementById(id);
 const W=$('W'),DONE=$('done');
 let DATA=null,NI=0,S={},G={},ITEMS=[];const ZK=new Set(['MI','MA']);
+const zk=k=>ZK.has(String(k).replace(/^o_/,''));   // "o_" — düýnden galan (Ýassa çenli) bölümler
 
 /* ---------- ýatda saklamak ---------- */
 const load=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')||{}}catch(e){return {}}};
 const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 G=load('rejep1448-zikr');let WD=load('rejep1448-wird');               // {"2026-12-10":37, ...}
 const night=()=>DATA.nights[NI];
-const save=()=>{put(night().store,S);put('rejep1448-zikr',G);put('rejep1448-wird',WD)};
-const st=id=>S[id]||(S[id]={p:[],d:false});
+// gündelik (timed) zatlar sahypa däl-de, gündiziň senesi boýunça saklanýar: {"2026-12-15":{"g-hawle":{p:[..],d:..}}}
+let TD=load('rejep1448-gunlik'),TK={};
+const save=()=>{put(night().store,S);put('rejep1448-zikr',G);put('rejep1448-wird',WD);put('rejep1448-gunlik',TD)};
+const st=id=>{const t=TK[id];if(t){const o=TD[t.dk]||(TD[t.dk]={});return o[t.base]||(o[t.base]={p:[],d:false})}return S[id]||(S[id]={p:[],d:false})};
+function tdMigrate(){   // bir gezek: köne sahypa ýatlaryndaky gündelik zatlary TD-ä geçirmek (köne düzgün: sahypa senesi = gündiziň senesi)
+ if(TD._m)return;const m=DATA.months[DATA.nights[0].hy+'-'+String(DATA.nights[0].hm).padStart(2,'0')],ids=m&&m.timed?m.timed.items.map(i=>i.id):[];
+ DATA.nights.forEach(n=>{const s=load(n.store);ids.forEach(id=>{if(s[id]&&!(TD[n.eve]&&TD[n.eve][id]))(TD[n.eve]=TD[n.eve]||{})[id]=s[id]})});
+ TD._m=1;put('rejep1448-gunlik',TD);
+}
 
 /* ---------- senesi ---------- */
 const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
@@ -248,33 +276,38 @@ const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Stri
 const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
 const fmt=d=>d.getDate()+' '+GREG[d.getMonth()];
 const shortD=d=>d.getDate()+' '+GREG[d.getMonth()].slice(0,3)+'.';
-function todayEve(){const n=new Date();const d=new Date(n.getFullYear(),n.getMonth(),n.getDate());if(n.getHours()<6)d.setDate(d.getDate()-1);return d}
+// Gün Agşamda başlanýar: Agşamdan soň — şu günüň agşamy (täze gün), Agşamdan öň — düýnüň agşamy.
+const agsamAt=d=>{const r=DATA&&DATA.times&&DATA.times.ashgabat[iso(d)],[h,m]=(r?r[4]:'18:00').split(':').map(Number);const x=new Date(d);x.setHours(h,m,0,0);return x};
+function todayEve(){const n=new Date();const d=new Date(n.getFullYear(),n.getMonth(),n.getDate());if(n<agsamAt(d))d.setDate(d.getDate()-1);return d}
+// adaty senenama güni (06:00-da çalyşýar) — ýatlatma zolagy we fazilet penjiresi üçin
+function calDay(){const n=new Date();const d=new Date(n.getFullYear(),n.getMonth(),n.getDate());if(n.getHours()<6)d.setDate(d.getDate()-1);return d}
 const ORD=n=>n+'-'+((n%10===6||n%10===9||n%10===0&&[1,3,4,6,9].includes(n/10))?'njy':'nji');
 function fillDays(){
  const N=DATA.nights,f=N[0],m=DATA.months[f.hy+'-'+String(f.hm).padStart(2,'0')];if(!m)return;
  const last=Math.max(...m.daily.map(x=>x.to)),out=[];
- for(let hd=f.hd;hd<=last+1;hd++){
+ for(let hd=f.hd;hd<=last;hd++){   // sahypa hd = hd-nji gije (Agşamdan) + hd-nji gündiz
   const eve=iso(add(pd(f.eve),hd-f.hd)),sp=N.find(n=>n.eve===eve);
   out.push(sp||{key:f.hy+'-'+String(f.hm).padStart(2,'0')+'-'+String(hd).padStart(2,'0'),eve,hy:f.hy,hm:f.hm,hd,plain:true,
-   title:'Rejebiň '+ORD(hd-1)+' güni',short:ORD(hd-1)+' gün',store:'rejep1448-gun'+(hd-1),planTitle:'Günüň plany',secs:[],items:[]});
+   title:'Rejebiň '+ORD(hd)+' güni',short:ORD(hd)+' gün',store:'rejep1448-gun'+(hd-1),planTitle:'Günüň plany',secs:[],items:[]});
  }
  DATA.nights=out;
 }
 function pickNight(){const te=todayEve();const i=DATA.nights.findIndex(n=>pd(n.eve)>=te);return i<0?DATA.nights.length-1:i}
 
-/* ---------- günüň zikri: gije sahypasynyň senesindäki gündiz ---------- */
+/* ---------- günüň zikri: gijeden soňky gündiz (sahypa senesi + 1) ---------- */
+const dayD=n=>add(pd(n.eve),1);                            // sahypanyň gündiziniň senesi
 function zikrInfo(){
  const n=night(),m=DATA.months[n.hy+'-'+String(n.hm).padStart(2,'0')];if(!m)return null;
- const day=n.hd-1;if(day<1)return null;                  // agşamyň gündizi = Rejebiň (hd-1)-nji güni
+ const day=n.hd;if(day<1)return null;                      // agşamdan soňky gündiz = Rejebiň hd-nji güni
  const z=m.daily.find(x=>x.from<=day&&day<=x.to);if(!z)return null;
- return {z,day,date:n.eve,first:add(pd(n.eve),-(day-1)),m};
+ const D=dayD(n);return {z,day,date:iso(D),first:add(D,-(day-1)),m};
 }
 const zv=k=>+G[k]||0;
 /* ---------- Fatiha wirdi: hijri aýyň ilkinji ýekşenbesinden 7 gün (70→10) ---------- */
 function fwInfo(){
  const F=DATA.fatiha,n=night();if(!F||!F.start)return null;
- const i=Math.round((pd(n.eve)-pd(F.start))/864e5);if(i<0||i>=F.counts.length)return null;
- return {F,i,n:F.counts[i],date:n.eve,k:'fw:'+n.eve};
+ const D=dayD(n),i=Math.round((D-pd(F.start))/864e5);if(i<0||i>=F.counts.length)return null;
+ return {F,i,n:F.counts[i],date:iso(D),k:'fw:'+iso(D)};
 }
 function fwH(f){
  const v=zv(f.k),F=f.F;
@@ -285,7 +318,7 @@ function fwH(f){
   '<p class="note">'+esc(F.note)+' Bu gün '+ORD(f.i+1)+' gün.</p>'+
   (F.sura?'<div class="fwn">'+(F.sura_ar?'<p class="fwa" lang="ar" dir="rtl">'+esc(F.sura_ar)+'</p>':'')+'<p class="fwt">'+esc(F.sura)+' <b>×'+f.n+'</b></p></div>':'')+
   (F.faz?'<p class="faz">'+esc(F.faz)+(F.src?' <small>('+esc(F.src)+')</small>':'')+'</p>':'')+
-  '<button class="cnt'+(v>=f.n?' full':'')+'" id="fz">'+(v>=f.n?'✓ Okaldy · ':'')+v+' <small>/ '+f.n+'</small></button><div class="row"><button class="b" id="fm">−1</button><button class="b" id="f0">Nola</button></div>'+
+  '<button class="cnt'+(v>=f.n?' full':'')+'" id="fz">'+(v>=f.n?'✓ Okaldy · ':'')+v+' <small>/ '+f.n+'</small></button><div class="row"><button class="b" id="fm">−1</button><button class="b tb" data-big="f"><svg class="tsv" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#tesv"/></svg>Tesbih</button></div>'+
   '<div class="days" aria-label="Wirdiň günleri">'+dots+'</div><p class="dcap">'+d0.getDate()+'–'+d1.getDate()+' '+GREG[d1.getMonth()]+' · ýekşenbe → şenbe</p>'+(v>=f.n?hide('fw'):'')+'</article>';
 }
 
@@ -299,7 +332,7 @@ function partH(it,p,k){
  if(p.pre)h+=box(p.pre);
  if(p.head)h+='<p class="plab">'+esc(p.head)+'</p>';
  if(p.t==='b'){h+='<p class="plab">'+esc(p.lab)+'</p><div class="beads">';for(let j=0;j<p.n;j++)h+='<button class="bead'+(p.n===1?' one':'')+(j<v?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-j="'+j+'">'+(j+1)+'</button>';h+='</div>'}
- else if(p.t==='c'){if(p.lab)h+='<p class="plab">'+esc(p.lab)+'</p>';h+=txt(p)+'<button class="cnt'+(v>=p.n?' full':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-c="1">'+v+' <small>/ '+p.n+'</small></button><div class="row"><button class="b" data-i="'+it.id+'" data-k="'+k+'" data-c="-1">−1</button><button class="b" data-i="'+it.id+'" data-k="'+k+'" data-c="0">Nola</button></div>'}
+ else if(p.t==='c'){if(p.lab)h+='<p class="plab">'+esc(p.lab)+'</p>';h+=txt(p)+'<button class="cnt'+(v>=p.n?' full':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-c="1">'+v+' <small>/ '+p.n+'</small></button><div class="row"><button class="b" data-i="'+it.id+'" data-k="'+k+'" data-c="-1">−1</button><button class="b tb" data-big="p" data-bi="'+it.id+'" data-bk="'+k+'"><svg class="tsv" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#tesv"/></svg>Tesbih</button></div>'}
  else h+=txt(p)+(p.post?'<p class="note">'+esc(p.post)+'</p>':'')+'<button class="chk'+(v?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-x="1">✓ '+esc(p.lab)+'</button>';
  return h+'</div>';
 }
@@ -325,13 +358,26 @@ function zikrH(){
  for(let d=1;d<=30;d++){const x=zv(iso(add(Z.first,d-1)));dots+='<i class="'+(x>=100?'dk':x>0?'half':'')+(d===Z.day?' now':'')+'">'+d+'</i>'}
  return '<article class="cd" id="c-zikr"><div class="hd"><h3>Günüň zikri</h3><span class="pill">100 gezek</span></div>'+
   '<p class="note">Rejebiň '+Z.z.from+'–'+Z.z.to+'-njy günleri · bu gün '+Z.day+'-nji gün</p>'+txt(Z.z)+
-  '<button class="cnt'+(v>=100?' full':'')+'" id="gz">'+(v>=100?'✓ Okaldy · ':'')+v+' <small>/ 100</small></button><div class="row"><button class="b" id="gm">−1</button><button class="b" id="g0">Nola</button></div>'+
+  '<button class="cnt'+(v>=100?' full':'')+'" id="gz">'+(v>=100?'✓ Okaldy · ':'')+v+' <small>/ 100</small></button><div class="row"><button class="b" id="gm">−1</button><button class="b tb" data-big="g"><svg class="tsv" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#tesv"/></svg>Tesbih</button></div>'+
   '<div class="days" aria-label="Aýyň günleri">'+dots+'</div><p class="dcap">altyn — okaldy · ýarym — 100-e ýetmedi</p>'+(v>=100?hide('zikr'):'')+'</article>';
 }
-function DT(n){const m=DATA.months[n.hy+'-'+String(n.hm).padStart(2,'0')];return m&&m.timed&&n.hd>=2?m.timed:null}
-function secO(s){const N=DATA.times?DATA.times.names:[];if(!s.win)return 50;const a=s.win[0];if(a==null)return -1;const m=/^(.+)\+(\d+)$/.exec(a);if(m)return N.indexOf(m[1])+.5;return N.indexOf(a.replace('+',''))+(a.endsWith('+')?6:0)}
-function baseSecs(n){const T=DT(n);const s=(T?T.secs:[]).concat(n.secs);return s.map((x,i)=>[x,i]).sort((a,b)=>secO(a[0])-secO(b[0])||a[1]-b[1]).map(a=>a[0])}
-function itemsOf(n){const T=DT(n),ks=baseSecs(n).map(s=>s.k);return (T?T.items:[]).concat(n.items).map((x,i)=>[x,i]).sort((a,b)=>ks.indexOf(a[0].sec)-ks.indexOf(b[0].sec)||a[1]-b[1]).map(a=>a[0])}
+function DT(n){const m=DATA.months[n.hy+'-'+String(n.hm).padStart(2,'0')];return m&&m.timed&&n.hd>=1?m.timed:null}
+function secO(s){const N=DATA.times?DATA.times.names:[];if(!s.win)return 50;const a=s.win[0];if(a==null)return -1;const m=/^(.+?)([+-])(\d+)$/.exec(a);if(m)return N.indexOf(m[1])+(m[2]==='+'?.5:-.5);return N.indexOf(a.replace('+',''))+(a.endsWith('+')?6:0)}
+// Agşamyň üstünden geçýän gündelik bölümler (Ýassa çenli dowam edýär ýa-da Agşamda başlanýar)
+const crossA=s=>!!s.win&&(s.win[1]==='Ýassy'||s.win[0]==='Agşam');
+// Täze günüň başynda (Agşam → Ýassy) düýnki şeýle bölümler ýokarda görkezilýär
+function oldOn(){if(NI<1||!isToday())return false;const n=night();if(!DT(DATA.nights[NI-1]))return false;const r=TT(n.eve);return !!r&&new Date()<at(pd(n.eve),r[5])}
+function baseSecs(n){const T=DT(n),bd=iso(dayD(n));
+ const s=(T?T.secs.map(x=>Object.assign({},x,{base:bd})):[]).concat(n.secs);
+ const out=s.map((x,i)=>[x,i]).sort((a,b)=>secO(a[0])-secO(b[0])||a[1]-b[1]).map(a=>a[0]);
+ if(n!==night()||!oldOn())return out;
+ const o=DT(DATA.nights[NI-1]).secs.filter(crossA).map(x=>Object.assign({},x,{k:'o_'+x.k,label:'Düýnden galan · '+x.label,base:n.eve,old:1}));
+ o.sort((a,b)=>(b.k==='o_IF')-(a.k==='o_IF')||secO(a)-secO(b));   // Iftar — birinji setir
+ return o.concat(out)}
+function itemsOf(n){const T=DT(n),ks=baseSecs(n).map(s=>s.k),bd=iso(dayD(n));TK={};
+ const tim=(T?T.items:[]).map(it=>{TK[it.id]={dk:bd,base:it.id};return it});
+ const old=ks.some(k=>k.startsWith('o_'))?DT(DATA.nights[NI-1]).items.filter(i=>ks.includes('o_'+i.sec)).map(i=>{const id='o_'+i.id;TK[id]={dk:n.eve,base:i.id};return Object.assign({},i,{id,sec:'o_'+i.sec})}):[];
+ return old.concat(tim,n.items).map((x,i)=>[x,i]).sort((a,b)=>ks.indexOf(a[0].sec)-ks.indexOf(b[0].sec)||a[1]-b[1]).map(a=>a[0])}
 function secsOf(n){const s=baseSecs(n),Z=zikrInfo(),f=fwInfo();if(Z||f)s.unshift({k:'Z',label:'Gün dowamynda',w:'Gün dowamynda',p:[f?'Fatiha wirdi ×'+f.n:'',Z?'Günüň zikri ×100':'',Z&&Z.m.wird?'Günüň wirdi':''].filter(Boolean).join(' · ')});return s}
 const isDone=it=>st(it.id).d;
 /* ---------- namaz wagtlary: häzirki namaz, galan wagt, bölümleriň wagty ---------- */
@@ -350,10 +396,10 @@ function prayerNow(){
  const tm=TT(add(day,1));return {cur,next:'Ertir',left:tm?at(add(day,1),tm[0])-now:null};
 }
 const isToday=()=>night().eve===iso(todayEve());
-// "Gün+30" = Gün wagtyndan 30 minut soň
-const tOf=(r,nm)=>{const m=/^(.+)\+(\d+)$/.exec(nm);if(!m)return r[tIdx(nm)];const b=r[tIdx(m[1])];if(!b)return null;const [h,mi]=b.split(':').map(Number),x=h*60+mi+ +m[2];return String(Math.floor(x/60)%24).padStart(2,'0')+':'+String(x%60).padStart(2,'0')};
-function secWin(s){
- const n=night(),e=pd(n.eve),r=TT(e);if(!s.win||!r)return null;
+// "Gün+30" = Gün wagtyndan 30 minut soň; "Agşam-30" = Agşamdan 30 minut öň
+const tOf=(r,nm)=>{const m=/^(.+?)([+-])(\d+)$/.exec(nm);if(!m)return r[tIdx(nm)];const b=r[tIdx(m[1])];if(!b)return null;const [h,mi]=b.split(':').map(Number),x=h*60+mi+(m[2]==='+'?1:-1)*m[3];return String(Math.floor(x/60)%24).padStart(2,'0')+':'+String(x%60).padStart(2,'0')};
+function secWin(s){   // s.base — bölümiň senesi (gündelik bölümler — sahypanyň gündizi), ýok bolsa sahypanyň agşamy
+ const n=night(),e=pd(s.base||n.eve),r=TT(e);if(!s.win||!r)return null;
  const [a,b]=s.win,nx=TT(add(e,1))||r;
  const tA=a?tOf(r,a):null,tB=b==='Ertir+'?nx[0]:b?tOf(r,b):null;
  if(a&&!b)return {text:tA+' – …',from:at(e,tA),to:at(e,tA),point:true};
@@ -362,25 +408,32 @@ function secWin(s){
  return {text,from,to,point:a===b};
 }
 const secNow=s=>{if(!isToday())return false;const w=secWin(s);if(!w||w.point)return false;const now=new Date();return now>=w.from&&now<w.to};
+// wagtlar zolagy: şu gün — adaty sagat boýunça (ýary gijä çenli şu günüňki); başga günler — sahypanyň gündizi
+const stripD=()=>{if(isToday()){const x=new Date();return iso(new Date(x.getFullYear(),x.getMonth(),x.getDate()))}return iso(dayD(night()))};
 function times(){
- const n=night(),T=DATA.times,t=T&&T.ashgabat[n.eve];
- $('times').dataset.d=n.eve;
+ const n=night(),T=DATA.times,sd=stripD(),t=T&&T.ashgabat[sd];
+ $('times').dataset.d=sd;$('times').dataset.dd=iso(dayD(n));
  if(!t){$('times').innerHTML='';return}
  const P=isToday()?prayerNow():null;
- let cap='Aşgabat · '+fmt(pd(n.eve))+' · Türkmenistanda tassyklanan wagtlar';
+ let cap='Aşgabat · '+fmt(pd(sd))+' · Türkmenistanda tassyklanan wagtlar';
  let now='';
  if(P)now='<p class="tnow">'+(P.cur?'<b>'+P.cur+' wagty</b> · ':'')+(P.left!=null?DAT[P.next]+' <b>'+left(P.left)+'</b> galdy':'')+'</p>';
- $('times').dataset.d=n.eve;$('times').innerHTML='<div class="times">'+T.names.map((nm,i)=>'<div class="'+(P&&P.cur===nm?'on':'')+'"><span>'+nm+'</span><b>'+t[i]+'</b></div>').join('')+'</div>'+now+'<p class="tcap">'+cap+'</p>';window.tesDeco&&tesDeco();
+ $('times').innerHTML='<div class="times">'+T.names.map((nm,i)=>'<div class="'+(P&&P.cur===nm?'on':'')+'"><span>'+nm+'</span><b>'+t[i]+'</b></div>').join('')+'</div>'+now+'<p class="tcap">'+cap+'</p>';window.tesDeco&&tesDeco();
 }
-function tick(){if(!DATA)return;times();plan();document.querySelectorAll('.sec[id]').forEach(el=>{const s=secsOf(night()).find(z=>'s-'+z.k===el.id);el.classList.toggle('now',!!(s&&secNow(s)))})}
+let TI=null,OO=false;
+function tick(){if(!DATA||BG)return;
+ const ti=pickNight();if(TI!=null&&ti!==TI&&NI===TI){TI=ti;show(ti);return}   // Agşam geldi — täze gün
+ TI=ti;const oo=oldOn();if(oo!==OO){OO=oo;render()}                         // Ýassy geldi — düýnki bölümler aýrylýar
+ times();plan();document.querySelectorAll('.sec[id]').forEach(el=>{const s=secsOf(night()).find(z=>'s-'+z.k===el.id);el.classList.toggle('now',!!(s&&secNow(s)))})}
 setInterval(tick,30000);
 function header(){
  const n=night(),p=DATA.nights[NI-1],x=DATA.nights[NI+1],e=pd(n.eve);
  $('nT').textContent=n.title;
- $('nS').textContent=n.plain?WEEK[e.getDay()]+', '+fmt(e)+' · '+(n.hd-1)+' '+MONTHS[n.hm-1]:WEEK[e.getDay()]+', '+fmt(e)+' agşamy · '+n.hd+' '+MONTHS[n.hm-1];
+ const D=dayD(n);
+ $('nS').textContent=n.plain?fmt(e)+' agşamy – '+WEEK[D.getDay()]+', '+fmt(D)+' · '+n.hd+' '+MONTHS[n.hm-1]:WEEK[e.getDay()]+', '+fmt(e)+' agşamy · '+n.hd+' '+MONTHS[n.hm-1];
  document.title=n.title;
  $('pv').disabled=!p;$('nx').disabled=!x;
- const lb=z=>(z.plain?'':'<b class="sp">✦</b> ')+esc(z.short)+'<br>'+shortD(pd(z.eve));
+ const lb=z=>(z.plain?'':'<b class="sp">✦</b> ')+esc(z.short)+'<br>'+shortD(z.plain?dayD(z):pd(z.eve));
  $('pvl').innerHTML=p?lb(p):'';
  $('nxl').innerHTML=x?lb(x):'';
  $('dots').hidden=true;
@@ -392,23 +445,24 @@ const tesD=()=>{try{return JSON.parse(localStorage.getItem('rejep1448-tesbih')||
 function plan(){
  const n=night(),T=DATA.times&&DATA.times.ashgabat[n.eve],nm=DATA.times?DATA.times.names:[];
  const row=s=>{
-  if(s.tes){const W=secWin(s),tm=W?W.text:'',ok=!!((tesD()[n.eve]||{})[s.tes]);
+  if(s.tes){const W=secWin(s),tm=W?W.text:'',ok=!!((tesD()[s.base||n.eve]||{})[s.tes]);
    return '<button class="pr'+(ok?' ok':'')+'" data-tes="'+esc(s.tes)+'"><span class="w">'+esc(s.w)+(tm?'<b>'+tm+'</b>':'')+'</span><span class="t">'+esc(s.p||'')+'</span><span class="ck">'+(ok?'✓':'<i class="ac">aç ›</i>')+'</span></button>'}
   const its=s.k==='Z'?[1]:ITEMS.filter(i=>i.sec===s.k);if(!its.length)return '';
   const ok=s.k==='Z'?zOk():its.every(isDone),W=secWin(s),tm=W?W.text:'';
   return '<button class="pr'+(ok?' ok':'')+(secNow(s)?' cur':'')+'" data-go="'+s.k+'"><span class="w">'+esc(s.w)+(tm?'<b>'+tm+'</b>':'')+'</span><span class="t">'+esc(s.p||'')+'</span><span class="ck">'+(ok?'✓':'○')+'</span></button>';
  };
  const all=secsOf(n).filter(s=>s.w),zs=['MI','Z','MA'].map(k=>all.find(s=>s.k===k)).filter(Boolean);
- const nr=all.filter(s=>s.k!=='Z'&&!ZK.has(s.k)).map(row).join(''),zr=zs.map(row).join('');
- const rows=(nr?'<p class="pg">Namazlar</p>'+nr:'')+(zr?'<p class="pg">Zikrler</p>'+zr:'');
+ const or=all.filter(s=>s.old).map(row).join(''),yr=TT(n.eve);
+ const nr=all.filter(s=>s.k!=='Z'&&!s.old&&!zk(s.k)).map(row).join(''),zr=zs.map(row).join('');
+ const rows=(or?'<div class="pold"><p class="pg">Düýnden galan · Ýassa çenli'+(yr?' ('+yr[5]+')':'')+'</p>'+or+'</div>':'')+(nr?'<p class="pg">Namazlar</p>'+nr:'')+(zr?'<p class="pg">Zikrler</p>'+zr:'');
  $('plan').hidden=!rows;$('plan').innerHTML='<h2>'+esc(n.planTitle||'Plan')+'</h2>'+rows;
 }
 window.plan=()=>{try{plan()}catch(e){}};
 function zOk(){const Z=zikrInfo(),f=fwInfo();return (!Z||zv(Z.date)>=100&&(!Z.m.wird||wDone(Z.date)))&&(!f||zv(f.k)>=f.n)}
 function render(){
  const n=night(),secs=secsOf(n);ITEMS=itemsOf(n);let h='',last='';
- ITEMS.forEach(it=>{if(isDone(it)||ZK.has(it.sec))return;if(it.sec!==last){const s=secs.find(z=>z.k===it.sec)||{label:it.sec};const W=s.win?secWin(s):null;h+='<div class="sec'+(s.big?' big':'')+(s.win&&secNow(s)?' now':'')+'" id="s-'+s.k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>';last=it.sec}h+=cardH(it)});
- W.innerHTML=h||(ITEMS.some(i=>!ZK.has(i.sec))?'':'<div class="cd empty">Bu gün üçin aýratyn namaz ýok.</div>')||(n.plain?'<div class="cd empty">Şu günüň hemmesi okaldy.<br>Allah kabul etsin.</div>':'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>');
+ ITEMS.forEach(it=>{if(isDone(it)||zk(it.sec))return;if(it.sec!==last){const s=secs.find(z=>z.k===it.sec)||{label:it.sec};const W=s.win?secWin(s):null;h+='<div class="sec'+(s.big?' big':'')+(s.win&&secNow(s)?' now':'')+'" id="s-'+s.k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>';last=it.sec}h+=cardH(it)});
+ W.innerHTML=h||(ITEMS.some(i=>!zk(i.sec))?'':'<div class="cd empty">Bu gün üçin aýratyn namaz ýok.</div>')||(n.plain?'<div class="cd empty">Şu günüň hemmesi okaldy.<br>Allah kabul etsin.</div>':'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>');
  $('prog').style.display=ITEMS.length?'':'none';
  const dn=ITEMS.filter(isDone);
  $('ptxt').textContent=dn.length+' / '+ITEMS.length+' okaldy';
@@ -429,7 +483,7 @@ function wirdH(Z){
   else{h+=txt(p);const v=st.p[i]||0;
    if(p.t==='x')h+='<button class="chk'+(v?' on':'')+'" data-w="'+i+'" data-wx="1">✓ '+esc(p.lab)+'</button>';
    else if(p.t==='b'){h+='<div class="beads">';for(let j=0;j<p.n;j++)h+='<button class="bead'+(j<v?' on':'')+'" data-w="'+i+'" data-wj="'+j+'">'+(j+1)+'</button>';h+='</div>'}
-   else h+='<button class="cnt'+(v>=p.n?' full':'')+'" data-w="'+i+'" data-wc="1">'+v+' <small>/ '+p.n+'</small></button><div class="row"><button class="b" data-w="'+i+'" data-wc="-1">−1</button><button class="b" data-w="'+i+'" data-wc="0">Nola</button></div>'}
+   else h+='<button class="cnt'+(v>=p.n?' full':'')+'" data-w="'+i+'" data-wc="1">'+v+' <small>/ '+p.n+'</small></button><div class="row"><button class="b" data-w="'+i+'" data-wc="-1">−1</button><button class="b tb" data-big="w" data-bw="'+i+'"><svg class="tsv" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#tesv"/></svg>Tesbih</button></div>'}
   h+='</div>'});
  let dots='';for(let d=1;d<=30;d++){const kk=iso(add(Z.first,d-1)),x=WD[kk];const part=x&&(x.s.some(Boolean)||x.p.some(Boolean));dots+='<i class="'+(wDone(kk)?'dk':part?'half':'')+(d===Z.day?' now':'')+'">'+d+'</i>'}
  return h+'<div class="days">'+dots+'</div><p class="dcap">altyn — doly okaldy · ýarym — başlandy</p><p class="src">Çeşme: '+esc(w.src)+'</p>'+(done?hide('wird'):'')+'</article>';
@@ -444,7 +498,7 @@ function wClick(b){const Z=zikrInfo(),w=Z.m.wird,st=wSt(Z.date),i=+b.dataset.w,p
 function zsec(k){const s=secsOf(night()).find(z=>z.k===k);const its=ITEMS.filter(i=>i.sec===k&&!isDone(i));if(!s||!its.length)return '';const W=s.win?secWin(s):null;
  return '<div class="sec'+(secNow(s)?' now':'')+'" id="s-'+k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>'+its.map(cardH).join('')}
 function renderG(){
- const Z=zikrInfo(),m=DATA.months[night().hy+'-'+String(night().hm).padStart(2,'0')]||{};let h=zsec('MI');
+ const Z=zikrInfo(),m=DATA.months[night().hy+'-'+String(night().hm).padStart(2,'0')]||{};let h=zsec('o_MA')+zsec('MI');
  const f=fwInfo();if(Z||f)h+='<div class="sec">Günüň zikri</div>'+(f?fwH(f):'')+(Z?zikrH():'');
  if(Z&&Z.m.wird)h+='<div class="sec">Günüň wirdi</div>'+wirdH(Z);
  h+=zsec('MA');
@@ -456,9 +510,33 @@ function full(it){const s=st(it.id);const ok=(p,k)=>p.t==='x'?!!s.p[k]:(s.p[k]||
 function out(id,fn){const c=$('c-'+id);if(c)c.classList.add('out');setTimeout(fn,280)}
 function check(it){if(full(it))out(it.id,()=>{st(it.id).d=true;save();render()})}
 const byId=id=>ITEMS.find(i=>i.id===id);
-function show(i){NI=i;S=load(night().store);DONE.hidden=true;tab(true);header();render()}
+function show(i){NI=i;S=load(night().store);OO=oldOn();DONE.hidden=true;tab(true);header();render()}
 function go(k){const a=$('s-'+k);if(!a)return;window.scrollTo(0,a.getBoundingClientRect().top+scrollY-60);const c=a.nextElementSibling;if(c&&c.classList.contains('cd')){c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),900)}}
 const vib=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(x){}};
+
+/* ---------- Tesbih: uly hasaplaýjy (ekranyň islendik ýerine basmak = +1) ---------- */
+let BG=null;
+function bigSrc(ds){
+ if(ds.big==='g'){const Z=zikrInfo();if(!Z)return null;const k=Z.date;return {t:'Günüň zikri',o:Z.z,n:100,get:()=>zv(k),set:v=>{G[k]=v}}}
+ if(ds.big==='f'){const f=fwInfo();if(!f)return null;return {t:'Fatiha wirdi',o:{ar:f.F.sura_ar,ok:f.F.sura},n:f.n,get:()=>zv(f.k),set:v=>{G[f.k]=v}}}
+ if(ds.big==='p'){const it=byId(ds.bi),q=+ds.bk;if(!it)return null;const p=it.parts[q];return {t:it.t+(p.lab?' · '+p.lab:''),o:p,n:p.n,id:it.id,get:()=>st(it.id).p[q]||0,set:v=>{st(it.id).p[q]=v}}}
+ if(ds.big==='w'){const Z=zikrInfo();if(!Z||!Z.m.wird)return null;const i=+ds.bw,p=Z.m.wird.parts[i],w=wSt(Z.date);return {t:Z.m.wird.t,o:p,n:p.n,get:()=>w.p[i]||0,set:v=>{w.p[i]=v}}}
+ return null}
+function bigDraw(){const v=BG.get(),n=BG.n,f=v>=n;$('bcn').textContent=v;$('bco').textContent=f?'✓ Okaldy':'/ '+n;$('bcp').style.strokeDashoffset=785.4*(1-Math.min(1,v/n));$('bc').classList.toggle('full',f)}
+function bigOpen(ds){const s=bigSrc(ds);if(!s)return;BG=s;const o=s.o||{},x=$('bctx');
+ $('bch').textContent=s.t;x.innerHTML=(o.ar?arH(o.ar):'')+(o.ok?'<p class="ok'+(o.ar?'':' ok1')+'">'+esc(o.ok)+'</p>':'');x.scrollTop=0;
+ x.classList.remove('long');$('bc').classList.remove('lg');$('bcs').hidden=true;
+ $('bc').hidden=false;document.body.classList.add('fso');bigDraw();
+ const fitL=()=>{if(!BG)return;const L=x.scrollHeight>x.clientHeight+2;x.classList.toggle('long',L);$('bc').classList.toggle('lg',L);$('bcs').hidden=!L};
+ requestAnimationFrame(fitL);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(fitL))}
+function bigClose(){if(!BG)return;const s=BG;BG=null;$('bc').hidden=true;document.body.classList.remove('fso');
+ const y=scrollY;render();scrollTo(0,y);if(s.id){const it=byId(s.id);if(it)check(it)}}
+$('bc').addEventListener('click',e=>{e.stopPropagation();if(!BG)return;const id=e.target.closest('button')?.id;
+ if(id==='bcx'){bigClose();return}
+ if(id==='bcm'){BG.set(Math.max(0,BG.get()-1));save();bigDraw();return}
+ let v=BG.get();if(v>=BG.n)return;v++;BG.set(v);save();
+ if(v>=BG.n){vib(60);bigDraw();setTimeout(()=>{if(BG)bigClose()},900)}else{vib(8);bigDraw()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&BG)bigClose()});
 
 /* ---------- basyşlar ---------- */
 let SRC=null;
@@ -475,11 +553,12 @@ document.addEventListener('click',e=>{
  if(e.target.closest('#fs')){if(e.target.closest('#fsx')||!e.target.closest('#fcard'))fsClose();return}
  const t=e.target.closest('.ar,.ok');if(t&&!e.target.closest('button')){fsOpen(t);return}
  const b=e.target.closest('button');if(!b||!DATA)return;
+ if(b.dataset.big){bigOpen(b.dataset);return}
  if(b.dataset.w!==undefined){wClick(b.closest('[data-w]'));return}
  if(b.dataset.open){OPEN[b.dataset.open]=true;renderG();return}
  if(b.dataset.close){OPEN[b.dataset.close]=false;renderG();window.scrollTo(0,$('c-'+b.dataset.close).getBoundingClientRect().top+scrollY-80);return}
  if(b.dataset.tes){window.tesOpen&&window.tesOpen(b.dataset.tes);return}
- if(b.dataset.go){if(b.dataset.go==='Z'){tab(false);window.scrollTo(0,$('GD').getBoundingClientRect().top+scrollY-60)}else{const z=ZK.has(b.dataset.go);tab(!z);go(b.dataset.go)}return}
+ if(b.dataset.go){if(b.dataset.go==='Z'){tab(false);window.scrollTo(0,$('GD').getBoundingClientRect().top+scrollY-60)}else{const z=zk(b.dataset.go);tab(!z);go(b.dataset.go)}return}
  if(b.dataset.i){const it=byId(b.dataset.i),k=+b.dataset.k,p=it.parts[k],s=st(it.id);let v=s.p[k]||0;
   if(b.dataset.j!==undefined){const j=+b.dataset.j;v=(v===j+1)?j:j+1;s.p[k]=v;save();
    b.parentNode.querySelectorAll('.bead').forEach((x,q)=>x.classList.toggle('on',q<v));check(it);return}
@@ -495,7 +574,7 @@ document.addEventListener('click',e=>{
   case 'zm':case 'zp':{let z=+(getComputedStyle(document.body).getPropertyValue('--z')||1);z=Math.min(1.6,Math.max(.8,Math.round((z+(b.id==='zp'?.1:-.1))*10)/10));document.body.style.setProperty('--z',z);try{localStorage.setItem('rejep-z',z)}catch(x){}break}
   case 'wake':toggleWake(b);break;
   case 'dg':{const L=(DATA.doga&&DATA.doga.items)||[];if(!L.length||!window.tesOpen)break;
-   window.REJEP_TES['Günüň dogasy']=[L[Math.max(0,(night().hd||2)-2)%L.length]];tesOpen('Günüň dogasy');break}
+   window.REJEP_TES['Günüň dogasy']=[L[Math.max(0,(night().hd||1)-1)%L.length]];tesOpen('Günüň dogasy');break}
   case 'gz':case 'gm':case 'g0':{const k=zikrInfo().date;let v=zv(k);
    if(b.id==='gz'){if(v<100)v++;vib(v>=100?60:8)}else if(b.id==='gm')v=Math.max(0,v-1);else v=0;
    G[k]=v;save();renderG();plan();break}
@@ -517,12 +596,13 @@ async function toggleWake(b){
 /* 3 sagatdan köp arakesmeden soň sahypa täzelenýär (täze nusga gelsin) */
 let HID=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)HID=Date.now();else if(HID&&Date.now()-HID>3*3600e3&&navigator.onLine!==false)location.reload()});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&$('wake').classList.contains('on')&&!lock)toggleWake($('wake'))});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')tick()});   // telefon açylanda: Agşam geçen bolsa — täze gün
 try{if(localStorage.getItem('rejep-mode')==='ok'){document.body.classList.add('okm');$('mode').textContent='Arapça'}const z=localStorage.getItem('rejep-z');if(z)document.body.style.setProperty('--z',z)}catch(x){}
 
 /* ---------- ýatlatma: ýakyn gelýän aýratyn gün (ýokarky altyn zolak + penjire) ---------- */
 let YT=null;
 function yat(){
- const b=document.getElementById('yt');if(!b)return;const td=todayEve();YT=null;
+ const b=document.getElementById('yt');if(!b)return;const td=calDay();YT=null;
  for(const y of (DATA.yatlatma||[])){if(!y.eve||y.onden==null)continue;const k=Math.round((pd(y.eve)-td)/864e5);if(k<0||k>y.onden)continue;if(!YT||k<YT.k)YT={y,k}}
  if(!YT){b.hidden=true;return}
  const {y,k}=YT,g=y.gije,d=pd(y.eve);
@@ -541,7 +621,7 @@ function yatOpen(){
 /* ---------- fazilet: günde bir gezek, ilkinji açylanda (görkezilen tekst gaýtalanmaýar) ---------- */
 function faz(){
  try{
-  const L=DATA.fazilet||[],td=iso(todayEve());if(!L.length||!window.tesOpen)return;
+  const L=DATA.fazilet||[],td=iso(calDay());if(!L.length||!window.tesOpen)return;
   const k='rejep1448-faz',s=JSON.parse(localStorage.getItem(k)||'{}');s.seen=s.seen||[];
   if(s.last===td)return;
   const f=L.find(x=>x.id&&x.date<=td&&!s.seen.includes(x.id));if(!f)return;
@@ -557,11 +637,11 @@ document.addEventListener('click',e=>{
  if(e.target===w||e.target.closest('#ywc'))yatClose();
  else if(e.target.closest('#ywg')){const i=DATA.nights.findIndex(n=>n.eve===YT.y.eve);yatClose();if(i>=0){show(i);window.scrollTo(0,0)}}
 });
-fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};fillDays();show(pickNight());yat();setTimeout(faz,700)})
+fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};fillDays();tdMigrate();TI=pickNight();show(TI);yat();setTimeout(faz,700)})
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=32;
+const VER=33;
 function verCheck(){if(navigator.onLine===false)return;fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(s=>{const m=/rejep-v(\d+)/.exec(s);const b=document.getElementById('up');if(b&&m)b.hidden=!(+m[1]>VER)}).catch(()=>{})}
 setTimeout(verCheck,2500);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')verCheck()});
 }
@@ -574,10 +654,12 @@ const P=['Ertir','Öýle','Ikindi','Agşam','Ýassy'];
 const K='rejep1448-tesbih',ld=()=>{try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return {}}};
 let D=ld(),cur=null,S=[],i=0,c=[];
 const day=()=>document.getElementById('times').dataset.d||'';
+const dday=()=>document.getElementById('times').dataset.dd||day();   // Günüň dogasy — sahypanyň gündizi boýunça
+const mk=nm=>nm==='Günüň dogasy'?dday():day();
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
 const vib=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(x){}};
-function deco(){const g=document.getElementById('dg');if(g)g.classList.toggle('dn',!!(D[day()]||{})['Günüň dogasy']);
+function deco(){const g=document.getElementById('dg');if(g)g.classList.toggle('dn',!!(D[dday()]||{})['Günüň dogasy']);
  const cells=document.querySelectorAll('#times .times>div');if(!cells.length)return;const d=D[day()]||{};
  cells.forEach(el=>{const nm=el.querySelector('span').textContent;if(P.includes(nm)){el.classList.add('tp');el.classList.toggle('dn',!!d[nm])}});
  if(!document.querySelector('.thint')){const p=document.createElement('p');p.className='thint';p.textContent='Namazdan soňky zikirler üçin namazyň wagtyna basyň';document.querySelector('#times .times').after(p)}}
@@ -614,7 +696,7 @@ document.addEventListener('click',e=>{
  if(id==='tsx'||e.target.id==='ts')close();
  else if(id==='tsc'){const s=S[i];c[i]=Math.min(s.n,(c[i]||0)+1);if(c[i]>=s.n){vib(60);draw();if(i<S.length-1)setTimeout(()=>{i++;draw(true)},350)}else{vib(8);draw()}}
  else if(id==='tsn'){i++;draw(true)}else if(id==='tsp'){i--;draw(true)}
- else if(id==='tsok'){(D[day()]=D[day()]||{})[cur]=true;localStorage.setItem(K,JSON.stringify(D));close();deco();window.plan&&window.plan()}
+ else if(id==='tsok'){(D[mk(cur)]=D[mk(cur)]||{})[cur]=true;localStorage.setItem(K,JSON.stringify(D));close();deco();window.plan&&window.plan()}
 },true);
 }</script>
 <style>
