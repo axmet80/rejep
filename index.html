@@ -624,8 +624,7 @@ function faz(){
   const L=DATA.fazilet||[],td=iso(calDay());if(!L.length||!window.tesOpen)return;
   const k='rejep1448-faz',s=JSON.parse(localStorage.getItem(k)||'{}');s.seen=s.seen||[];
   const un=x=>x.id&&!s.seen.includes(x.id)&&!(x.till&&new Date()>=new Date(x.till));
-  let f=L.find(x=>un(x)&&x.date===td); // şu güne goýlan tekst — ilki, şu gün başga penjire açylan bolsa-da
-  if(!f){if(s.last===td)return;f=L.find(x=>un(x)&&x.date<=td)}if(!f)return;
+  const f=L.find(x=>un(x)&&x.date===td);if(!f)return; // diňe şu güne goýlan tekst; geçen günleriňki görkezilmeýär
   s.seen.push(f.id);s.last=td;localStorage.setItem(k,JSON.stringify(s));
   window.REJEP_TES[f.ad]=[{mn:f.tx,src:f.src,btn:'Ýap'}];tesOpen(f.ad);
  }catch(x){}
@@ -642,7 +641,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=37;
+const VER=38;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
