@@ -1889,6 +1889,18 @@
     "Sany görkezilmedik, 333 gezek okamak maslahat berilýär."
    ],
    "src": ""
+  },
+  {
+   "id": "rejep-6-gun-oraza",
+   "date": "2026-12-15",
+   "ad": "Rejepde 6 gün oraza",
+   "tx": [
+    "Rejepde alty gün oraza tutan adam gabyryndan on dördünji gijäniň Aýyndan hem ýagty ýüz bilen çykar;",
+    "kyýamatda oňa şeýle uly nur berler, ähli mahşer halky onuň bilen ýagtylanar;",
+    "(azapdan) aman galanlaryň arasynda direldilip, hasapsyz Syratdan (ýyldyrym ýaly) geçer. Ata-enä garşy gelmek we garyndaşlyk gatnaşygyny kesmek günälerinden halas edilýär.",
+    "Kyýamat güni Allahu Tagala bilen duşuşanda, Ol Öz jemaly bilen oňa ýüzlener."
+   ],
+   "src": "Receb risalesinden"
   }
  ],
  "_bellik_fazilet": "fazilet: ulanyjy iberýär (türkçe), Claude türkmençä terjime edýär. Her tekst bir gezek görkezilýär (date-den başlap, günde biri)."
