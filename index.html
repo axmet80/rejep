@@ -621,7 +621,8 @@ function yatOpen(){
 /* ---------- fazilet: günde bir gezek, ilkinji açylanda (görkezilen tekst gaýtalanmaýar) ---------- */
 function faz(){
  try{
-  const L=DATA.fazilet||[],td=iso(calDay());if(!L.length||!window.tesOpen)return;
+  const L=DATA.fazilet||[],td=iso(add(todayEve(),1));if(!L.length||!window.tesOpen)return; // gün Agşamda başlanýar
+  const op=id=>{const e=document.getElementById(id);return e&&!e.hidden};if(op('ts')||op('bc')||op('yw'))return; // başga penjire açyk — garaşýar
   const k='rejep1448-faz',s=JSON.parse(localStorage.getItem(k)||'{}');s.seen=s.seen||[];
   const un=x=>x.id&&!s.seen.includes(x.id)&&!(x.till&&new Date()>=new Date(x.till));
   const f=L.find(x=>un(x)&&x.date===td);if(!f)return; // diňe şu güne goýlan tekst; geçen günleriňki görkezilmeýär
@@ -641,12 +642,18 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=38;
+const VER=39;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
 function verCheck(){if(navigator.onLine===false)return;fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(s=>{const m=/rejep-v(\d+)/.exec(s);const b=document.getElementById('up');if(b&&m)b.hidden=!(+m[1]>VER)}).catch(()=>{})}
-setTimeout(verCheck,2500);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')verCheck()});
+setTimeout(verCheck,2500);
+/* internet gelende / sahypa ekrana çykanda / her 10 minutda: täze wersiýa we şu günüň fazileti */
+function fazFetch(){if(navigator.onLine===false||!DATA)return;fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{if(d&&d.fazilet){DATA.fazilet=d.fazilet;faz()}}).catch(()=>{})}
+function fresh(){verCheck();fazFetch()}
+window.addEventListener('online',()=>setTimeout(fresh,1500));
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')fresh()});
+setInterval(()=>{if(document.visibilityState==='visible')fresh()},600000);
 }
 </script>
 <script data-goatcounter="https://rejep.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
