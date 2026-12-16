@@ -16,6 +16,10 @@
 **Открытые вопросы к пользователю**
 - Добавки Claude из v33: (1) строка с датами под заголовком, (2) даты под стрелками, (3) кольцо в «Tesbih», (4) подсказки там же. 16.12 показаны снимком, ждём: оставить или убрать.
 
+**Черновик, ждёт «публикуй» (два фазилета, оба date 2026-12-17)**
+- id `rejep-8-gun-oraza`, «Rejepde 8 gün oraza», src «Receb risalesinden»: Resulullah (sallallahu aleýhi we sellem) şeýle buýurdy: / «Sekiz gün oraza tutana gelsek, jennetiň sekiz gapysy açylar. Ol şol gapylaryň haýsysyndan islese, şondan jennete girer.»
+- id `haram-ay-3-gun-oraza`, «Penşenbe, Anna we Şenbe orazasy», src пустой (в присланном не указан): Hadys-y şerifde şeýle buýrulýar: / «Kim haram aýlaryň birinde Penşenbe, Anna we Şenbe günlerini oraza bilen geçirse, tutan her gününe derek iki ýyllyk, / başga bir rowaýatda ýedi ýüz ýyllyk, / ýene bir rowaýatda bolsa dokuz ýüz ýyllyk ybadat sogaby ýazylar.»
+
 **Ждём от пользователя**
 - Фазилеты «на сейчас»; дуа в очередь с 32-го; правки по 30 дуа.
 - Тексты «после намаза» для Ertir, Öýle, Ýassy.
