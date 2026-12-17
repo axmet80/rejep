@@ -368,7 +368,8 @@ const crossA=s=>!!s.win&&(s.win[1]==='Ýassy'||s.win[0]==='Agşam');
 // Täze günüň başynda (Agşam → Ýassy) düýnki şeýle bölümler ýokarda görkezilýär
 function oldOn(){if(NI<1||!isToday())return false;const n=night();if(!DT(DATA.nights[NI-1]))return false;const r=TT(n.eve);return !!r&&new Date()<at(pd(n.eve),r[5])}
 function baseSecs(n){const T=DT(n),bd=iso(dayD(n));
- const s=(T?T.secs.map(x=>Object.assign({},x,{base:bd})):[]).concat(n.secs);
+ const wk=T&&T.hepde?T.hepde.filter(x=>x.dow===dayD(n).getDay()):[];   // hepdelik setirler (dow: 0 — ýekşenbe … 6 — şenbe)
+ const s=(T?T.secs.concat(wk).map(x=>Object.assign({},x,{base:bd})):[]).concat(n.secs);
  const out=s.map((x,i)=>[x,i]).sort((a,b)=>secO(a[0])-secO(b[0])||a[1]-b[1]).map(a=>a[0]);
  if(n!==night()||!oldOn())return out;
  const o=DT(DATA.nights[NI-1]).secs.filter(crossA).map(x=>Object.assign({},x,{k:'o_'+x.k,label:'Düýnden galan · '+x.label,base:n.eve,old:1}));
@@ -642,7 +643,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=39;
+const VER=40;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}

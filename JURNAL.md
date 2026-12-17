@@ -11,19 +11,11 @@
 
 ## Сейчас
 
-На сайте v39. Нижние списки держать свежими: сделанное убирать.
+На сайте v40. Нижние списки держать свежими: сделанное убирать.
 
 **Открытые вопросы к пользователю**
 - Добавки Claude из v33: (1) строка с датами под заголовком, (2) даты под стрелками, (3) кольцо в «Tesbih», (4) подсказки там же. 16.12 показаны снимком, ждём: оставить или убрать.
 - Фазилет «Penşenbe, Anna we Şenbe orazasy» (17.12): Claude предлагал после «haram aýlaryň» пояснение «(Rejep hem şolardan)», пользователь не ответил. Опубликовано без него.
-
-**Салават четверга после Ikindi — строка плана на каждый четверг** (решение пользователя 17.12; сделана проба на домашнем компьютере вне репозитория, снимок показан, ждём «публикуй»)
-- Строка «Ikindiden soň · Penşenbe salawaty», Ikindi – Agşam (24.12: 16:24 – 18:04), по нажатию окно «Penşenbe ikindiden soň okalýan salawat»; src «Ibn Beşkuwal, Kitabul-Kurbe, №109, sah. 123; Sehawi, el-Kawlul-Bedi', №286». Код: новый список `months["1448-07"].timed.hepde` с `dow:4` + `baseSecs` в index.html; текст в `tesbih`. Это v40 (поднять VER и sw.js). В окне порядок: арабский, чтение, перевод, потом рассказ Ibn Weddah. Опубликовать до 24.12.
-- Ibn Weddahdan (radyýallahu anh) rowaýat edilýär: Kim Penşenbe güni ikindiden soň (Anna gijesini garşylamak üçin) şeýle diýse:
-- اَللّٰهُمَّ رَبَّ الشَّهْرِ الْحَرَامِ وَالْمَشْعَرِ الْحَرَامِ وَالرُّكْنِ وَالْمَقَامِ وَرَبَّ الْحِلِّ وَالْحَرَامِ أَلَا أَقْرِئْ مُحَمَّدًا مِنِّي السَّلَامَ
-- Allahumme rabbeş-şehril-harami wel-meş'aril-harami wer-rukni wel-makami we rabbel-hilli wel-harami, ela akry' Muhammeden minnis-selam.
-- «Eý haram aýlaryň, Müzdelifäniň, Hajarul-Eswediň we Makam-y Ybraýymyň Rabbi, haram bolan we bolmadyk ähli ýurtlaryň Rabbi bolan Allahym! Muhammede (sallallahu aleýhi we sellem) menden salam aýt.»
-- Allah (jelle jelaluhu) hökman bir perişdäni wezipelendirer; ol: «Pylany ogly pylany Saňa salam aýdýar» diýip, bu salamy Resulullaha (sallallahu aleýhi we sellem) ýetirer.
 
 **Ждём от пользователя**
 - Фазилеты «на сейчас»; дуа в очередь с 32-го; правки по 30 дуа.
@@ -34,7 +26,6 @@
 - С 21.12: 15-я ночь İstiftah (вечер 23.12). С 22.12: 15-й день (24.12) и 10 rekagat Сельмана.
 - С 2.01: Miraj (вечер 4.01, день 5.01). Около 6.01: последние 10 rekagat Сельмана.
 - Время намазов на февраль и март: фото таблиц на домашнем компьютере.
-- 24.12 (четверг): салават после Ikindi, черновик выше.
 
 **Решено не делать**
 - Подпись в карточке «La hawle» не менять: пользователь сказал оставить (16.12).
@@ -50,6 +41,7 @@
 
 ## Записи (новые сверху)
 
+- **17.12, дома:** v40 — каждый четверг в плане строка «Ikindiden soň · Penşenbe salawaty» (Ikindi – Agşam), по нажатию салават. Строки по дням недели — список `timed.hepde` в `days.json` (`dow`: 0 воскресенье … 6 суббота), текст в `tesbih`. Джума отложена.
 - **16.12, дома:** вечерняя сверка: в открытые вопросы добавлено пояснение «(Rejep hem şolardan)»; остальное за день уже было записано.
 - **16.12, дома:** опубликованы два фазилета на 17.12: «Rejepde 8 gün oraza» и «Penşenbe, Anna we Şenbe orazasy» (у второго источник не указан).
 - **16.12, дома:** подпись «La hawle» оставляем; отметки за 10–13.12, по словам пользователя, вроде на месте — вопрос закрыт.

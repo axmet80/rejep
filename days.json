@@ -145,6 +145,20 @@
       ]
      }
     ],
+    "hepde": [
+     {
+      "k": "PS",
+      "dow": 4,
+      "label": "Penşenbe · ikindiden soň",
+      "w": "Ikindiden soň",
+      "p": "Penşenbe salawaty",
+      "tes": "Penşenbe ikindiden soň okalýan salawat",
+      "win": [
+       "Ikindi",
+       "Agşam"
+      ]
+     }
+    ],
     "items": [
      {
       "id": "g-ist1",
@@ -1587,6 +1601,17 @@
     ],
     "ok": "Ýä Azym, ýä Azym! Ente ilähi la ilähe gaýruk, igfir liz-zenbel-azym, fe innehu la ýagfiruz-zenbel-azyme illel-Azym.",
     "mn": "Eý Beýik Allah! Eý Beýik Allah! Meniň Ilähym diňe Sensiň, Senden başga hudaý ýokdur. Meniň uly günämi bagyşla, çünki uly günäni Beýikden (Senden) başga hiç kim bagyşlap bilmez."
+   }
+  ],
+  "Penşenbe ikindiden soň okalýan salawat": [
+   {
+    "ar": "اَللّٰهُمَّ رَبَّ الشَّهْرِ الْحَرَامِ وَالْمَشْعَرِ الْحَرَامِ وَالرُّكْنِ وَالْمَقَامِ وَرَبَّ الْحِلِّ وَالْحَرَامِ أَلَا أَقْرِئْ مُحَمَّدًا مِنِّي السَّلَامَ",
+    "ok": "Allahumme rabbeş-şehril-harami wel-meş'aril-harami wer-rukni wel-makami we rabbel-hilli wel-harami, ela akry' Muhammeden minnis-selam.",
+    "mn": [
+     "«Eý haram aýlaryň, Müzdelifäniň, Hajarul-Eswediň we Makam-y Ybraýymyň Rabbi, haram bolan we bolmadyk ähli ýurtlaryň Rabbi bolan Allahym! Muhammede (sallallahu aleýhi we sellem) menden salam aýt.»",
+     "Ibn Weddahdan (radyýallahu anh) rowaýat edilýär: Kim Penşenbe güni ikindiden soň (Anna gijesini garşylamak üçin) şeýle diýse, Allah (jelle jelaluhu) hökman bir perişdäni wezipelendirer; ol: «Pylany ogly pylany Saňa salam aýdýar» diýip, bu salamy Resulullaha (sallallahu aleýhi we sellem) ýetirer."
+    ],
+    "src": "Ibn Beşkuwal, Kitabul-Kurbe, №109, sah. 123; Sehawi, el-Kawlul-Bedi', №286"
    }
   ]
  },
