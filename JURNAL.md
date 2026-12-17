@@ -17,12 +17,20 @@
 - Добавки Claude из v33: (1) строка с датами под заголовком, (2) даты под стрелками, (3) кольцо в «Tesbih», (4) подсказки там же. 16.12 показаны снимком, ждём: оставить или убрать.
 - Фазилет «Penşenbe, Anna we Şenbe orazasy» (17.12): Claude предлагал после «haram aýlaryň» пояснение «(Rejep hem şolardan)», пользователь не ответил. Опубликовано без него.
 
+**Черновик, ждёт «публикуй»: салават четверга после Ikindi** (с картинки пользователя; арабский, чтение и перевод — на его проверке)
+- В `fazilet`, id `pensenbe-salawat`, date 2026-12-17, till 2026-12-17T18:01, «Penşenbe ikindiden soň okalýan salawat», src «Ibn Beşkuwal, Kitabul-Kurbe, №109, sah. 123; Sehawi, el-Kawlul-Bedi', №286». Если до Agşam 17.12 не опубликовано — переставить на следующий четверг (24.12) или сделать строкой плана на каждый четверг (нужна правка index.html).
+- Ibn Weddahdan (radyýallahu anh) rowaýat edilýär: Kim Penşenbe güni ikindiden soň (Anna gijesini garşylamak üçin) şeýle diýse:
+- اَللّٰهُمَّ رَبَّ الشَّهْرِ الْحَرَامِ وَالْمَشْعَرِ الْحَرَامِ وَالرُّكْنِ وَالْمَقَامِ وَرَبَّ الْحِلِّ وَالْحَرَامِ أَلَا أَقْرِئْ مُحَمَّدًا مِنِّي السَّلَامَ
+- Allahumme rabbeş-şehril-harami wel-meş'aril-harami wer-rukni wel-makami we rabbel-hilli wel-harami, ela akry' Muhammeden minnis-selam.
+- «Eý haram aýlaryň, Müzdelifäniň, Hajarul-Eswediň we Makam-y Ybraýymyň Rabbi, haram bolan we bolmadyk ähli ýurtlaryň Rabbi bolan Allahym! Muhammede (sallallahu aleýhi we sellem) menden salam aýt.»
+- Allah (jelle jelaluhu) hökman bir perişdäni wezipelendirer; ol: «Pylany ogly pylany Saňa salam aýdýar» diýip, bu salamy Resulullaha (sallallahu aleýhi we sellem) ýetirer.
+
 **Ждём от пользователя**
 - Фазилеты «на сейчас»; дуа в очередь с 32-го; правки по 30 дуа.
 - Тексты «после намаза» для Ertir, Öýle, Ýassy.
 
 **Впереди (сначала обсудить)**
-- 17.12: Джума (плашка «Bu gün Juma», строка «Ijabat sagaty»).
+- Джума (плашка «Bu gün Juma», строка «Ijabat sagaty»): 17.12 пользователь сказал «отложим», срок не назвал.
 - С 21.12: 15-я ночь İstiftah (вечер 23.12). С 22.12: 15-й день (24.12) и 10 rekagat Сельмана.
 - С 2.01: Miraj (вечер 4.01, день 5.01). Около 6.01: последние 10 rekagat Сельмана.
 - Время намазов на февраль и март: фото таблиц на домашнем компьютере.
