@@ -17,8 +17,8 @@
 - Добавки Claude из v33: (1) строка с датами под заголовком, (2) даты под стрелками, (3) кольцо в «Tesbih», (4) подсказки там же. 16.12 показаны снимком, ждём: оставить или убрать.
 - Фазилет «Penşenbe, Anna we Şenbe orazasy» (17.12): Claude предлагал после «haram aýlaryň» пояснение «(Rejep hem şolardan)», пользователь не ответил. Опубликовано без него.
 
-**Черновик: салават четверга после Ikindi — отложен на четверг 24.12** (решение пользователя 17.12; арабский, чтение и перевод он ещё не подтвердил)
-- id `pensenbe-salawat`, «Penşenbe ikindiden soň okalýan salawat», src «Ibn Beşkuwal, Kitabul-Kurbe, №109, sah. 123; Sehawi, el-Kawlul-Bedi', №286». Время 24.12: Ikindi 16:24 – Agşam 18:04. В `fazilet` нет времени начала: запись с date 2026-12-24 откроется уже вечером 23.12. Поэтому либо публиковать 24.12 после Ikindi (till 2026-12-24T18:04), либо сделать строку плана на каждый четверг (правка index.html). Спросить пользователя до 24.12.
+**Салават четверга после Ikindi — строка плана на каждый четверг** (решение пользователя 17.12; сделана проба на домашнем компьютере вне репозитория, снимок показан, ждём «публикуй»)
+- Строка «Ikindiden soň · Penşenbe salawaty», Ikindi – Agşam (24.12: 16:24 – 18:04), по нажатию окно «Penşenbe ikindiden soň okalýan salawat»; src «Ibn Beşkuwal, Kitabul-Kurbe, №109, sah. 123; Sehawi, el-Kawlul-Bedi', №286». Код: новый список `months["1448-07"].timed.hepde` с `dow:4` + `baseSecs` в index.html; текст в `tesbih`. Это v40 (поднять VER и sw.js). В окне порядок: арабский, чтение, перевод, потом рассказ Ibn Weddah. Опубликовать до 24.12.
 - Ibn Weddahdan (radyýallahu anh) rowaýat edilýär: Kim Penşenbe güni ikindiden soň (Anna gijesini garşylamak üçin) şeýle diýse:
 - اَللّٰهُمَّ رَبَّ الشَّهْرِ الْحَرَامِ وَالْمَشْعَرِ الْحَرَامِ وَالرُّكْنِ وَالْمَقَامِ وَرَبَّ الْحِلِّ وَالْحَرَامِ أَلَا أَقْرِئْ مُحَمَّدًا مِنِّي السَّلَامَ
 - Allahumme rabbeş-şehril-harami wel-meş'aril-harami wer-rukni wel-makami we rabbel-hilli wel-harami, ela akry' Muhammeden minnis-selam.
