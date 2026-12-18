@@ -498,8 +498,10 @@ function wClick(b){const Z=zikrInfo(),w=Z.m.wird,st=wSt(Z.date),i=+b.dataset.w,p
  save();const y=scrollY;renderG();plan();scrollTo(0,y)}
 function zsec(k){const s=secsOf(night()).find(z=>z.k===k);const its=ITEMS.filter(i=>i.sec===k&&!isDone(i));if(!s||!its.length)return '';const W=s.win?secWin(s):null;
  return '<div class="sec'+(secNow(s)?' now':'')+'" id="s-'+k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>'+its.map(cardH).join('')}
+// Rejebiň belli bir güni üçin doga (months.gun_doga, hd): bütin gün ýokarda durýar, düwme ýok
+function gunDoga(m){return (m.gun_doga||[]).filter(x=>x.hd===night().hd).map(x=>'<article class="cd"><div class="hd"><h3>'+esc(x.t)+'</h3></div>'+(x.sub?'<p class="note">'+esc(x.sub)+'</p>':'')+txt(x)+(x.src?'<p class="src">Çeşme: '+esc(x.src)+'</p>':'')+'</article>').join('')}
 function renderG(){
- const Z=zikrInfo(),m=DATA.months[night().hy+'-'+String(night().hm).padStart(2,'0')]||{};let h=zsec('o_MA')+zsec('MI');
+ const Z=zikrInfo(),m=DATA.months[night().hy+'-'+String(night().hm).padStart(2,'0')]||{};let h=gunDoga(m)+zsec('o_MA')+zsec('MI');
  const f=fwInfo();if(Z||f)h+='<div class="sec">Günüň zikri</div>'+(f?fwH(f):'')+(Z?zikrH():'');
  if(Z&&Z.m.wird)h+='<div class="sec">Günüň wirdi</div>'+wirdH(Z);
  h+=zsec('MA');
@@ -643,7 +645,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=40;
+const VER=41;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
