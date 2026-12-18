@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="tk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#161a3f"><meta name="mobile-web-app-capable" content="yes">
+<title>Namaz wagtlary · maşyn</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icons/icon-192.png">
+<style>
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/ebg.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/ebg-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/ebg-i.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/ebg-i-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0d1030;overflow:hidden}
+body{font-family:-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;-webkit-user-select:none;user-select:none}
+.k{position:absolute;inset:2.2vmin;border-radius:5vmin;overflow:hidden;background:linear-gradient(180deg,#3a2f6e 0%,#252660 45%,#161a3f 100%)}
+.k:before{content:"";position:absolute;inset:2vmin;border:.4vmin solid #f7c46c99;border-radius:3.4vmin;pointer-events:none}
+.k:after{content:"";position:absolute;inset:3.3vmin;border:.2vmin solid #f7c46c55;border-radius:2.6vmin;pointer-events:none}
+.st{position:absolute;width:.5vmin;height:.5vmin;border-radius:50%;background:#fff;opacity:.5}
+.moon{position:absolute;left:7vmin;top:7vmin;width:12vmin;height:12vmin;border-radius:50%;box-shadow:inset -3.6vmin 1.8vmin 0 0 #fbe7c2;filter:drop-shadow(0 0 3vmin #ffd68c66);transform:rotate(-20deg)}
+.L{position:absolute;left:8vmin;top:23vmin;bottom:8vmin;width:39%;display:flex;flex-direction:column;justify-content:center}
+.ser{font-family:"EB Garamond",Georgia,serif;font-weight:600}
+.hij{color:#f7c46c;font-size:7.2vmin;line-height:1.1}
+.civ{color:#d6d2ec;font-family:"EB Garamond",Georgia,serif;font-style:italic;font-size:4.4vmin;margin-top:.6vmin}
+.to{color:#f7c46c;font-size:7vmin;margin-top:5vmin}
+.cd{font-weight:700;font-size:15vmin;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.3vmin}
+.gd{color:#d6d2ec;font-size:4.6vmin;margin-top:.6vmin}
+.ln{position:absolute;left:calc(39% + 11vmin);top:16vmin;bottom:16vmin;width:.3vmin;background:#f7c46c66}
+.R{position:absolute;left:calc(39% + 16vmin);right:8vmin;top:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);gap:3vmin;align-content:center}
+.p{border-radius:3vmin;background:#ffffff17;border:.25vmin solid #ffffff22;text-align:center;padding:3.2vmin 0 3.4vmin}
+.p span{display:block;color:#d6d2ec;font-size:4.8vmin}.p b{display:block;font-size:8.6vmin;margin-top:.6vmin;font-variant-numeric:tabular-nums}
+.p.on{background:#f7c46c;border-color:#f7c46c}.p.on span,.p.on b{color:#1e2150}
+.msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5vmin;color:#d6d2ec}
+</style></head><body>
+<div class="k" id="k">
+<div class="moon"></div><div class="ln"></div>
+<div class="st" style="left:30%;top:9%"></div><div class="st" style="left:52%;top:7%"></div><div class="st" style="left:73%;top:10%"></div><div class="st" style="left:90%;top:8%"></div><div class="st" style="left:93%;top:90%"></div><div class="st" style="left:63%;top:92%"></div><div class="st" style="left:36%;top:90%"></div><div class="st" style="left:18%;top:88%"></div><div class="st" style="left:22%;top:16%"></div>
+<div class="L"><div class="hij ser" id="hij"></div><div class="civ" id="civ"></div><div class="to ser" id="to"></div><div class="cd" id="cd"></div><div class="gd">galdy</div></div>
+<div class="R" id="R"></div>
+</div>
+<script>
+// Aşgabat wagty (UTC+5) bilen işleýär; internet ýok bolsa ýatdaky days.json ulanylýar
+const DAY=864e5,ZONE=5*36e5,FIRST=Date.UTC(2026,11,10)/DAY,REJEP_DAYS=30;
+const NAMES=["Ertir","Gün","Öýle","Ikindi","Agşam","Ýassy"],TO=["Ertire","Gün dogmagyna","Öýlä","Ikindä","Agşama","Ýassa"];
+const WEEK=["Ýekşenbe","Duşenbe","Sişenbe","Çarşenbe","Penşenbe","Anna","Şenbe"],MON=["ýanwar","fewral","mart","aprel","maý","iýun","iýul","awgust","sentýabr","oktýabr","noýabr","dekabr"];
+let T=null;const $=id=>document.getElementById(id);
+const key=day=>new Date(day*DAY).toISOString().slice(0,10),row=day=>T&&T[key(day)]||null;
+const at=(day,hm)=>{const p=hm.split(":");return day*DAY+(p[0]*60+ +p[1])*6e4-ZONE};
+const two=n=>String(n).padStart(2,"0");
+$("R").innerHTML=NAMES.map((n,i)=>'<div class="p" id="p'+i+'"><span>'+n+'</span><b id="b'+i+'">–</b></div>').join("");
+function tick(){
+  const now=Date.now(),today=Math.floor((now+ZONE)/DAY),r=row(today),d=new Date(today*DAY);
+  $("civ").textContent=WEEK[d.getUTCDay()]+", "+d.getUTCDate()+" "+MON[d.getUTCMonth()];
+  if(!r){$("hij").textContent="";$("to").textContent="";$("cd").textContent="–";NAMES.forEach((_,i)=>{$("b"+i).textContent="–";$("p"+i).className="p"});return}
+  const after=r.filter(hm=>at(today,hm)<=now).length;
+  let nx=after<6?{i:after,day:today}:(row(today+1)?{i:0,day:today+1}:null);
+  const n=today-FIRST+1+(after>=5?1:0);
+  $("hij").textContent=n>=1&&n<=REJEP_DAYS?n+" Rejep 1448":"";
+  const cur=after===0?5:after===2?-1:after-1;
+  r.forEach((hm,i)=>{$("b"+i).textContent=hm;$("p"+i).className="p"+(i===cur?" on":"")});
+  if(nx){const s=Math.max(0,Math.floor((at(nx.day,row(nx.day)[nx.i])-now)/1e3));$("to").textContent=TO[nx.i];
+    $("cd").textContent=Math.floor(s/3600)+":"+two(Math.floor(s/60)%60)+":"+two(s%60)}else{$("to").textContent="";$("cd").textContent="–"}
+}
+fetch("days.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{T=j.times.ashgabat;tick()}).catch(()=>{$("k").insertAdjacentHTML("beforeend",'<div class="msg">Wagtlar ýüklenmedi</div>')});
+setInterval(tick,1000);tick();
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");
+</script></body></html>
