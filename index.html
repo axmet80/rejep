@@ -97,6 +97,7 @@ main{padding:4px max(14px,env(safe-area-inset-right)) max(40px,env(safe-area-ins
 .sec{display:flex;justify-content:center;align-items:center;gap:8px;text-wrap:balance}
 .sec::before,.sec::after{content:"✦";flex:none;color:var(--gold);font-size:12px}
 .sec.big{margin:32px 0 10px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--gold);background:#0f4a3c;color:var(--paper);font-size:21px}
+.sec.big.zs{border:2px solid #e0b93a;color:#f0c84a;font-size:23px}.sec.big.zs .tw{color:#e8d9a8}   /* Günlük zikrler: Irden, Agşam — altyn harplar */
 .cd{position:relative;background:var(--card);border:1px solid var(--gold);outline:1px solid var(--line);outline-offset:-5px;border-radius:16px;padding:16px 16px 14px;margin-top:12px;transition:opacity .25s,transform .25s;scroll-margin-top:70px}
 .cd.out{opacity:0;transform:translateX(30px)}
 .cd.flash{box-shadow:0 0 0 3px var(--gold)}
@@ -241,7 +242,7 @@ body.okm #tsb .ar.keep{display:block}
   <div id="W"><div class="cd empty">Ýüklenýär…</div></div>
   <div id="GD" hidden></div>
   <p class="foot">Tekstler: Evrâd-ı Mahmûdiyye, «Recep Ayı Mecmûası». Namaz wagtlary: «Namaz wagty» programmasy (Türkmenistanda tassyklanan). Bellikler diňe şu telefonda saklanýar.</p>
-  <button class="gyl" id="gyl"><img src="icons/icon-180.png" alt="" width="30" height="30"><span>Telefona nädip goýmaly?</span><i aria-hidden="true">›</i></button>
+  <div class="gyr"><button class="gyl" id="gyl"><img src="icons/icon-180.png" alt="" width="30" height="30"><span>Telefona nädip goýmaly?</span><i aria-hidden="true">›</i></button><a class="gyl gyc" href="webcal://axmet80.github.io/rejep/rejep.ics" aria-label="Ýatlatmalar: senenama goş" title="Ýatlatmalar: senenama goş"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M12 13v4M10 15h4"/></svg></a></div>
 </div></main>
 <div class="fs" id="fs" hidden role="dialog" aria-label="Uly tekst"><div class="fcard" id="fcard"><button class="fsx" id="fsx" aria-label="Ýap">✕</button><p class="fttl" id="fttl"></p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="fsc"></div></div></div>
 
@@ -497,7 +498,7 @@ function wClick(b){const Z=zikrInfo(),w=Z.m.wird,st=wSt(Z.date),i=+b.dataset.w,p
   save();b.innerHTML=v+' <small>/ '+p.n+'</small>';b.classList.toggle('full',v>=p.n);if(v>=p.n||c!==1){renderG();plan()}return}
  save();const y=scrollY;renderG();plan();scrollTo(0,y)}
 function zsec(k){const s=secsOf(night()).find(z=>z.k===k);const its=ITEMS.filter(i=>i.sec===k&&!isDone(i));if(!s||!its.length)return '';const W=s.win?secWin(s):null;
- return '<div class="sec'+(secNow(s)?' now':'')+'" id="s-'+k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>'+its.map(cardH).join('')}
+ return '<div class="sec big zs'+(secNow(s)?' now':'')+'" id="s-'+k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>'+its.map(cardH).join('')}
 // Rejebiň belli bir güni üçin doga (months.gun_doga, hd): bütin gün ýokarda durýar, düwme ýok
 function gunDoga(m){return (m.gun_doga||[]).filter(x=>x.hd===night().hd).map(x=>'<article class="cd"><div class="hd"><h3>'+esc(x.t)+'</h3></div>'+(x.sub?'<p class="note">'+esc(x.sub)+'</p>':'')+txt(x)+(x.src?'<p class="src">Çeşme: '+esc(x.src)+'</p>':'')+'</article>').join('')}
 function renderG(){
@@ -645,7 +646,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=41;
+const VER=42;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
@@ -722,6 +723,7 @@ document.addEventListener('click',e=>{
 .gyx{border:0;background:transparent;color:var(--mut);font:22px system-ui,sans-serif;width:40px;height:40px;cursor:pointer}
 .gyl{display:flex;align-items:center;gap:10px;margin:14px auto 0;border:1px solid var(--line);background:transparent;border-radius:14px;padding:7px 14px 7px 7px;min-height:44px;color:var(--gold);font:600 14px system-ui,sans-serif;cursor:pointer}
 .gyl img{border-radius:8px}
+.gyr{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:14px}.gyr .gyl{margin:0}a.gyl{text-decoration:none}.gyc{padding:7px;width:46px;justify-content:center}
 #gy .fcard{gap:14px;padding:22px 16px 16px;overflow-y:auto}
 .gyh{display:flex;align-items:center;gap:14px;font:14px/1.4 system-ui,sans-serif;color:var(--mut)}
 .gyh img{border-radius:15px;flex:none}.gyh b{color:var(--ink)}
