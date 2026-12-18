@@ -1,0 +1,358 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rejep//TM
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rejep · ýatlatmalar
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:synag-2026-12-18-0935@rejep
+DTSTAMP:20261218T042900Z
+DTSTART:20261218T043500Z
+DTEND:20261218T044500Z
+SUMMARY:Juma · 80 salawat (synag)
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat (synag)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2026-12-18-irden@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20261218T022200Z
+DTEND:20261218T023700Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2026-12-18-oyle@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20261218T090000Z
+DTEND:20261218T091500Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2026-12-25-irden@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20261225T022500Z
+DTEND:20261225T024000Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2026-12-25-oyle@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20261225T090000Z
+DTEND:20261225T091500Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-01-irden@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270101T022700Z
+DTEND:20270101T024200Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-01-oyle@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270101T090000Z
+DTEND:20270101T091500Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-08-irden@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270108T022700Z
+DTEND:20270108T024200Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-08-oyle@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-15-irden@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270115T022600Z
+DTEND:20270115T024100Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-15-oyle@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270115T090000Z
+DTEND:20270115T091500Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-22-irden@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270122T022300Z
+DTEND:20270122T023800Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-22-oyle@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270122T090000Z
+DTEND:20270122T091500Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-29-irden@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270129T021800Z
+DTEND:20270129T023300Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juma-80-salawat-2027-01-29-oyle@rejep
+DTSTAMP:20261218T050000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T091500Z
+SUMMARY:Juma · 80 salawat
+DESCRIPTION:Ebu Hureýre (radyýallahu anh) rowaýat edýär: Resulullah (s
+ allallahu aleýhi we sellem) şeýle buýurdy: «Kim Juma güni maňa segs
+ en gezek salawat okasa\, Allah onuň segsen ýyllyk günäsini bagyşlar.
+ »\n«Ýa Resulallah! Saňa nähili salawat okalýar?» diýlende: «Allah
+ umme salli ala Muhammedin abdike we nebiýýike we resulikin-nebiýýil-um
+ miý» diýiň we muny bir sanaň» diýip buýurdy.\n\nاَللّٰهُم
+ َّ صَلِّ عَلٰى مُحَمَّدٍ عَبْدِكَ وَنَب
+ ِيِّكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّ
+ يِّ\nAllahym! Ümmi Pygamber bolan bendäň\, nebiň we resulyň Muhamm
+ ede salawat eýle.\n\n(Gazali\, Ihýa\, 1/546\; Darekutni we Ezdi\; Zebidi
+ \, Ithaf\, 3/286)\nhttps://axmet80.github.io/rejep/
+URL:https://axmet80.github.io/rejep/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Juma · 80 salawat
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
