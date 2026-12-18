@@ -21,7 +21,8 @@
 **Ждём от пользователя**
 - Фазилеты «на сейчас»; дуа в очередь с 32-го; правки по 30 дуа.
 - Тексты «после намаза» для Ertir, Öýle.
-- Ýassy «после намаза» (10 карточек на сайте): Azharal-jemil, Tekabbel, Amener-rasulu, здоровье и семья, Kehf 10, дуа Муаза, салават, Fatiha, Bakara 1–5, тасбихат Имама Агзама. Ждут решения: п. 3 (дуа за Палестину) и п. 5 (E'uzu billahil-azym, дуа при входе в мечеть) — черновик внизу журнала; не публиковать.
+- Ýassy «после намаза» (10 карточек на сайте): Azharal-jemil, Tekabbel, Amener-rasulu, здоровье и семья, Kehf 10, дуа Муаза, салават, Fatiha, Bakara 1–5, тасбихат Имама Агзама. Ждёт решения п. 5 (E'uzu billahil-azym, дуа при входе в мечеть) — черновик внизу журнала; не публиковать.
+- Iftar (3 карточки): «Ýa Azym», дуа за Газзу (бывший п. 3 Ýassy), длинное дуа ифтара «Bismillahi wel-hamdu lillah… Allahumme leke sumtu…» (картинка пользователя, Kenzul-Ummal 23873; части разделены ۞ как на фото).
 
 **Впереди (сначала обсудить)**
 - Джума (плашка «Bu gün Juma», строка «Ijabat sagaty»): 17.12 пользователь сказал «отложим», срок не назвал.
@@ -46,6 +47,7 @@
 
 ## Записи (новые сверху)
 
+- **18.12, дома:** Iftar: добавлены дуа за Газзу и длинное дуа ифтара (арабский переписан с картинки пользователя, чтение и перевод Claude; пользователь одобрил). Значки ۞ белые; золотые — только правкой сайта (новая версия), пользователь согласился на белые. На duam.org для ифтара только короткое «Allahumme leke sumtu…» (Ebu Dawud, Sawm 22).
 - **18.12, дома:** Ýassy дополнен до 10 карточек в порядке пользователя (см. «Сейчас»). Новое — дуа Муаза «Allahumme e'inni ala zikrike…» (Ebu Dawud 1522, арабский с sunnah.com; чтение и перевод Claude, пользователь одобрил). Euzu над Fatiha (только Euzu) и Bakara 1–5. Только `days.json`.
 - **18.12, дома:** v43 — перед ежедневными аятами после намаза (Ikindi: Nebe, Agşam: Haşr, Ýassy: Amener-rasulu) мелкая строка «Euzu… ۞ Bismillah… ۞» (по просьбе пользователя; поле `"eb": 1` в `tesbih`). Перед аятами-дуа «Rabbena…» не ставить — пользователь сказал не надо. Опубликован п. 7 Ýassy — Amener-rasulu (Bakara 285–286), пока стоит 3-м.
 - **18.12, дома:** опубликован п. 2 Ýassy — дуа «Tekabbel» (вторым после «Ýa men azharal-jemil», только `days.json`). Арабский, чтение и перевод пользователь посмотрел на снимке и одобрил («ок»).
@@ -75,13 +77,7 @@
 
 ## Черновик Ýassy (не опубликован, ждёт утверждения)
 
-Остальное уже на сайте. Здесь ждут только пункты 3 и 5. Арабский — в `ar`, чтение — `ok`, перевод — `mn` (чтение и перевод сделал Claude). После утверждения удалить пункт отсюда.
-
-**3. Дуа за Палестину**
-
-```json
-{"ar": "اَللّٰهُمَّ انْصُرِ الْمُسْلِمِينَ الْمُسْتَضْعَفِينَ فِي فِلَسْطِينَ وَفِي كُلِّ بِلَادِ الْمُسْلِمِينَ. وَثَبِّتْ أَقْدَامَهُمْ وَارْبِطْ عَلٰى قُلُوبِهِمْ وَانْصُرْهُمْ عَلَى الْقَوْمِ الْكَافِرِينَ. اَللّٰهُمَّ يَا جَبَّارُ. اَللّٰهُمَّ يَا مُنْتَقِمُ. اَللّٰهُمَّ انْصُرْ إِخْوَانَنَا يَا رَبَّ الْعَالَمِينَ", "ok": "Allahummensuril-musliminel-mustad'afine fi Filistine we fi kulli biladil-muslimin. We sebbit ekdamehum werbit ala kulubihim wensurhum alel-kawmil-kafirin. Allahumme ýa Jebbaru. Allahumme ýa Muntakim. Allahummensur ihwanena ýa Rabbel-alemin.", "mn": "Allahym! Palestinada we musulmanlaryň ýaşaýan ähli ýurtlarynda ejiz galan we zulum çekýän musulmanlara kömek et! Olaryň aýaklaryny berk et, kalplaryna güýç ber we kapyr kowma garşy olara kömek et! Eý islänini zor bilen etdirýän Allahym! Eý zalymlardan ar alýan Allahym! Eý älemleriň Rabby, doganlarymyza kömek et!"}
-```
+Остальное уже на сайте. Здесь ждёт только пункт 5 (п. 3 перенесён в Iftar). Арабский — в `ar`, чтение — `ok`, перевод — `mn` (чтение и перевод сделал Claude). После утверждения удалить пункт отсюда.
 
 **5. E'uzu billahil-azym**
 
