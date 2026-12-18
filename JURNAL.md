@@ -21,7 +21,7 @@
 **Ждём от пользователя**
 - Фазилеты «на сейчас»; дуа в очередь с 32-го; правки по 30 дуа.
 - Тексты «после намаза» для Ertir, Öýle.
-- Ýassy «после намаза»: на сайте пункты 1, 2, 7 («Ýa men azharal-jemil», «Tekabbel», «Amener-rasulu»). Пункты 3–6 вставлять перед Amener-rasulu (порядок как в черновике). Остальные 8 пунктов (3–6, 8–11) лежат внизу журнала, раздел «Черновик Ýassy», ждут утверждения; не публиковать.
+- Ýassy «после намаза» (10 карточек на сайте): Azharal-jemil, Tekabbel, Amener-rasulu, здоровье и семья, Kehf 10, дуа Муаза, салават, Fatiha, Bakara 1–5, тасбихат Имама Агзама. Ждут решения: п. 3 (дуа за Палестину) и п. 5 (E'uzu billahil-azym, дуа при входе в мечеть) — черновик внизу журнала; не публиковать.
 
 **Впереди (сначала обсудить)**
 - Джума (плашка «Bu gün Juma», строка «Ijabat sagaty»): 17.12 пользователь сказал «отложим», срок не назвал.
@@ -41,10 +41,12 @@
 - **Календарь ибадатов Джуббели Ахмеда Ходжи:** https://cubbeliahmethoca.com.tr/ibadet-takvimi — что и в какой день или ночь делать (Реджеп, Şaban, Рамазан и дальше), по ссылкам полные тексты с арабским. 16.12 сверено: даты совпадают с нашими (10 Rejep = 19.12). Решение пользователя: расписание по нему не переделывать, старые статьи не предлагать; **если появится новая — сказать пользователю**, на сайт самому не добавлять. Если пользователь сам просит взять оттуда текст — взять, показать, ждать «публикуй».
 - Основной источник текстов: https://evradimahmudiyye.com/aylik/27 (страница открывается только в браузере).
 - Коран: https://kuran.diyanet.gov.tr
+- Дуа: https://duam.org/ (пользователь советует, 18.12). Хадисы с арабским: https://sunnah.com
 - Если какой-то сайт из облака не открывается, так и сказать и попросить пользователя прислать текст или снимок. По памяти не писать.
 
 ## Записи (новые сверху)
 
+- **18.12, дома:** Ýassy дополнен до 10 карточек в порядке пользователя (см. «Сейчас»). Новое — дуа Муаза «Allahumme e'inni ala zikrike…» (Ebu Dawud 1522, арабский с sunnah.com; чтение и перевод Claude, пользователь одобрил). Euzu над Fatiha (только Euzu) и Bakara 1–5. Только `days.json`.
 - **18.12, дома:** v43 — перед ежедневными аятами после намаза (Ikindi: Nebe, Agşam: Haşr, Ýassy: Amener-rasulu) мелкая строка «Euzu… ۞ Bismillah… ۞» (по просьбе пользователя; поле `"eb": 1` в `tesbih`). Перед аятами-дуа «Rabbena…» не ставить — пользователь сказал не надо. Опубликован п. 7 Ýassy — Amener-rasulu (Bakara 285–286), пока стоит 3-м.
 - **18.12, дома:** опубликован п. 2 Ýassy — дуа «Tekabbel» (вторым после «Ýa men azharal-jemil», только `days.json`). Арабский, чтение и перевод пользователь посмотрел на снимке и одобрил («ок»).
 - **18.12, дома:** опубликован фазилет на 18.12 «Rejepde 10 gün oraza» (первая строка «Bu agşam Rejep aýynyň 10-njy gijesi.», текст отредактирован пользователем; Receb risalesinden). Текст про 10-ю ночь (Cübbeli, «Bu geceyi kaçırmayalım») пользователь убрал. Напоминание в календарь на 17:50 пользователь не захотел.
@@ -73,18 +75,12 @@
 
 ## Черновик Ýassy (не опубликован, ждёт утверждения)
 
-Пункты 1, 2, 7 уже на сайте. Арабский пунктов 3–6, 8–11 — в `ar`, чтение — `ok`, перевод — `mn`. Чтение и перевод в 3, 5, 6, 8, 11 сделал Claude, пользователь ещё не проверил. После утверждения удалить пункт отсюда.
+Остальное уже на сайте. Здесь ждут только пункты 3 и 5. Арабский — в `ar`, чтение — `ok`, перевод — `mn` (чтение и перевод сделал Claude). После утверждения удалить пункт отсюда.
 
 **3. Дуа за Палестину**
 
 ```json
 {"ar": "اَللّٰهُمَّ انْصُرِ الْمُسْلِمِينَ الْمُسْتَضْعَفِينَ فِي فِلَسْطِينَ وَفِي كُلِّ بِلَادِ الْمُسْلِمِينَ. وَثَبِّتْ أَقْدَامَهُمْ وَارْبِطْ عَلٰى قُلُوبِهِمْ وَانْصُرْهُمْ عَلَى الْقَوْمِ الْكَافِرِينَ. اَللّٰهُمَّ يَا جَبَّارُ. اَللّٰهُمَّ يَا مُنْتَقِمُ. اَللّٰهُمَّ انْصُرْ إِخْوَانَنَا يَا رَبَّ الْعَالَمِينَ", "ok": "Allahummensuril-musliminel-mustad'afine fi Filistine we fi kulli biladil-muslimin. We sebbit ekdamehum werbit ala kulubihim wensurhum alel-kawmil-kafirin. Allahumme ýa Jebbaru. Allahumme ýa Muntakim. Allahummensur ihwanena ýa Rabbel-alemin.", "mn": "Allahym! Palestinada we musulmanlaryň ýaşaýan ähli ýurtlarynda ejiz galan we zulum çekýän musulmanlara kömek et! Olaryň aýaklaryny berk et, kalplaryna güýç ber we kapyr kowma garşy olara kömek et! Eý islänini zor bilen etdirýän Allahym! Eý zalymlardan ar alýan Allahym! Eý älemleriň Rabby, doganlarymyza kömek et!"}
-```
-
-**4. Kehf 10**
-
-```json
-{"ar": "رَبَّنَٓا اٰتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ اَمْرِنَا رَشَدًا﴿١٠﴾", "keep": 1}
 ```
 
 **5. E'uzu billahil-azym**
@@ -93,32 +89,3 @@
 {"ar": "أَعُوذُ بِاللّٰهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ", "ok": "E'uzu billahil-azymi we bi-wejhihil-kerimi we sultanihil-kadimi mineş-şeýtanir-rajim.", "mn": "Kowlan şeýtandan beýik Allaha, Onuň gymmatly Jemalyna we başlangyjy bolmadyk Soltanlygyna sygynýaryn."}
 ```
 
-**6. Дуа о здоровье и семье**
-
-```json
-{"ar": ["اَللّٰهُمَّ أَسْأَلُكَ صِحَّةَ الْجَسَدِ وَصَلَاحَ الْأَهْلِ وَالْمَالِ وَالْوَلَدِ بِسِرِّ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ", "قُلْ هُوَ اللّٰهُ اَحَدٌۚ﴿١﴾ اَللّٰهُ الصَّمَدُۚ﴿٢﴾ لَمْ يَلِدْ وَلَمْ يُولَدْۙ﴿٣﴾ وَلَمْ يَكُنْ لَهُ كُفُوًا اَحَدٌ﴿٤﴾", "يَا وَاحِدُ! يَا أَحَدُ! يَا وَاجِدُ! يَا جَوَادُ! اِنْفَحْنِي مِنْكَ بِنَفْحَةِ خَيْرٍ"], "ok": "Allahumme es'eluke syhhatel-jesedi we salahal-ehli wel-mali wel-weledi bi-sirri Bismillahir-Rahmanir-Rahim. Kul huwallahu ehad. Allahus-samed. Lem ýelid we lem ýuled. We lem ýekun lehu kufuwen ehad. Ýa Wahidu! Ýa Ehadu! Ýa Wajidu! Ýa Jewadu! Infahni minke bi-nefhati haýr.", "mn": "Allahym! «Bismillahir-Rahmanir-Rahim» we Yhlas süresiniň hormatyna Senden bedeniň saglygyny, maşgalanyň, malyň we çagalaryň haýyrly bolmagyny soraýaryn. Eý Wahid (Ýeke)! Eý Ehad (Täk)! Eý Wajid (ähli zady ýanynda taýýar tapýan)! Eý Jewad (Jomart)! Öz tarapyňdan maňa bir haýyr şemaly ber!"}
-```
-
-**8. Салават**
-
-```json
-{"ar": ["اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ الْقُرَشِيِّ بَحْرِ أَنْوَارِكَ وَمَعْدِنِ أَسْرَارِكَ وَعَيْنِ عِنَايَتِكَ وَلِسَانِ حُجَّتِكَ وَخَيْرِ خَلْقِكَ وَأَحَبِّ الْخَلْقِ إِلَيْكَ عَبْدِكَ وَنَبِيِّكَ الَّذِي خَتَمْتَ بِهِ الْأَنْبِيَاءَ وَالْمُرْسَلِينَ وَعَلٰى آلِهِ وَصَحْبِهِ وَسَلِّمْ", "سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَۚ وَسَلَامٌ عَلَى الْمُرْسَل۪ينَۚ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ"], "ok": "Allahumme salli ala seýýidina Muhammedinin-nebiýýil-ummiýýil-kuraşiýýi, bahri enwarike we ma'dini esrarike we aýni inaýetike we lisani hujjetike we haýri halkyke we ehabbil-halky ileýke, abdike we nebiýýikel-lezi hatemte bihil-enbiýae wel-murselin, we ala älihi we sahbihi we sellim. Subhane Rabbike Rabbil-izzeti amma ýasifun, we selamun alel-murselin, wel-hamdu lillahi Rabbil-alemin.", "mn": "Allahym! Nurlaryňyň deňzi, syrlaryňyň magdany, inaýatyňyň özi, hüjjetiňiň dili, ýaradanlaryňyň iň haýyrlysy we Saňa iň söýgüli bolan, pygamberleri we resullary özi bilen tamamlan gulyň we pygamberiň, Kureýşli Ummy Pygamber Seýidimiz Muhammede, onuň maşgalasyna we sahabalaryna salawat we salam aýt! Izzetiň Rabby bolan Rabbyň olaryň wasp edýän zatlaryndan päkdir. Resullara salam bolsun! Hamd älemleriň Rabby Allaha mahsusdyr."}
-```
-
-**9. Fatiha**
-
-```json
-{"ar": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ﴿١﴾ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَۙ﴿٢﴾ اَلرَّحْمٰنِ الرَّح۪يمِۙ﴿٣﴾ مَالِكِ يَوْمِ الدّ۪ينِؕ﴿٤﴾ اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَع۪ينُؕ﴿٥﴾ اِهْدِنَا الصِّرَاطَ الْمُسْتَق۪يمَۙ﴿٦﴾ صِرَاطَ الَّذ۪ينَ اَنْعَمْتَ عَلَيْهِمْۙ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّٓالّ۪ينَ﴿٧﴾", "keep": 1}
-```
-
-**10. Bakara 1–5**
-
-```json
-{"ar": "الٓمٓۚ﴿١﴾ ذٰلِكَ الْكِتَابُ لَا رَيْبَۚۛ ف۪يهِۚۛ هُدًى لِلْمُتَّق۪ينَۙ﴿٢﴾ اَلَّذ۪ينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُق۪يمُونَ الصَّلٰوةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَۙ﴿٣﴾ وَالَّذ۪ينَ يُؤْمِنُونَ بِمَٓا اُنْزِلَ اِلَيْكَ وَمَٓا اُنْزِلَ مِنْ قَبْلِكَۚ وَبِالْاٰخِرَةِ هُمْ يُوقِنُونَؕ﴿٤﴾ اُو𐻾لٰٓئِكَ عَلٰى هُدًى مِنْ رَبِّهِمْ وَاُو𐻾لٰٓئِكَ هُمُ الْمُفْلِحُونَ﴿٥﴾", "keep": 1}
-```
-
-**11. Тасбихат Имама Агзама**
-
-```json
-{"ar": ["سُبْحَانَ الْأَبَدِيِّ الْأَبَدِ، سُبْحَانَ الْوَاحِدِ الْأَحَدِ، سُبْحَانَ الْفَرْدِ الصَّمَدِ، سُبْحَانَ رَافِعِ السَّمَاءِ بِغَيْرِ عَمَدٍ، سُبْحَانَ مَنْ بَسَطَ الْأَرْضَ عَلٰى مَاءٍ جَمَدٍ، سُبْحَانَ مَنْ خَلَقَ الْخَلْقَ فَأَحْصَاهُمْ عَدَدًا، سُبْحَانَ مَنْ قَسَمَ الرِّزْقَ وَلَمْ يَنْسَ بِفَضْلِهِ أَحَدًا، سُبْحَانَ الَّذِي لَمْ يَتَّخِذْ صَاحِبَةً وَلَا وَلَدًا، سُبْحَانَ الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْۙ وَلَمْ يَكُنْ لَهُ كُفُوًا اَحَدٌ", "سُبْحَانَ مَنْ يَرَانِي وَيَعْرِفُ مَكَانِي وَيَسْمَعُ كَلَامِي وَيَرْزُقُنِي وَلَا يَنْسَانِي، سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَۚ وَسَلَامٌ عَلَى الْمُرْسَل۪ينَۚ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ"], "ok": "Subhanel-ebediýýil-ebed, subhanel-wahidil-ehad, subhanel-ferdis-samed, subhane rafiis-semai bi-gaýri amed, subhane men besetal-arda ala main jemed, subhane men halakal-halka fe-ahsahum adeda, subhane men kasemer-rizka we lem ýense bi-fadlihi ehada, subhanellezi lem ýettehyz sahybeten we la weleda, subhanellezi lem ýelid we lem ýuled we lem ýekun lehu kufuwen ehad. Subhane men ýerani we ýa'rifu mekani we ýesmeu kelami we ýerzukuni we la ýensani. Subhane Rabbike Rabbil-izzeti amma ýasifun, we selamun alel-murselin, wel-hamdu lillahi Rabbil-alemin.", "mn": "Ebedi bolan Allah päkdir. Ýeke-täk Wahid we Ehad Allah päkdir. Hiç zada mätäç bolmadyk Ferd we Samed Allah päkdir. Asmany sütünsiz göteren Allah päkdir. Ýeri doňan suwuň üstünde ýazan Allah päkdir. Ýaradylyşy ýaradyp, olaryň sanyny bir-birden hasaplan Allah päkdir. Rysgy paýlap, Öz merhemetinden hiç kimi unutmadyk Allah päkdir. Ne aýal, ne-de çaga tutunmadyk Allah päkdir. Dogurmadyk, dogulmadyk we hiç kim Oňa deň bolmadyk Allah päkdir. Meni görýän, ýerimi bilýän, sözümi eşidýän, maňa rysk berýän we meni unutmaýan Allah päkdir. Izzetiň Rabby bolan Rabbyň olaryň wasp edýän zatlaryndan päkdir. Resullara salam bolsun! Hamd älemleriň Rabby Allaha mahsusdyr."}
-```
