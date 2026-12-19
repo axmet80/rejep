@@ -1,5 +1,12 @@
 {
  "_bellik": "Diňe ulanyjy tarapyndan tassyklanan maglumat. Sahypa we bot şu faýly ulanýar.",
+ "aylar": {
+  "_bellik": "Hijri aýyň 1-nji güni (gündizi), Aşgabat. Çeşme: Diyanet Türkiye ýa-da ulanyjy. Aşakdaky maglumatlardaky seneler 1448-nji ýyla görä ýazylan; sahypa olary şu tablisa boýunça her ýyl şol hijri güne geçirýär. dow:1 — hepdäniň güni bilen baglanyşykly (meselem, Rejebiň ilkinji annasy).",
+  "1448-07": "2026-12-10",
+  "1448-08": "2027-01-09",
+  "1448-09": "2027-02-08",
+  "1449-07": "2027-11-29"
+ },
  "months": {
   "1448-07": {
    "name": "Rejep",
@@ -737,6 +744,7 @@
   },
   {
    "key": "1448-07-02",
+   "dow": 1,
    "hy": 1448,
    "hm": 7,
    "hd": 2,
@@ -1007,6 +1015,7 @@
   },
   {
    "key": "1448-07-03",
+   "dow": 1,
    "eve": "2026-12-11",
    "hy": 1448,
    "hm": 7,
@@ -2464,6 +2473,7 @@
   },
   {
    "id": "sisenbe-zel-jelal",
+   "dow": 1,
    "date": "2026-12-14",
    "till": "2026-12-15T06:25",
    "ad": "Sişenbe gijesiniň zikri",
@@ -2511,6 +2521,7 @@
   },
   {
    "id": "haram-ay-3-gun-oraza",
+   "dow": 1,
    "date": "2026-12-17",
    "ad": "Penşenbe, Anna we Şenbe orazasy",
    "tx": [
