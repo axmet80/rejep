@@ -25,7 +25,14 @@ body{font-family:-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;-webkit-u
 .R{position:absolute;left:calc(39% + 16vmin);right:8vmin;top:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);gap:3vmin;align-content:center}
 .p{border-radius:3vmin;background:#ffffff17;border:.25vmin solid #ffffff22;text-align:center;padding:3.2vmin 0 3.4vmin}
 .p span{display:block;color:#d6d2ec;font-size:4.8vmin}.p b{display:block;font-size:8.6vmin;margin-top:.6vmin;font-variant-numeric:tabular-nums}
+.p.a{grid-column:1/-1;display:flex;justify-content:center;align-items:baseline;gap:4vmin;padding:2vmin 0}.p.a b{margin-top:0;font-size:7vmin}
 .p.on{background:#f7c46c;border-color:#f7c46c}.p.on span,.p.on b{color:#1e2150}
+/* aý: ýagtylygy ýuwaş «dem alýar», gije has ýagty; ýyldyzlar ýylpyldaýar */
+#mg{opacity:.5;animation:dem 4s ease-in-out infinite}.k.gije #mg{opacity:.8;animation-name:demg}
+@keyframes dem{0%,100%{opacity:.3}50%{opacity:.6}}@keyframes demg{0%,100%{opacity:.55}50%{opacity:1}}
+.st{animation:yyl 3.2s ease-in-out infinite}.st:nth-child(3n){animation-delay:-1.1s;animation-duration:4.1s}.st:nth-child(3n+1){animation-delay:-2.3s;animation-duration:2.7s}
+@keyframes yyl{0%,100%{opacity:.5}50%{opacity:.12}}
+@media (prefers-reduced-motion:reduce){#mg,.st{animation:none}}
 .msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5vmin;color:#d6d2ec}
 /* kiçi penjire (Teyes-iň penjiresi): ýokarda sene we galan wagt, aşakda 6 plaka */
 @media (max-aspect-ratio:3/2){
@@ -33,37 +40,49 @@ body{font-family:-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;-webkit-u
 .ln{display:none}
 .L{left:6vmin;right:6vmin;top:6vmin;bottom:auto;width:auto;display:block}
 .hij,.civ{margin-left:14vmin}.hij{font-size:6.6vmin}.civ{font-size:4vmin;margin-top:0}
-.to{font-size:6.4vmin;margin-top:3vmin}.row{display:flex;align-items:baseline;gap:3vmin}.cd{font-size:15vmin}.gd{font-size:5vmin;margin-top:0}
+.to{font-size:6.4vmin;margin-top:3vmin}.row{display:flex;align-items:baseline;gap:3vmin}.cd{font-size:13vmin}.gd{font-size:5vmin;margin-top:0}
 .R{left:6vmin;right:6vmin;top:auto;bottom:6vmin;gap:2vmin}
-.p{border-radius:2.4vmin;padding:1.6vmin 0 1.8vmin}.p span{font-size:4.2vmin}.p b{font-size:7.4vmin;margin-top:.2vmin}
+.p{border-radius:2.4vmin;padding:.8vmin 0 1vmin}.p span{font-size:4vmin}.p b{font-size:6.6vmin;margin-top:0}.p.a{padding:.6vmin 0}.p.a b{font-size:5.4vmin}
 }
 </style></head><body>
 <div class="k" id="k">
-<svg class="moon" viewBox="0 0 100 100"><defs><mask id="cut"><rect width="100" height="100" fill="#fff"/><circle cx="62.6" cy="39.15" r="24.3" fill="#000"/></mask><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs><g filter="url(#gl)" opacity=".7"><circle cx="50" cy="50" r="30" fill="#ffd68c" mask="url(#cut)"/></g><circle cx="50" cy="50" r="30" fill="#fbe7c2" mask="url(#cut)"/></svg><div class="ln"></div>
+<svg class="moon" viewBox="0 0 100 100"><defs><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter></defs><g id="mg" filter="url(#gl)"><path id="mgl" fill="#ffd68c" transform="translate(50 50) scale(1.35) translate(-50 -50)"/></g><circle cx="50" cy="50" r="30" fill="#fbe7c2" opacity=".1"/><path id="ml" fill="#fbe7c2"/></svg><div class="ln"></div>
 <div class="st" style="left:30%;top:9%"></div><div class="st" style="left:52%;top:7%"></div><div class="st" style="left:73%;top:10%"></div><div class="st" style="left:90%;top:8%"></div><div class="st" style="left:93%;top:90%"></div><div class="st" style="left:63%;top:92%"></div><div class="st" style="left:36%;top:90%"></div><div class="st" style="left:18%;top:88%"></div><div class="st" style="left:22%;top:16%"></div>
 <div class="L"><div class="hij ser" id="hij"></div><div class="civ" id="civ"></div><div class="to ser" id="to"></div><div class="row"><div class="cd" id="cd"></div><div class="gd">galdy</div></div></div>
 <div class="R" id="R"></div>
 </div>
 <script>
 // Aşgabat wagty (UTC+5) bilen işleýär; internet ýok bolsa ýatdaky days.json ulanylýar
+const two=n=>String(n).padStart(2,"0");
 const DAY=864e5,ZONE=5*36e5,FIRST=Date.UTC(2026,11,10)/DAY,REJEP_DAYS=30;
-const NAMES=["Ertir","Gün","Öýle","Ikindi","Agşam","Ýassy"],TO=["Ertire","Gün dogmagyna","Öýlä","Ikindä","Agşama","Ýassa"];
+// 0 — Agyz beklemek = Ertir − 40 min (metjit tablisalary)
+const AGYZ=40,NAMES=["Agyz beklemek","Ertir","Gün","Öýle","Ikindi","Agşam","Ýassy"],TO=["Agyz beklemege","Ertire","Gün dogmagyna","Öýlä","Ikindä","Agşama","Ýassa"];
 const WEEK=["Ýekşenbe","Duşenbe","Sişenbe","Çarşenbe","Penşenbe","Anna","Şenbe"],MON=["ýanwar","fewral","mart","aprel","maý","iýun","iýul","awgust","sentýabr","oktýabr","noýabr","dekabr"];
 let T=null;const $=id=>document.getElementById(id);
-const key=day=>new Date(day*DAY).toISOString().slice(0,10),row=day=>T&&T[key(day)]||null;
+const key=day=>new Date(day*DAY).toISOString().slice(0,10);
+const minus=(hm,m)=>{const p=hm.split(":"),t=p[0]*60+ +p[1]-m;return two(Math.floor(t/60))+":"+two(t%60)};
+const row=day=>{const r=T&&T[key(day)];return r?[minus(r[0],AGYZ)].concat(r):null};
 const at=(day,hm)=>{const p=hm.split(":");return day*DAY+(p[0]*60+ +p[1])*6e4-ZONE};
-const two=n=>String(n).padStart(2,"0");
-$("R").innerHTML=NAMES.map((n,i)=>'<div class="p" id="p'+i+'"><span>'+n+'</span><b id="b'+i+'">–</b></div>').join("");
+$("R").innerHTML=NAMES.map((n,i)=>'<div class="p'+(i?'':' a')+'" id="p'+i+'"><span>'+n+'</span><b id="b'+i+'">–</b></div>').join("");
+// Aýyň şekili: asmandaky ýaly (0 — täze aý, .5 — doly aý). Esas: 6.01.2000 18:14 UTC täze aý.
+const MOON0=Date.UTC(2000,0,6,18,14)/DAY,phase=t=>(((t/DAY-MOON0)/29.530588853)%1+1)%1;
+function moonD(p){const R=30,c=50,w=p<.5,k=Math.cos(2*Math.PI*(w?p:p-.5)),rx=Math.abs(k)*R;
+  if((w&&k>.999)||(!w&&k<-.999))return"";
+  return"M"+c+" "+(c-R)+"A"+R+" "+R+" 0 0 "+(w?1:0)+" "+c+" "+(c+R)+"A"+rx+" "+R+" 0 0 "+(w?(k>0?0:1):(k>0?0:1))+" "+c+" "+(c-R)+"Z"}
+let lastP=-1;
+function moon(now,night){const p=Math.round(phase(now)*200)/200;if(p!==lastP){lastP=p;const d=moonD(p);$("ml").setAttribute("d",d);$("mgl").setAttribute("d",d)}$("k").classList.toggle("gije",night)}
 function tick(){
   const now=Date.now(),today=Math.floor((now+ZONE)/DAY),r=row(today),d=new Date(today*DAY);
   $("civ").textContent=WEEK[d.getUTCDay()]+", "+d.getUTCDate()+" "+MON[d.getUTCMonth()];
-  if(!r){$("hij").textContent="";$("to").textContent="";$("cd").textContent="–";NAMES.forEach((_,i)=>{$("b"+i).textContent="–";$("p"+i).className="p"});return}
-  const after=r.filter(hm=>at(today,hm)<=now).length;
-  let nx=after<6?{i:after,day:today}:(row(today+1)?{i:0,day:today+1}:null);
+  moon(now,false);
+  if(!r){$("hij").textContent="";$("to").textContent="";$("cd").textContent="–";NAMES.forEach((_,i)=>{$("b"+i).textContent="–";$("p"+i).className="p"+(i?"":" a")});return}
+  const after=r.slice(1).filter(hm=>at(today,hm)<=now).length; // geçen namazlar (Ertir…Ýassy)
+  let nx=at(today,r[0])>now?{i:0,day:today}:after<6?{i:after+1,day:today}:(row(today+1)?{i:0,day:today+1}:null);
   const n=today-FIRST+1+(after>=5?1:0);
+  moon(now,after>=5||after===0);
   $("hij").textContent=n>=1&&n<=REJEP_DAYS?n+" Rejep 1448":"";
-  const cur=after===0?5:after===2?-1:after-1;
-  r.forEach((hm,i)=>{$("b"+i).textContent=hm;$("p"+i).className="p"+(i===cur?" on":"")});
+  const cur=after===0?6:after===2?-1:after;
+  r.forEach((hm,i)=>{$("b"+i).textContent=hm;$("p"+i).className="p"+(i?"":" a")+(i===cur?" on":"")});
   if(nx){const s=Math.max(0,Math.floor((at(nx.day,row(nx.day)[nx.i])-now)/1e3));$("to").textContent=TO[nx.i];
     $("cd").textContent=Math.floor(s/3600)+":"+two(Math.floor(s/60)%60)+":"+two(s%60)}else{$("to").textContent="";$("cd").textContent="–"}
 }
