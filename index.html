@@ -181,7 +181,7 @@ body:not(.okm) .ok.ok1{display:block}
 .tsd{display:flex;justify-content:center;gap:6px;margin:2px 0 4px}.tsd i{width:9px;height:9px;border-radius:9px;border:1px solid var(--gold)}.tsd i.on{background:var(--gold)}
 #tsb .ar>span{display:block;text-align:center;margin-bottom:6px}
 #tsb .ar{text-align:center}
-#tsb .eb{text-align:center;direction:rtl;font-family:"Shaikh Hamdullah Mushaf","Scheherazade New",serif;font-size:calc(13.5px*var(--z,1));white-space:nowrap;color:var(--gold);opacity:.85;margin:0 0 2px;line-height:1.8}   /* Kurandan öň: Euzu-Besmele, kiçi harplar */
+#tsb .eb{text-align:center;direction:rtl;font-family:"Shaikh Hamdullah Mushaf","Scheherazade New",serif;font-size:calc(13.5px*var(--z,1));white-space:normal;color:var(--gold);opacity:.85;margin:0 0 2px;line-height:1.8}   /* Kurandan öň: Euzu-Besmele, kiçi harplar */
 .tsimg{display:block;width:100%;height:auto;border-radius:10px;margin:4px 0 8px}
 body.okm #tsb .ar.keep{display:block}
 #tsb{position:relative}.mdc{position:absolute;margin:0!important;color:#ff5a4e!important;pointer-events:none}
@@ -692,7 +692,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=47;
+const VER=49;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
@@ -724,7 +724,8 @@ function deco(){const g=document.getElementById('dg');if(g)g.classList.toggle('d
  cells.forEach(el=>{const nm=el.querySelector('span').textContent;if(P.includes(nm)){el.classList.add('tp');el.classList.toggle('dn',!!d[nm])}});
  if(!document.querySelector('.thint')){const p=document.createElement('p');p.className='thint';p.textContent='Namazdan soňky zikirler üçin namazyň wagtyna basyň';document.querySelector('#times .times').after(p)}}
 window.tesDeco=deco;window.tesOpen=nm=>open(nm);
-function madd(){const b=$('tsb');b.querySelectorAll('.mdc').forEach(x=>x.remove());const a=b.querySelector('.ar.keep');if(!a)return;
+function madd(){const b=$('tsb');b.querySelectorAll('.mdc').forEach(x=>x.remove());b.querySelectorAll('.ar.keep').forEach(madd1)}
+function madd1(a){const b=$('tsb');
  const ar=a.getBoundingClientRect(),fs=parseFloat(getComputedStyle(a).fontSize),R=[];
  const tw=document.createTreeWalker(a,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode()){const s=n.data;for(let i=1;i<s.length;i++)if(s[i]==='\u0653'){
   const r=document.createRange();r.setStart(n,i-1);r.setEnd(n,i);const q=r.getBoundingClientRect();if(!q.width)continue;
@@ -744,11 +745,14 @@ function draw(top){
  if(!S.length){$('tsh').innerHTML='';$('tsb').innerHTML='<p class="tsno">Bu namaz üçin zikirler entek goşulmady.</p>';$('tsf').innerHTML='';return}
  const s=S[i],v=c[i]||0,last=i===S.length-1;
  $('tsh').innerHTML=S.length>1?'<div class="tsd">'+S.map((_,j)=>'<i class="'+(j<=i?'on':'')+'"></i>').join('')+'</div><p class="tsn">'+(i+1)+' / '+S.length+'</p>':'';
- $('tsb').innerHTML=(s.img?'<img class="tsimg" src="'+esc(s.img)+'" alt="'+esc(s.alt||'')+'">':'')+(s.ar&&s.eb?'<p class="eb" lang="ar">'+(/^بِسْمِ/.test([].concat(s.ar)[0])?'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ ۞':'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ ۞ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ ۞')+'</p>':'')+(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'')+(s.src?'<p class="src">'+esc(s.src)+'</p>':'');
+ const one=s=>(s.ar&&s.eb?'<p class="eb" lang="ar">'+(typeof s.eb==='string'?esc(s.eb):/^بِسْمِ/.test([].concat(s.ar)[0])?'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ ۞':'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ ۞ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ ۞')+'</p>':'')+(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'')+(s.src?'<p class="src">'+esc(s.src)+'</p>':'');   // bir tekst: Euzu-Besmele, arapça, okalyşy, manysy, çeşme
+ $('tsb').innerHTML=(s.img?'<img class="tsimg" src="'+esc(s.img)+'" alt="'+esc(s.alt||'')+'">':'')+(s.parts?s.parts.map(one).join('<p class="forn">۞</p>'):one(s));
  if(top)$('tsb').scrollTop=0;requestAnimationFrame(refit);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(refit));
  $('tsf').innerHTML=(s.n?'<button class="cnt'+(v>=s.n?' full':'')+'" id="tsc">'+v+' <small>/ '+s.n+'</small></button>':'')+
  '<div class="row">'+(S.length>1?'<button class="b" id="tsp"'+(i?'':' disabled')+'>‹ Öňki</button>':'')+(last?'<button class="b" id="tsok" style="background:var(--gold);color:var(--goldink)">'+(s.btn?esc(s.btn):'✓ Okaldy')+'</button>':'<button class="b" id="tsn">Indiki ›</button>')+'</div>'}
-function open(nm){cur=nm;S=TES()[nm]||[];i=0;c=[];$('tst').textContent=P.includes(nm)?nm+' namazyndan soň':nm;draw(true);const t=$('ts');t.hidden=false;document.body.classList.add('fso');requestAnimationFrame(()=>{t.classList.add('show');refit()})}
+// bile:1 — öňki kartoçka bilen bir kartoçkada görkezilýär
+const grp=L=>{const o=[];L.forEach(x=>{const p=o[o.length-1];if(x.bile&&p){if(!p.parts)o[o.length-1]={parts:[p]};o[o.length-1].parts.push(x)}else o.push(x)});return o};
+function open(nm){cur=nm;S=grp(TES()[nm]||[]);i=0;c=[];$('tst').textContent=P.includes(nm)?nm+' namazyndan soň':nm;draw(true);const t=$('ts');t.hidden=false;document.body.classList.add('fso');requestAnimationFrame(()=>{t.classList.add('show');refit()})}
 function close(){const t=$('ts');t.classList.remove('show');setTimeout(()=>{t.hidden=true;document.body.classList.remove('fso')},300)}
 document.addEventListener('click',e=>{
  const cell=e.target.closest('#times .times>div.tp');if(cell){open(cell.querySelector('span').textContent);return}
