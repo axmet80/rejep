@@ -29,7 +29,7 @@
     {
      "from": 21,
      "to": 30,
-     "ar": "سُبْحَانَ اللّٰهِ الرَّؤُوفِ الْغَفُورِ الرَّح۪يمِ",
+     "ar": "سُبْحَانَ اللّٰهِ الرَّؤُوفِ الْغَفُورِ الرَّحٖيمِ",
      "ok": "Subhanallahir-Raufil-Gafurir-Rahim",
      "mn": "Mähirli, bagyşlaýjy we rehimli Allahy tesbih ederin."
     }
@@ -38,7 +38,7 @@
     {
      "hd": 10,
      "t": "Rejebiň onunjy gününde gaýta-gaýta okalýan haýyrly takdyr üçin fazyletli doga",
-     "ar": "اَللّٰهُمَّ إِنْ كَتَبْتَن۪ي شَقِيًّا فَاكْتُبْ سَع۪يدًا، وَامْحُ اسْم۪ي عَنْ د۪يوَانِ الْأَشْقِيَاءِ وَسَمِّن۪ي تَقِيًّا وَارْزُقْن۪ي اٰيَةَ الْأَنْبِيَاءِ وَانْصُرْن۪ي عَلٰى جَم۪يعِ الْأَعْدَاءِ وَاحْشُرْن۪ي يَوْمَ الْقِيَامَةِ ف۪ي زُمْرَةِ الْأَنْبِيَاءِ عَلَيْهِمُ السَّلَامُ، وَأَعِذْن۪ي مِنْ دَرْكِ الْأَشْقِيَاءِ، إِنَّكَ سَم۪يعُ الدُّعَاءِ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِم۪ينَ! اٰم۪ينَ!",
+     "ar": "اَللّٰهُمَّ إِنْ كَتَبْتَنٖي شَقِيًّا فَاكْتُبْ سَعٖيدًا، وَامْحُ اسْمٖي عَنْ دٖيوَانِ الْأَشْقِيَاءِ وَسَمِّنٖي تَقِيًّا وَارْزُقْنٖي اٰيَةَ الْأَنْبِيَاءِ وَانْصُرْنٖي عَلٰى جَمٖيعِ الْأَعْدَاءِ وَاحْشُرْنٖي يَوْمَ الْقِيَامَةِ فٖي زُمْرَةِ الْأَنْبِيَاءِ عَلَيْهِمُ السَّلَامُ، وَأَعِذْنٖي مِنْ دَرْكِ الْأَشْقِيَاءِ، إِنَّكَ سَمٖيعُ الدُّعَاءِ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمٖينَ! اٰمٖينَ!",
      "ok": "Allahumme in ketebteni şakyýýen fektubni seýiden, wemhu ismi an diwanil-eşkyýa, we semmini tekyýýen, werzukni ýatel-enbiýa, wensurni ala jemiil-adaa, wehşurni ýewmel-kyýameti fi zumretil-enbiýai aleýhimus-selam, we eyzni min derkil-eşkyýa, inneke semiud-duaa, bi-rahmetike ýa erhamer-rahimin. Amin!",
      "mn": "Eý Allahym! Eger meni betbagt ýazan bolsaň, bagtly ýaz. Adymy betbagtlaryň depderinden poz we meni takwaly diýip ýaz. Maňa Enbiýa süresiniň (101-nji) aýatyny nesip et, ähli duşmanlaryma garşy maňa kömek et, kyýamat güni meni pygamberleriň (aleýhimus-selam) toparynda direlt we betbagtlaryň derejesine düşmekden gora. Hakykatdan-da, dogalary eşidýän Sensiň. Eý rehimlileriň iň rehimlisi, rahmatyň bilen (kabul et). Amin!",
      "src": "Cübbeli Ahmet Hoca, 9.12.2026"
@@ -69,7 +69,7 @@
       "head": "Soňra 1 gezek",
       "lab": "Okadym",
       "ar": [
-       "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظ۪يمِ."
+       "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ."
       ],
       "ok": "Subhanallahi wel-hamdu lillahi we la ilahe illallahu wallahu ekber, we la hawle we la kuwwete illa billahil-aliýýil-azym.",
       "mn": "Allah ähli kemçiliklerden päkdir, hamd Allaha mahsusdyr, Allahdan başga ilah ýokdur, Allah iň beýikdir. Güýç-kuwwat diňe Beýik we Uly Allahdandyr."
@@ -90,7 +90,7 @@
       "head": "Soňra 3 gezek",
       "lab": "",
       "ar": [
-       "اللَّهُمَّ اغْفِرْ لِلْمُؤْمِن۪ينَ وَالْمُؤْمِنَاتِ."
+       "اللَّهُمَّ اغْفِرْ لِلْمُؤْمِنٖينَ وَالْمُؤْمِنَاتِ."
       ],
       "ok": "Allahummagfir lil-muminine wel-muminat.",
       "mn": "Eý Allah! Erkek we aýal möminleri bagyşla."
@@ -276,7 +276,7 @@
        {
         "t": "x",
         "head": "Salam berenden soň elleri açyp okalýar:",
-        "ar": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْي۪ي وَيُم۪يتُ وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ كُلُّهُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ وَإِلَيْهِ الْمَص۪يرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظ۪يمِ، اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَآلِهِ!",
+        "ar": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرٖيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيٖي وَيُمٖيتُ وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ كُلُّهُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدٖيرٌ وَإِلَيْهِ الْمَصٖيرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ، اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَآلِهِ!",
         "ok": "La ilahe illallahu wahdehu la şerike leh, lehul-mulku we lehul-hamd, ýuhýi we ýumitu we huwe haýýun la ýemut, bi-ýedihil-haýru kulluh, we huwe ala kulli şeý'in kadir, we ileýhil-masyr, we la hawle we la kuwwete illa billahil-aliýýil-azym. Allahumme salli ala Muhammedin we ala ali Muhammedinin-nebiýýil-ummiýýi we alih.",
         "mn": "Allahdan başga hudaý ýokdur, Ol ýeke-täkdir, Onuň şerigi ýokdur. Mülk hem Onuňkydyr, hamd hem Oňa mahsusdyr. Direldýän we öldürýän Oldur, Özi bolsa ölmeýän diridir. Ähli haýyr Onuň elindedir we Ol her zada güýji ýetýändir. Gaýdyş hem diňe Oňadyr. Beýik we Uly Allahdan başga hiç güýç-kuwwat ýokdur. Allahym! Ümmi Pygamber Muhammede we onuň maşgalasyna salawat eýle!",
         "post": "Soňra elleri ýüze sürüp, Allahdan isleýän zadyňy dile.",
@@ -343,7 +343,7 @@
      "t": "Rejep aýyna giriş dogasy",
      "pill": "3 gezek",
      "ar": [
-      "اَللّٰهُمَّ بَارِكْ لَنَا ف۪ي رَجَبَ وَشَعْبَانَ",
+      "اَللّٰهُمَّ بَارِكْ لَنَا فٖي رَجَبَ وَشَعْبَانَ",
       "وَبَلِّغْنَا رَمَضَانَ"
      ],
      "ok": "Allahumme bärik lenä fi Rejebe we Şagbane, we belligna Ramazan.",
@@ -362,21 +362,21 @@
      "pill": "1 gezek",
      "note": "Agşam namazynyň tesbihatyndan soň.",
      "ar": [
-      "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَاٰلِهِ مَصَاب۪يحِ الْحِكْمَةِ",
+      "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَاٰلِهِ مَصَابٖيحِ الْحِكْمَةِ",
       "وَمَوَالِي النِّعْمَةِ وَمَعَادِنِ الْعِصْمَةِ",
-      "وَاعْصِمْن۪ي بِهِمْ مِنْ كُلِّ سُوءٍ",
-      "وَلَا تَأْخُذْن۪ي عَلٰى غِرَّةٍ وَلَا عَلٰى غَفْلَةٍ",
-      "وَلَا تَجْعَلْ عَوَاقِبَ أَمْر۪ي حَسْرَةً وَنَدَامَةً وَارْضَ عَنّ۪ي",
-      "فَإِنَّ مَغْفِرَتَكَ لِلظَّالِم۪ينَ وَأَنَا مِنَ الظَّالِم۪ينَ",
-      "اَللّٰهُمَّ اغْفِرْ ل۪ي مَا لَا يَضُرُّكَ وَأَعْطِن۪ي مَا لَا يَنْفَعُكَ",
-      "فَإِنَّكَ الْوَاسِعَةُ رَحْمَتُهُ الْبَد۪يعَةُ حِكْمَتُهُ",
+      "وَاعْصِمْنٖي بِهِمْ مِنْ كُلِّ سُوءٍ",
+      "وَلَا تَأْخُذْنٖي عَلٰى غِرَّةٍ وَلَا عَلٰى غَفْلَةٍ",
+      "وَلَا تَجْعَلْ عَوَاقِبَ أَمْرٖي حَسْرَةً وَنَدَامَةً وَارْضَ عَنّٖي",
+      "فَإِنَّ مَغْفِرَتَكَ لِلظَّالِمٖينَ وَأَنَا مِنَ الظَّالِمٖينَ",
+      "اَللّٰهُمَّ اغْفِرْ لٖي مَا لَا يَضُرُّكَ وَأَعْطِنٖي مَا لَا يَنْفَعُكَ",
+      "فَإِنَّكَ الْوَاسِعَةُ رَحْمَتُهُ الْبَدٖيعَةُ حِكْمَتُهُ",
       "فَأَعْطِنِي السَّعَةَ وَالدَّعَةَ وَالْأَمْنَ وَالصِّحَّةَ",
       "وَالشُّكْرَ وَالْمُعَافَاةَ وَالتَّقْوٰى وَالصَّبْرَ",
       "وَالصِّدْقَ عَلَيْكَ وَعَلٰى أَوْلِيَائِكَ",
       "وَأَعْطِنِي الْيُسْرَ مَعَ الْعُسْرِ",
-      "وَاعْمُمْ بِذٰلِكَ أَهْل۪ي وَوَلَد۪ي وَإِخْوَان۪ي ف۪يكَ",
-      "وَمَنْ وَلَدَن۪ي مِنَ الْمُسْلِم۪ينَ وَالْمُسْلِمَاتِ",
-      "وَالْمُؤْمِن۪ينَ وَالْمُؤْمِنَاتِ ۞ اٰم۪ينَ"
+      "وَاعْمُمْ بِذٰلِكَ أَهْلٖي وَوَلَدٖي وَإِخْوَانٖي فٖيكَ",
+      "وَمَنْ وَلَدَنٖي مِنَ الْمُسْلِمٖينَ وَالْمُسْلِمَاتِ",
+      "وَالْمُؤْمِنٖينَ وَالْمُؤْمِنَاتِ ۞ اٰمٖينَ"
      ],
      "ok": "Allahumme salli ala seýýidina Muhammedin we älihi mesabihil-hikmeti we mewalin-nygmeti we megadinil-ismeti, wagsimni bihim min kulli suin, we la tehuzni ala girretin we la ala gafletin, we la tejgal awakibe emri hasraten we nedameten werda anni. Fe inne magfirateke liz-zalimine we ene minez-zalimin. Allahummagfir li ma la ýadurruke we agtini ma la ýenfeguke, fe innekel-wasigatu rahmetuhul-bedigatu hikmetuhu, fe agtinis-segate wed-degate wel-emne wes-syhhate weş-şukra wel-mugafate wet-takwa wes-sabra wes-sydka aleýke we ala ewliýaike, we agtinil-ýusra megal-usri, wagmum bi zälike ehli we weledi we ihwani fike we men weledeni minel-muslimine wel-muslimati wel-muminine wel-muminat. Amin.",
      "mn": "Eý Allah! Hikmet çyralary, nygmat eýeleri we günäden goraglylyk käni bolan Seýidimiz Muhammede we onuň maşgalasyna salawat aýt. Olaryň hormatyna meni her hili ýamanlykdan gora. Meni gapyllykda tutma, işlerimiň soňuny ökünç etme, menden razy bol. Seniň bagyşlamagyň zulum edenler üçindir, men hem olardandyryn. Eý Allah! Saňa zyýan bermeýän zady (günälerimi) bagyşla, Saňa peýda bermeýän zady (sogaby) maňa ber. Sen rahmeti giň, hikmeti täsin Allahsyň. Maňa giňlik, rahatlyk, howpsuzlyk, saglyk, şükür, afyýet, takwa, sabyr, Saňa we dostlaryňa dogruçyllyk ber. Kynçylyk bilen bile aňsatlyk ber. Muny maşgalama, çagalaryma, Seniň ýoluňdaky doganlaryma, meni dogranlara we ähli musulman we mömin erkeklere we aýallara ýetir. Amin!",
@@ -423,17 +423,17 @@
      "pill": "1 gezek",
      "note": "20 rekagatdan soň. Öňünden we soňundan salawat aýdylýar.",
      "ar": [
-      "إِلٰه۪ي تَعَرَّضَ لَكَ ف۪ي هٰذِهِ اللَّيْلَةِ الْمُتَعَرِّضُونَ",
+      "إِلٰهٖي تَعَرَّضَ لَكَ فٖي هٰذِهِ اللَّيْلَةِ الْمُتَعَرِّضُونَ",
       "وَقَصَدَكَ الْقَاصِدُونَ",
       "وَأَمَّلَ فَضْلَكَ وَمَعْرُوفَكَ الطَّالِبُونَ",
-      "وَلَكَ ف۪ي هٰذِهِ اللَّيْلَةِ نَفَحَاتٌ وَجَوَائِزُ وَعَطَايَا وَمَوَاهِبُ",
+      "وَلَكَ فٖي هٰذِهِ اللَّيْلَةِ نَفَحَاتٌ وَجَوَائِزُ وَعَطَايَا وَمَوَاهِبُ",
       "تَمُنُّ بِهَا عَلٰى مَنْ تَشَاءُ مِنْ عِبَادِكَ",
       "وَتَمْنَعُهَا مِمَّنْ لَمْ تَسْبِقْ لَهُ الْعِنَايَةُ مِنْكَ",
-      "وَهَا أَنَا عَبْدُكَ الْفَق۪يرُ إِلَيْكَ الْمُؤَمِّلُ فَضْلَكَ وَمَعْرُوفَكَ",
-      "فَإِنْ كُنْتَ يَا مَوْلَايَ تَفَضَّلْتَ ف۪ي هٰذِهِ اللَّيْلَةِ عَلٰى أَحَدٍ مِنْ خَلْقِكَ",
+      "وَهَا أَنَا عَبْدُكَ الْفَقٖيرُ إِلَيْكَ الْمُؤَمِّلُ فَضْلَكَ وَمَعْرُوفَكَ",
+      "فَإِنْ كُنْتَ يَا مَوْلَايَ تَفَضَّلْتَ فٖي هٰذِهِ اللَّيْلَةِ عَلٰى أَحَدٍ مِنْ خَلْقِكَ",
       "وَجُدْتَ عَلَيْهِ بِعَائِدَةٍ مِنْ عَطْفِكَ",
       "فَصَلِّ عَلٰى مُحَمَّدٍ وَاٰلِهِ",
-      "وَجُدْ عَلَيَّ بِطَوْلِكَ وَمَعْرُوفِكَ يَا رَبَّ الْعَالَم۪ينَ ۞ اٰم۪ينَ"
+      "وَجُدْ عَلَيَّ بِطَوْلِكَ وَمَعْرُوفِكَ يَا رَبَّ الْعَالَمٖينَ ۞ اٰمٖينَ"
      ],
      "ok": "Ilähi, tearrada leke fi häzihil-leýletil-mutearridun, we kasadekel-kasidun, we emmele fadleke we magrufeket-talibun. We leke fi häzihil-leýleti nefehatun we jewaizu we ataýa we mewahibu, temunnu biha ala men teşaü min ibadike, we temnaguha mimmen lem tesbik lehul-inaýetu minke. We hä ene abdukel-fakiru ileýke, el-muemmilu fadleke we magrufeke. Fe in kunte ýä mewlaýe tefaddalte fi häzihil-leýleti ala ehadin min halkike, we judte aleýhi bi aidetin min atfike, fe salli ala Muhammedin we älihi, we jud aleýýe bi tawlike we magrufike, ýä Rabbel-älemin. Amin.",
      "mn": "Eý Ilähim! Bu gije Saňa ýüzlenýänler ýüzlendi, Seni gözleýänler gözledi, Seniň merhemetiňe we ýagşylygyňa umyt baglaýanlar umyt bagladylar. Bu gijede Seniň rehmet şemallaryň, sowgatlaryň, bagyşlaryň we peşgeşleriň bar: olary bendeleriňden isleýäniňe berýärsiň, Seniň iltifatyň ýetmedik kişilerden bolsa saklaýarsyň. Ine, men Saňa mätäç, merhemetiňe we ýagşylygyňa umyt baglan guluň. Eý Mewlam! Eger bu gije ýaradanlaryňdan birine merhemet etjek bolsaň we rehmetiň bilen sahylyk etjek bolsaň, Muhammede we onuň maşgalasyna salawat aýt we baýlygyň we ýagşylygyň bilen maňa-da sahylyk et, eý älemleriň Rebbi! Amin!",
@@ -639,10 +639,10 @@
        "lab": "Dogany okadym",
        "head": "Soňky salamdan soň eller galdyrylyp okalýar, soňra eller ýüze sylynýar:",
        "ar": [
-        "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ",
+        "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرٖيكَ لَهُ",
         "لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ",
         "وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ",
-        "وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ",
+        "وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدٖيرٌ",
         "اَللّٰهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ",
         "وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
         "وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ"
@@ -805,8 +805,8 @@
        "n": 100,
        "head": "Oraza tutup bilmeseň: oraza niýetine 100 gezek şu dogany oka (es-Safûrî, Nüzhetü'l-mecâlis, 1/139)",
        "ar": [
-        "سُبْحَانَ الْإِلٰهِ الْجَل۪يلِ،",
-        "سُبْحَانَ مَنْ لَا يَنْبَغِي التَّسْب۪يحُ إِلَّا لَهُ،",
+        "سُبْحَانَ الْإِلٰهِ الْجَلٖيلِ،",
+        "سُبْحَانَ مَنْ لَا يَنْبَغِي التَّسْبٖيحُ إِلَّا لَهُ،",
         "سُبْحَانَ الْأَعَزِّ الْأَكْرَمِ،",
         "سُبْحَانَ مَنْ لَبِسَ الْعِزَّ وَهُوَ لَهُ أَهْلٌ."
        ],
@@ -946,7 +946,7 @@
        "lab": "3) Başyňy galdyryp oturanyňda 70 gezek",
        "ar": [
         "رَبِّ اغْفِرْ وَارْحَمْ وَتَجَاوَزْ عَمَّا تَعْلَمُ",
-        "فَإِنَّكَ أَنْتَ الْعَز۪يزُ الْأَعْظَمُ"
+        "فَإِنَّكَ أَنْتَ الْعَزٖيزُ الْأَعْظَمُ"
        ],
        "ok": "Rabbigfir werham we tejäwez amma taglemu, fe inneke entel-Azizul-Agzam.",
        "mn": "Eý Rebbim! Bagyşla we rehim et. (Günälerimden) bilýänleriňi geç. Şübhesiz, iň gudratly we iň beýik diňe Sensiň."
@@ -965,12 +965,12 @@
        "lab": "Regaib dogasyny okadym",
        "head": "5) Namazdan soň salawat aýdyp, şu doga okalýar:",
        "ar": [
-        "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ",
-        "اَللّٰهُمَّ إِنّ۪ي صَلَّيْتُ هٰذِهِ الصَّلَاةَ الَّت۪ي أَمَرْتَهَا عَبْدَكَ وَرَسُولَكَ وَخ۪يرَتَكَ مِنْ خَلْقِكَ",
-        "شَف۪يعَ الْأُمَّةِ وَكَاشِفَ الْغُمَّةِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ",
-        "وَإِنْ كُنْتُ مُقَصِّرًا ف۪ي إِقَامَةِ حَقَائِقِهَا غَافِلًا عَنْ تَقْو۪يمِ شَرَائِطِهَا كَمَا تُحِبُّ وَتَرْضٰي",
-        "وَمَنْ يَسْتَط۪يعُ مِنْ عِبَادِكَ أَنْ يَعْبُدَكَ وَيُط۪يعَكَ كَمَا يَنْبَغ۪ي لَكَ؟! فَإِذَا اعْتَرَفْتُ بِتَقْص۪ير۪ي وَقِلَّةِ جُهْد۪ي وَأَقْرَرْتُ بِضَعْف۪ي وَعَجْز۪ي فَلَا تَحْرِمْن۪ي جَزَاءَ تَصْد۪يقِ رَسُولِكَ وَثَوَابَ حُسْنِ الرَّغْبَةِ وَصِدْقِ النِّيَّةِ ف۪ي سُنَّةِ نَبِيِّكَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ",
-        "لِأَنَّكَ ذُو فَضْلٍ وَمَغْفِرَةٍ عَلٰى عِبَادِكَ وَصَلَّى اللّٰه تَعَالٰي عَلٰى خَيْرِ خَلْقِهِ مُحَمَّدٍ وَاٰلِهِ وَأَصْحَابِهِ أَجْمَع۪ينَ ۞ اٰم۪ينَ"
+        "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحٖيمِ",
+        "اَللّٰهُمَّ إِنّٖي صَلَّيْتُ هٰذِهِ الصَّلَاةَ الَّتٖي أَمَرْتَهَا عَبْدَكَ وَرَسُولَكَ وَخٖيرَتَكَ مِنْ خَلْقِكَ",
+        "شَفٖيعَ الْأُمَّةِ وَكَاشِفَ الْغُمَّةِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ",
+        "وَإِنْ كُنْتُ مُقَصِّرًا فٖي إِقَامَةِ حَقَائِقِهَا غَافِلًا عَنْ تَقْوٖيمِ شَرَائِطِهَا كَمَا تُحِبُّ وَتَرْضٰي",
+        "وَمَنْ يَسْتَطٖيعُ مِنْ عِبَادِكَ أَنْ يَعْبُدَكَ وَيُطٖيعَكَ كَمَا يَنْبَغٖي لَكَ؟! فَإِذَا اعْتَرَفْتُ بِتَقْصٖيرٖي وَقِلَّةِ جُهْدٖي وَأَقْرَرْتُ بِضَعْفٖي وَعَجْزٖي فَلَا تَحْرِمْنٖي جَزَاءَ تَصْدٖيقِ رَسُولِكَ وَثَوَابَ حُسْنِ الرَّغْبَةِ وَصِدْقِ النِّيَّةِ فٖي سُنَّةِ نَبِيِّكَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ",
+        "لِأَنَّكَ ذُو فَضْلٍ وَمَغْفِرَةٍ عَلٰى عِبَادِكَ وَصَلَّى اللّٰه تَعَالٰي عَلٰى خَيْرِ خَلْقِهِ مُحَمَّدٍ وَاٰلِهِ وَأَصْحَابِهِ أَجْمَعٖينَ ۞ اٰمٖينَ"
        ],
        "ok": "Bismillahir-Rahmanir-Rahim. Allahumme inni salleýtu häzihis-salätelleti emertehä abdeke we rasuleke we hirateke min halkyk, şefigal-ummeti we kaşifel-gummeti sallallahu aleýhi we sellem. We in kuntu mukassyran fi ikameti hakaikyha gafilen an takwimi şeraitiha kemä tuhibbu we terda, we men ýestetigu min ibadike en ýagbudeke we ýutigake kemä ýenbagi lek?! Fe izagteraftu bi taksiri we killeti juhdi we ekrartu bi dagfi we agzi, fe la tahrimni jezae tasdiki rasulike we sewäbe husnir-ragbeti we sydkyn-niýýeti fi sunneti nebiýýike aleýhis-salätu wes-selam, li enneke zu fadlin we magfiratin ala ibadike, we sallallahu tegala ala haýri halkyhi Muhammedin we älihi we ashabihi ejmagin. Amin.",
        "mn": "Rahman we Rahim Allahyň ady bilen. Eý Allah! Men Seniň guluň, Resulyň, ýaradanlaryňdan saýlanyň, ümmetiň şepagatçysy we ähli kynçylyklary aýryjy Resulullaha (s.a.w.) buýran bu namazyňy okadym. Gerçi bu namazyň hakykatlaryny berjaý etmekde kemçilik goýdum, Seniň söýýän we razy bolýan görnüşiňde şertlerini ýerine ýetirmekden gapyl galdym. Hawa, Seniň bendeleriňden kim Saňa mynasyp görnüşde ybadat we tagat edip bilsin?! Men kemçiligimi we tagallamyň azdygyny boýun aldym, ejizligimi we gowşaklygymy ykrar etdim; şonuň üçin meni Resulyňy tassyklamagymyň sylagyndan, gowy höwesimiň we Pygamberiň (s.a.w.) sünnetine bolan dogry niýetimiň sogabyndan mahrum etme. Şübhesiz, Sen bendeleriňe uly merhemet we bagyşlama eýesisiň. Allah ýaradylanlaryň iň haýyrlysy Muhammede, onuň maşgalasyna we ähli sahabalaryna salawat aýtsyn. Amin!"
@@ -988,7 +988,7 @@
      "pill": "her gije",
      "note": "Rejebiň her gijesi okalýar (Abdullah ibni Sultanyň istigfary).",
      "ar": [
-      "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ",
+      "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحٖيمِ",
       "أَسْتَغْفِرُ اللّٰهَ أَسْتَغْفِرُ اللّٰهَ أَسْتَغْفِرُ اللّٰهَ الْعَظِيمَ الَّذِي لَا إِلٰهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ مِنْ جَمِيعِ مَا يَكْرَهُ اللّٰهُ قَوْلًا وَفِعْلًا وَخَاطِرًا وَنَاظِرًا وَبَاطِنًا وَظَاهِرًا",
       "اَللّٰهُمَّ إِنِّي أَسْتَغْفِرُكَ لِمَا قَدَّمْتُ وَأَخَّرْتُ وَمَا أَعْلَنْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ وَأَنْتَ عَلٰى كُلِّ شَيْءٍ قَدِيرٌ",
       "اَللّٰهُمَّ إِنِّي أَسْتَغْفِرُكَ مِنْ كُلِّ ذَنْبٍ تُبْتُ مِنْهُ ثُمَّ عُدْتُ إِلَيْهِ",
@@ -1100,6 +1100,139 @@
     }
    ],
    "special": true
+  },
+  {
+   "key": "1448-07-15",
+   "eve": "2026-12-23",
+   "hy": 1448,
+   "hm": 7,
+   "hd": 15,
+   "title": "Rejebiň 15-nji gijesi",
+   "short": "15-nji gije",
+   "store": "rejep1448-gije15",
+   "special": true,
+   "planTitle": "Gijäniň plany",
+   "secs": [
+    {
+     "k": "A1",
+     "label": "Agşam namazyndan soň",
+     "big": true,
+     "w": "Agşamdan soň",
+     "p": "Selmanyň namazy · 10 rekagat",
+     "at": "Agşam",
+     "win": [
+      "Agşam",
+      "Ýassy"
+     ]
+    },
+    {
+     "k": "AZ",
+     "label": "Gije dowamynda",
+     "w": "Gije",
+     "p": "Ata-ene dogasy",
+     "win": [
+      "Agşam",
+      "Ertir+"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "selman2",
+     "sec": "A1",
+     "once": "selman2",
+     "upto": 20,
+     "t": "Selmanyň (radyýallahu anh) rowaýat eden namazy · aýyň ortasynda okalýan 10 rekagat",
+     "pill": "5 salam",
+     "faz": {
+      "t": "Selmandan (radyýallahu anh) rowaýat edilişine görä, Rejebiň hilaly görnende Resulullah (sallallahu aleýhi we sellem) oňa şeýle buýurdy: «Eý Selman! Haýsy bir mömin aýal ýa-da erkek bu aýda otuz rekagat okap, her rekagatda bir Fatiha, üç Yhlas we üç Kafirun okasa, Allah onuň günälerini pozar, oňa tutuş aý oraza tutan ýaly sogap berer we indiki ýyla çenli namaz okaýanlardan bolar. Jebraýyl maňa muny habar berdi we: „Ýa Muhammed! Bu namaz siz bilen müşrikleriň we münafyklaryň arasynda alamatdyr, sebäbi münafyklar ony okap bilmezler“ diýdi.»",
+      "by": "Abdulkadir Geýlany, el-Gunýe 1/329–330"
+     },
+     "top": "Selmandan (radyýallahu anh) rowaýat edilen 30 rekagat: 10-sy aýyň başynda, 10-sy ortasynda, 10-sy ahyrynda. Bu gün — 2-nji 10.",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         3
+        ],
+        [
+         "Kafirun",
+         3
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 5,
+       "lab": "Her salamdan soň basyň"
+      },
+      {
+       "t": "x",
+       "lab": "Dogany okadym",
+       "head": "Soňky salamdan soň eller galdyrylyp okalýar, soňra eller ýüze sürülýär:",
+       "ar": [
+        "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرٖيكَ لَهُ",
+        "لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ",
+        "وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ",
+        "وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدٖيرٌ",
+        "إِلٰهًا وَاحِدًا أَحَدًا صَمَدًا فَرْدًا وَتْرًا",
+        "لَمْ يَتَّخِذْ صَاحِبَةً وَلَا وَلَدًا"
+       ],
+       "ok": "La ilähe illallahu wahdehu la şerike leh, lehul-mulku we lehul-hamdu, ýuhýi we ýumitu, we huwe haýýun la ýemutu, bi ýedihil-haýru, we huwe ala kulli şeýin kadir, ilähen wahiden ehaden sameden ferden witran, lem ýettehiz sahybeten we la weleda."
+      }
+     ]
+    },
+    {
+     "id": "ataene",
+     "sec": "AZ",
+     "t": "Ata-enäniň hakyny ödemek üçin doga",
+     "pill": "2 gezek",
+     "faz": {
+      "t": "Aly ibni Ebu Talypdan (radyýallahu anh) rowaýat edilen hadysda Resulullah (sallallahu aleýhi we sellem) şeýle buýurdy: «Haýsy bir mömin ömründe (bir gezek bolsa-da) şu dogany okap, soňra: „Eý Allah! Munuň sogabyny ata-eneme ýetir“ diýse, ata-enesiniň onuň üstündäki ähli haklaryny ödän bolar, Allah onuň sylagyny jennet eder we oňa Musa we Haruna (aleýhimessalam) berlen ýaly sogap berer. Eger ol bu dogany ikinji gezek okap: „Eý Allah! Sen munuň sogabyny iman getiren erkeklere we aýallara, olaryň dirilerine we ölülerine bagyşla“ diýse, Allah ähli dirilere we ölülere bir ýyllyk ybadat sogabyny ihsan eder, dirilerden we ölülerden her bir iman getiren aýal we erkek üçin oňa bir ýyllyk ybadat sogabyny berer, dogadaky her söz üçin oňa (jennetde) müň huri bilen bilelikde bir şäher berer we onuň ölümi şehit ölümi bolar.»",
+      "by": "Gümüşhanewi, Mejmugatul-ahzab 1/262–263"
+     },
+     "parts": [
+      {
+       "t": "x",
+       "lab": "Okadym",
+       "head": "Ata-enäniň hakyny ödetjek doganyň okalyşy",
+       "ar": [
+        "اَلْحَمْدُ لِلّٰهِ رَبِّ السَّمٰوَاتِ وَرَبِّ الْأَرَضٖينَ رَبِّ الْعَالَمٖينَ",
+        "وَلَهُ الْكِبْرِيَٓاءُ فِي السَّمٰوَاتِ وَالْأَرْضِ وَهُوَ الْعَزٖيزُ الْحَكٖيمُ",
+        "اَلْحَمْدُ لِلّٰهِ رَبِّ السَّمٰوَاتِ وَرَبِّ الْأَرَضٖينَ رَبِّ الْعَالَمٖينَ",
+        "وَلَهُ الْعَظَمَةُ فِي السَّمٰوَاتِ وَالْأَرْضِ وَهُوَ الْعَزٖيزُ الْحَكٖيمُ",
+        "لِلّٰهِ الْمُلْكُ رَبِّ السَّمٰوَاتِ وَهُوَ الْعَزٖيزُ الْحَكٖيمُ",
+        "اَللّٰهُمَّ اجْعَلْ ثَوَابَهَا لِوَالِدَيَّ"
+       ],
+       "ok": "Elhamdu lillahi rabbis-semawati we rabbil-eradyne rabbil-älemin, we lehul-kibriýau fis-semawati wel-ard, we huwel-azizul-hakim. Elhamdu lillahi rabbis-semawati we rabbil-eradyne rabbil-älemin, we lehul-azametu fis-semawati wel-ard, we huwel-azizul-hakim. Lillahil-mulku rabbis-semawati we huwel-azizul-hakim. Allahummejgal sewabeha li-walideýýe.",
+       "mn": "Hamd gökleriň Rabbi, ýerleriň Rabbi we älemleriň Rabbi bolan Allaha mahsusdyr. Göklerde we ýerde beýiklik Onuňkydyr, Ol Azizdir, Hakimdir. Hamd gökleriň Rabbi, ýerleriň Rabbi we älemleriň Rabbi bolan Allaha mahsusdyr. Göklerde we ýerde ululyk Onuňkydyr, Ol Azizdir, Hakimdir. Mülk gökleriň Rabbi bolan Allahyňkydyr, Ol Azizdir, Hakimdir. Eý Allah! Munuň sogabyny ata-eneme ýetir."
+      },
+      {
+       "t": "x",
+       "lab": "Okadym",
+       "head": "Ähli möminleriň sanyça sogaba ýetirýän doganyň okalyşy",
+       "ar": [
+        "اَلْحَمْدُ لِلّٰهِ رَبِّ السَّمٰوَاتِ وَرَبِّ الْأَرَضٖينَ رَبِّ الْعَالَمٖينَ",
+        "وَلَهُ الْكِبْرِيَٓاءُ فِي السَّمٰوَاتِ وَالْأَرْضِ وَهُوَ الْعَزٖيزُ الْحَكٖيمُ",
+        "اَلْحَمْدُ لِلّٰهِ رَبِّ السَّمٰوَاتِ وَرَبِّ الْأَرَضٖينَ رَبِّ الْعَالَمٖينَ",
+        "وَلَهُ الْعَظَمَةُ فِي السَّمٰوَاتِ وَالْأَرْضِ وَهُوَ الْعَزٖيزُ الْحَكٖيمُ",
+        "لِلّٰهِ الْمُلْكُ رَبِّ السَّمٰوَاتِ وَهُوَ الْعَزٖيزُ الْحَكٖيمُ",
+        "اَللّٰهُمَّ اجْعَلْ ثَوَابَهَا لِلْمُؤْمِنٖينَ وَالْمُؤْمِنَاتِ حَيِّهِمْ وَمَيِّتِهِمْ"
+       ],
+       "ok": "Elhamdu lillahi rabbis-semawati we rabbil-eradyne rabbil-älemin, we lehul-kibriýau fis-semawati wel-ard, we huwel-azizul-hakim. Elhamdu lillahi rabbis-semawati we rabbil-eradyne rabbil-älemin, we lehul-azametu fis-semawati wel-ard, we huwel-azizul-hakim. Lillahil-mulku rabbis-semawati we huwel-azizul-hakim. Allahummejgal sewabeha lil-mu'minine wel-mu'minati haýýihim we meýýitihim.",
+       "mn": "Hamd gökleriň Rabbi, ýerleriň Rabbi we älemleriň Rabbi bolan Allaha mahsusdyr. Göklerde we ýerde beýiklik Onuňkydyr, Ol Azizdir, Hakimdir. Hamd gökleriň Rabbi, ýerleriň Rabbi we älemleriň Rabbi bolan Allaha mahsusdyr. Göklerde we ýerde ululyk Onuňkydyr, Ol Azizdir, Hakimdir. Mülk gökleriň Rabbi bolan Allahyňkydyr, Ol Azizdir, Hakimdir. Eý Allah! Munuň sogabyny iman getiren erkeklere we aýallara, olaryň dirilerine we ölülerine ýetir."
+      }
+     ]
+    }
+   ]
   }
  ],
  "times": {
@@ -2014,7 +2147,7 @@
  "tesbih": {
   "Ikindi": [
    {
-    "ar": "اَللّٰهُمَّ إِنّ۪ي أَعُوذُ بِكَ مِنَ الشِّقَاقِ وَالنِّفَاقِ وَسُوءِ الْأَخْلاَقِ",
+    "ar": "اَللّٰهُمَّ إِنّٖي أَعُوذُ بِكَ مِنَ الشِّقَاقِ وَالنِّفَاقِ وَسُوءِ الْأَخْلاَقِ",
     "ok": "Allahumme inni e'uzu bike mineş-şikaky wen-nifaky we su'il-ahlaky.",
     "mn": "Allahym! Agzalalykdan, ikiýüzlülikden we erbet ahlakdan Saňa sygynýaryn."
    },
@@ -2040,7 +2173,7 @@
     ]
    },
    {
-    "ar": "اِنَّ لِلْمُتَّق۪ينَ مَفَازًاۙ﴿٣١﴾ حَدَٓائِقَ وَاَعْنَابًاۙ﴿٣٢﴾ وَكَوَاعِبَ اَتْرَابًاۙ﴿٣٣﴾ وَكَاْسًا دِهَاقًاؕ﴿٣٤﴾ لَا يَسْمَعُونَ ف۪يهَا لَغْوًا وَلَا كِذَّابًاۚ﴿٣٥﴾ جَزَٓاءً مِنْ رَبِّكَ عَطَٓاءً حِسَابًاۙ﴿٣٦﴾ رَبِّ السَّمٰوَاتِ وَالْاَرْضِ وَمَا بَيْنَهُمَاۙ الرَّحْمٰنِ لَا يَمْلِكُونَ مِنْهُ خِطَابًاۙ﴿٣٧﴾ يَوْمَ يَقُومُ الرُّوحُ وَالْمَلٰٓئِكَةُ صَفًّاؕ لَا يَتَكَلَّمُونَ اِلَّا مَنْ اَذِنَ لَهُ الرَّحْمٰنُ وَقَالَ صَوَابًا﴿٣٨﴾ ذٰلِكَ الْيَوْمُ الْحَقُّۚ فَمَنْ شَٓاءَ اتَّخَذَ اِلٰى رَبِّه۪ مَاٰبًا﴿٣٩﴾ اِنَّٓا اَنْذَرْنَا‌كُمْ عَذَابًا قَر۪يبًاۚ يَوْمَ يَنْظُرُ الْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ الْكَافِرُ يَا لَيْتَن۪ى كُنْتُ تُرَابًا﴿٤٠﴾",
+    "ar": "اِنَّ لِلْمُتَّقٖينَ مَفَازًاۙ﴿٣١﴾ حَدَٓائِقَ وَاَعْنَابًاۙ﴿٣٢﴾ وَكَوَاعِبَ اَتْرَابًاۙ﴿٣٣﴾ وَكَاْسًا دِهَاقًاؕ﴿٣٤﴾ لَا يَسْمَعُونَ فٖيهَا لَغْوًا وَلَا كِذَّابًاۚ﴿٣٥﴾ جَزَٓاءً مِنْ رَبِّكَ عَطَٓاءً حِسَابًاۙ﴿٣٦﴾ رَبِّ السَّمٰوَاتِ وَالْاَرْضِ وَمَا بَيْنَهُمَاۙ الرَّحْمٰنِ لَا يَمْلِكُونَ مِنْهُ خِطَابًاۙ﴿٣٧﴾ يَوْمَ يَقُومُ الرُّوحُ وَالْمَلٰٓئِكَةُ صَفًّاؕ لَا يَتَكَلَّمُونَ اِلَّا مَنْ اَذِنَ لَهُ الرَّحْمٰنُ وَقَالَ صَوَابًا﴿٣٨﴾ ذٰلِكَ الْيَوْمُ الْحَقُّۚ فَمَنْ شَٓاءَ اتَّخَذَ اِلٰى رَبِّهٖ مَاٰبًا﴿٣٩﴾ اِنَّٓا اَنْذَرْنَا‌كُمْ عَذَابًا قَرٖيبًاۚ يَوْمَ يَنْظُرُ الْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ الْكَافِرُ يَا لَيْتَنٖى كُنْتُ تُرَابًا﴿٤٠﴾",
     "keep": 1,
     "eb": 1
    },
@@ -2050,7 +2183,7 @@
     "mn": "Allahym! Bu parz namazy sünneti bilen bilelikde, ähli kemçilikleri bilen Öz merhemetiň we keremiň bilen bizden kabul et, ony ýüzümize urma, eý älemleriň Ilähi we eý kömek edenleriň iň gowusy! Bizi musulman edip al we bizi salyhlara goş. Allah Tagala Öz ýaradanlarynyň iň gowusy Muhammede, onuň maşgalasyna we ähli sahabalaryna salawat aýtsyn. Öz rahmetiň bilen, eý rehim edijileriň iň rehimlisi!"
    },
    {
-    "ar": "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَٓا اُمَّةً مُسْلِمَةً لَكَࣕ وَاَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَاۚ اِنَّكَ اَنْتَ التَّوَّابُ الرَّح۪يمُ ﴿١٢٨﴾",
+    "ar": "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَٓا اُمَّةً مُسْلِمَةً لَكَࣕ وَاَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَاۚ اِنَّكَ اَنْتَ التَّوَّابُ الرَّحٖيمُ ﴿١٢٨﴾",
     "keep": 1
    }
   ],
@@ -2061,9 +2194,9 @@
     "mn": "Allahym! Sen meniň Rabbymsyň, Senden başga ilah ýokdur. Saňa tewekgül etdim, Sen beýik Arşyň Rabbysyň. Allahyň islän zady bolar, islemedigi bolmaz. Belent we beýik Allahdan başga hiç bir güýç-kuwwat ýokdur. Allahyň ähli zada gadyrdygyny we Allahyň ähli zady Öz ylmy bilen gurşap alandygyny we ähli zadyň sanyny bir-birden hasaplandygyny bilýärin. Allahym! Öz nebsimiň şerinden, şeýtanyň we onuň duzaklarynyň şerinden we maňlaýyndan Seniň tutýan her bir janly-jandaryň şerinden Saňa sygynýaryn. Hakykatdan-da, meniň Rabbym dogry ýoldadyr."
    },
    {
-    "ar": "لَا يَسْتَو۪ٓى اَصْحَابُ النَّارِ وَاَصْحَابُ الْجَنَّةِؕ اَصْحَابُ الْجَنَّةِ هُمُ الْفَٓائِزُونَ﴿٢٠﴾ لَوْ اَنْزَلْنَا هٰذَا الْقُرْاٰنَ عَلٰى جَبَلٍ لَرَاَيْتَهُ خَاشِعًا مُتَصَدِّعًا مِنْ خَشْيَةِ اللّٰهِؕ وَتِلْكَ الْاَمْثَالُ نَضْرِبُهَا لِلنَّاسِ لَعَلَّهُمْ يَتَفَكَّرُونَ﴿٢١﴾ هُوَ اللّٰهُ الَّذ۪ى لَٓا اِلٰهَ اِلَّا هُوَۚ عَالِمُ الْغَيْبِ وَالشَّهَادَةِۚ هُوَ الرَّحْمٰنُ الرَّح۪يمُ﴿٢٢﴾ هُوَ اللّٰهُ الَّذ۪ى لَٓا اِلٰهَ اِلَّا هُوَۚ اَلْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَز۪يزُ الْجَبَّارُ الْمُتَكَبِّرُؕ سُبْحَانَ اللّٰهِ عَمَّا يُشْرِكُونَ﴿٢٣﴾ هُوَ اللّٰهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ لَهُ الْاَسْمَٓاءُ الْحُسْنٰىؕ يُسَبِّحُ لَهُ مَا فِى السَّمٰوَاتِ وَالْاَرْضِۚ وَهُوَ الْعَز۪يزُ الْحَك۪يمُ﴿٢٤﴾",
+    "ar": "لَا يَسْتَوٖٓى اَصْحَابُ النَّارِ وَاَصْحَابُ الْجَنَّةِؕ اَصْحَابُ الْجَنَّةِ هُمُ الْفَٓائِزُونَ﴿٢٠﴾ لَوْ اَنْزَلْنَا هٰذَا الْقُرْاٰنَ عَلٰى جَبَلٍ لَرَاَيْتَهُ خَاشِعًا مُتَصَدِّعًا مِنْ خَشْيَةِ اللّٰهِؕ وَتِلْكَ الْاَمْثَالُ نَضْرِبُهَا لِلنَّاسِ لَعَلَّهُمْ يَتَفَكَّرُونَ﴿٢١﴾ هُوَ اللّٰهُ الَّذٖى لَٓا اِلٰهَ اِلَّا هُوَۚ عَالِمُ الْغَيْبِ وَالشَّهَادَةِۚ هُوَ الرَّحْمٰنُ الرَّحٖيمُ﴿٢٢﴾ هُوَ اللّٰهُ الَّذٖى لَٓا اِلٰهَ اِلَّا هُوَۚ اَلْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَزٖيزُ الْجَبَّارُ الْمُتَكَبِّرُؕ سُبْحَانَ اللّٰهِ عَمَّا يُشْرِكُونَ﴿٢٣﴾ هُوَ اللّٰهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ لَهُ الْاَسْمَٓاءُ الْحُسْنٰىؕ يُسَبِّحُ لَهُ مَا فِى السَّمٰوَاتِ وَالْاَرْضِۚ وَهُوَ الْعَزٖيزُ الْحَكٖيمُ﴿٢٤﴾",
     "keep": 1,
-    "eb": "أَعُوذُ بِاللّٰهِ السَّم۪يعِ الْعَل۪يمِ مِنَ الشَّيْطَانِ الرَّج۪يمِ ۞ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ ۞"
+    "eb": "أَعُوذُ بِاللّٰهِ السَّمٖيعِ الْعَلٖيمِ مِنَ الشَّيْطَانِ الرَّجٖيمِ ۞ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحٖيمِ ۞"
    },
    {
     "ar": "اَللّٰهُمَّ أَنْتَ رَبِّي لَا إِلٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلٰى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي ذُنُوبِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، يَا اَللّٰهُ يَا غَفَّارُ يَا غَفُورُ، أَسْتَغْفِرُ اللّٰهَ الْعَظِيمَ، أَسْتَغْفِرُ اللّٰهَ الْعَظِيمَ، أَسْتَغْفِرُ اللّٰهَ الْعَظِيمَ الْكَرِيمَ الَّذِي لَا إِلٰهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ، وَأَسْأَلُهُ التَّوْبَةَ وَالْمَغْفِرَةَ وَالْهِدَايَةَ لَنَا، إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ، وَاهْدِنَا إِلَى الْحَقِّ وَإِلٰى طَرِيقٍ مُسْتَقِيمٍ، يَا أَرْحَمَ الرَّاحِمِينَ",
@@ -2076,7 +2209,7 @@
     "mn": "Allahym! Bu agşam mende ýa-da ýaradanlaryňdan birinde bar bolan her bir nygmat diňe Sendendir, Seniň hiç bir şärigiň ýokdur. Hamd Saňa mahsusdyr, şükür Saňadyr."
    },
    {
-    "ar": "رَبِّ اجْعَلْن۪ى مُق۪يمَ الصَّلٰوةِ وَمِنْ ذُرِّيَّت۪ىࣗ رَبَّنَا وَتَقَبَّلْ دُعَٓاءِ ﴿٤٠﴾ رَبَّنَا اغْفِرْ ل۪ى وَلِوَالِدَىَّ وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُࣖ ﴿٤١﴾",
+    "ar": "رَبِّ اجْعَلْنٖى مُقٖيمَ الصَّلٰوةِ وَمِنْ ذُرِّيَّتٖىࣗ رَبَّنَا وَتَقَبَّلْ دُعَٓاءِ ﴿٤٠﴾ رَبَّنَا اغْفِرْ لٖى وَلِوَالِدَىَّ وَلِلْمُؤْمِنٖينَ يَوْمَ يَقُومُ الْحِسَابُࣖ ﴿٤١﴾",
     "keep": 1
    },
    {
@@ -2088,7 +2221,7 @@
   ],
   "Ýassy": [
    {
-    "ar": "اَللّٰهُمَّ يَا مَنْ أَظْهَرَ الْجَم۪يلَ وَسَتَرَ الْقَب۪يحَ! يَا مَنْ لَا يُؤَاخِذُ بِالْجَر۪يرَةِ وَلَا يَهْتِكُ السِّتْرَ! يَا عَظ۪يمَ الْعَفْوِ! يَا حَسَنَ التَّجَاوُزِ! يَا وَاسِعَ الْمَغْفِرَةِ! يَا بَاسِطَ الْيَدَيْنِ بِالرَّحْمَةِ! يَا صَاحِبَ كُلِّ نَجْوٰى وَيَا مُنْتَهٰى كُلِّ شَكْوٰى! يَا كَر۪يمَ الصَّفْحِ! يَا عَظ۪يمَ الْمَنِّ! يَا مُبْتَدِئَ النِّعَمِ قَبْلَ اسْتِحْقَاقِهَا! يَا رَبَّنَا وَيَا سَيِّدَنَا وَيَا مَوْلَانَا وَيَا غَايَةَ رَغْبَتِنَا! يَا اَللّٰهُ يَا رَبَّاهُ وَيَا سَيِّدَاهُ وَيَا أَمَلَاهُ وَيَا أُمْنِيَّتَاهُ وَيَا مُنَاهُ وَيَا غَايَةَ رَغْبَتَاهُ أَسْأَلُكَ بِكَ يَا اَللّٰهُ أَنْ تَغْفِرَ لِي ذَنْبِي وَأَنْ لَا تَشْوِيَ خَلْق۪ي بِبَلَاءِ الدُّنْيَا وَلَا بِعَذَابِ النَّارِ وَلَا تُشَوِّهَ وَجْهِي فِي النَّارِ",
+    "ar": "اَللّٰهُمَّ يَا مَنْ أَظْهَرَ الْجَمٖيلَ وَسَتَرَ الْقَبٖيحَ! يَا مَنْ لَا يُؤَاخِذُ بِالْجَرٖيرَةِ وَلَا يَهْتِكُ السِّتْرَ! يَا عَظٖيمَ الْعَفْوِ! يَا حَسَنَ التَّجَاوُزِ! يَا وَاسِعَ الْمَغْفِرَةِ! يَا بَاسِطَ الْيَدَيْنِ بِالرَّحْمَةِ! يَا صَاحِبَ كُلِّ نَجْوٰى وَيَا مُنْتَهٰى كُلِّ شَكْوٰى! يَا كَرٖيمَ الصَّفْحِ! يَا عَظٖيمَ الْمَنِّ! يَا مُبْتَدِئَ النِّعَمِ قَبْلَ اسْتِحْقَاقِهَا! يَا رَبَّنَا وَيَا سَيِّدَنَا وَيَا مَوْلَانَا وَيَا غَايَةَ رَغْبَتِنَا! يَا اَللّٰهُ يَا رَبَّاهُ وَيَا سَيِّدَاهُ وَيَا أَمَلَاهُ وَيَا أُمْنِيَّتَاهُ وَيَا مُنَاهُ وَيَا غَايَةَ رَغْبَتَاهُ أَسْأَلُكَ بِكَ يَا اَللّٰهُ أَنْ تَغْفِرَ لِي ذَنْبِي وَأَنْ لَا تَشْوِيَ خَلْقٖي بِبَلَاءِ الدُّنْيَا وَلَا بِعَذَابِ النَّارِ وَلَا تُشَوِّهَ وَجْهِي فِي النَّارِ",
     "ok": "Allahumme ýa men azharal-jemile we sateral-kabih! Ýa men la ýuahyzu bil-jerirati we la ýahtikus-sitr! Ýa azymel-afw! Ýa hasenet-tejawuz! Ýa wasial-magfirah! Ýa basytal-ýedeýni bir-rahmah! Ýa sahybe kulli nejwa we ýa muntehe kulli şekwa! Ýa kerimes-safh! Ýa azymel-menn! Ýa mubtediýen-niami kable istihkakyha! Ýa Rabbena we ýa Seýýidena we ýa Mewlana we ýa gaýete ragbetina! Ýa Allahu ýa Rabbahu we ýa Seýýidahu we ýa Emelahu we ýa Umniýýetahu we ýa Munahu we ýa gaýete ragbetahu! Es'eluke bike ýa Allahu en tagfira li zenbi, we en la teşwiýe halky bi-belaid-dunýa we la bi-azabin-nar, we la tuşewwihe wejhi fin-nar.",
     "mn": "Allahym! Eý gözeli äşgär edip, ýaramazy ýapan! Eý günä üçin derrew jezalandyrmaýan we perdäni ýyrtmaýan! Eý ötünjiň beýigi! Eý bagyşlaýşy gözel bolan! Eý magfyraty giň bolan! Eý iki elini rahmet bilen açan! Eý her bir gizlin pyşyrdyny eşidýän we her bir şikaýatyň soňky menzili! Eý günäni geçmekde keremli bolan! Eý nygmaty beýik bolan! Eý nygmatlary hak edilmezden öň beren! Eý Rabbymyz, eý Seýidimiz, eý Mowlamyz we eý islegimiziň soňy! Eý Allah, eý Rabbym, eý Seýidim, eý umydym, eý arzuwym, eý maksadym we eý islegimiň soňy! Seniň Özüň bilen Senden soraýaryn, eý Allah: günämi bagyşla, meni dünýäniň belasy we dowzah azaby bilen ýakma we ýüzümi otda betnyşan etme!"
    },
@@ -2098,7 +2231,7 @@
     "mn": "Allahym! Bu namazy ähli kemçilikleri bilen bizden kabul et we ony bize yzyna gaýtarma – Öz merhemetiň, jomartlygyň we keremiň bilen. Öz rahmetiň bilen, eý rehim edijileriň iň rehimlisi!"
    },
    {
-    "ar": "اٰمَنَ الرَّسُولُ بِمَٓا اُنْزِلَ اِلَيْهِ مِنْ رَبِّه۪ وَالْمُؤْمِنُونَؕ كُلٌّ اٰمَنَ بِاللّٰهِ وَمَلٰٓئِكَتِه۪ وَكُتُبِه۪ وَرُسُلِه۪ؕ لَا نُفَرِّقُ بَيْنَ اَحَدٍ مِنْ رُسُلِه۪ࣞ وَقَالُوا سَمِعْنَا وَاَطَعْنَا غُفْرَانَكَ رَبَّنَا وَاِلَيْكَ الْمَص۪يرُ﴿٢٨٥﴾ لَا يُكَلِّفُ اللّٰهُ نَفْسًا اِلَّا وُسْعَهَاؕ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْؕ رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَاۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَٓا اِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذ۪ينَ مِنْ قَبْلِنَاۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِه۪ۚ وَاعْفُ عَنَّاࣞ وَاغْفِرْ لَنَاࣞ وَارْحَمْنَاࣞ اَنْتَ مَوْلٰينَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِر۪ينَ﴿٢٨٦﴾",
+    "ar": "اٰمَنَ الرَّسُولُ بِمَٓا اُنْزِلَ اِلَيْهِ مِنْ رَبِّهٖ وَالْمُؤْمِنُونَؕ كُلٌّ اٰمَنَ بِاللّٰهِ وَمَلٰٓئِكَتِهٖ وَكُتُبِهٖ وَرُسُلِهٖؕ لَا نُفَرِّقُ بَيْنَ اَحَدٍ مِنْ رُسُلِهٖࣞ وَقَالُوا سَمِعْنَا وَاَطَعْنَا غُفْرَانَكَ رَبَّنَا وَاِلَيْكَ الْمَصٖيرُ﴿٢٨٥﴾ لَا يُكَلِّفُ اللّٰهُ نَفْسًا اِلَّا وُسْعَهَاؕ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْؕ رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَسٖينَٓا اَوْ اَخْطَاْنَاۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَٓا اِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذٖينَ مِنْ قَبْلِنَاۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهٖۚ وَاعْفُ عَنَّاࣞ وَاغْفِرْ لَنَاࣞ وَارْحَمْنَاࣞ اَنْتَ مَوْلٰينَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرٖينَ﴿٢٨٦﴾",
     "keep": 1,
     "eb": 1
    },
@@ -2124,25 +2257,25 @@
    {
     "ar": [
      "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ الْقُرَشِيِّ بَحْرِ أَنْوَارِكَ وَمَعْدِنِ أَسْرَارِكَ وَعَيْنِ عِنَايَتِكَ وَلِسَانِ حُجَّتِكَ وَخَيْرِ خَلْقِكَ وَأَحَبِّ الْخَلْقِ إِلَيْكَ عَبْدِكَ وَنَبِيِّكَ الَّذِي خَتَمْتَ بِهِ الْأَنْبِيَاءَ وَالْمُرْسَلِينَ وَعَلٰى آلِهِ وَصَحْبِهِ وَسَلِّمْ",
-     "سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَۚ وَسَلَامٌ عَلَى الْمُرْسَل۪ينَۚ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ"
+     "سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَۚ وَسَلَامٌ عَلَى الْمُرْسَلٖينَۚ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمٖينَ"
     ],
     "ok": "Allahumme salli ala seýýidina Muhammedinin-nebiýýil-ummiýýil-kuraşiýýi, bahri enwarike we ma'dini esrarike we aýni inaýetike we lisani hujjetike we haýri halkyke we ehabbil-halky ileýke, abdike we nebiýýikel-lezi hatemte bihil-enbiýae wel-murselin, we ala älihi we sahbihi we sellim. Subhane Rabbike Rabbil-izzeti amma ýasifun, we selamun alel-murselin, wel-hamdu lillahi Rabbil-alemin.",
     "mn": "Allahym! Nurlaryňyň deňzi, syrlaryňyň magdany, inaýatyňyň özi, hüjjetiňiň dili, ýaradanlaryňyň iň haýyrlysy we Saňa iň söýgüli bolan, pygamberleri we resullary özi bilen tamamlan gulyň we pygamberiň, Kureýşli Ummy Pygamber Seýidimiz Muhammede, onuň maşgalasyna we sahabalaryna salawat we salam aýt! Izzetiň Rabby bolan Rabbyň olaryň wasp edýän zatlaryndan päkdir. Resullara salam bolsun! Hamd älemleriň Rabby Allaha mahsusdyr."
    },
    {
-    "ar": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ﴿١﴾ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَۙ﴿٢﴾ اَلرَّحْمٰنِ الرَّح۪يمِۙ﴿٣﴾ مَالِكِ يَوْمِ الدّ۪ينِؕ﴿٤﴾ اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَع۪ينُؕ﴿٥﴾ اِهْدِنَا الصِّرَاطَ الْمُسْتَق۪يمَۙ﴿٦﴾ صِرَاطَ الَّذ۪ينَ اَنْعَمْتَ عَلَيْهِمْۙ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّٓالّ۪ينَ﴿٧﴾",
+    "ar": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحٖيمِ﴿١﴾ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمٖينَۙ﴿٢﴾ اَلرَّحْمٰنِ الرَّحٖيمِۙ﴿٣﴾ مَالِكِ يَوْمِ الدّٖينِؕ﴿٤﴾ اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعٖينُؕ﴿٥﴾ اِهْدِنَا الصِّرَاطَ الْمُسْتَقٖيمَۙ﴿٦﴾ صِرَاطَ الَّذٖينَ اَنْعَمْتَ عَلَيْهِمْۙ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّٓالّٖينَ﴿٧﴾",
     "keep": 1,
     "eb": 1
    },
    {
-    "ar": "الٓمٓۚ﴿١﴾ ذٰلِكَ الْكِتَابُ لَا رَيْبَۚۛ ف۪يهِۚۛ هُدًى لِلْمُتَّق۪ينَۙ﴿٢﴾ اَلَّذ۪ينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُق۪يمُونَ الصَّلٰوةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَۙ﴿٣﴾ وَالَّذ۪ينَ يُؤْمِنُونَ بِمَٓا اُنْزِلَ اِلَيْكَ وَمَٓا اُنْزِلَ مِنْ قَبْلِكَۚ وَبِالْاٰخِرَةِ هُمْ يُوقِنُونَؕ﴿٤﴾ اُو𐻾لٰٓئِكَ عَلٰى هُدًى مِنْ رَبِّهِمْ وَاُو𐻾لٰٓئِكَ هُمُ الْمُفْلِحُونَ﴿٥﴾",
+    "ar": "الٓمٓۚ﴿١﴾ ذٰلِكَ الْكِتَابُ لَا رَيْبَۚۛ فٖيهِۚۛ هُدًى لِلْمُتَّقٖينَۙ﴿٢﴾ اَلَّذٖينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقٖيمُونَ الصَّلٰوةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَۙ﴿٣﴾ وَالَّذٖينَ يُؤْمِنُونَ بِمَٓا اُنْزِلَ اِلَيْكَ وَمَٓا اُنْزِلَ مِنْ قَبْلِكَۚ وَبِالْاٰخِرَةِ هُمْ يُوقِنُونَؕ﴿٤﴾ اُو𐻾لٰٓئِكَ عَلٰى هُدًى مِنْ رَبِّهِمْ وَاُو𐻾لٰٓئِكَ هُمُ الْمُفْلِحُونَ﴿٥﴾",
     "keep": 1,
     "eb": 1
    },
    {
     "ar": [
      "سُبْحَانَ الْأَبَدِيِّ الْأَبَدِ، سُبْحَانَ الْوَاحِدِ الْأَحَدِ، سُبْحَانَ الْفَرْدِ الصَّمَدِ، سُبْحَانَ رَافِعِ السَّمَاءِ بِغَيْرِ عَمَدٍ، سُبْحَانَ مَنْ بَسَطَ الْأَرْضَ عَلٰى مَاءٍ جَمَدٍ، سُبْحَانَ مَنْ خَلَقَ الْخَلْقَ فَأَحْصَاهُمْ عَدَدًا، سُبْحَانَ مَنْ قَسَمَ الرِّزْقَ وَلَمْ يَنْسَ بِفَضْلِهِ أَحَدًا، سُبْحَانَ الَّذِي لَمْ يَتَّخِذْ صَاحِبَةً وَلَا وَلَدًا، سُبْحَانَ الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْۙ وَلَمْ يَكُنْ لَهُ كُفُوًا اَحَدٌ",
-     "سُبْحَانَ مَنْ يَرَانِي وَيَعْرِفُ مَكَانِي وَيَسْمَعُ كَلَامِي وَيَرْزُقُنِي وَلَا يَنْسَانِي، سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَۚ وَسَلَامٌ عَلَى الْمُرْسَل۪ينَۚ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ"
+     "سُبْحَانَ مَنْ يَرَانِي وَيَعْرِفُ مَكَانِي وَيَسْمَعُ كَلَامِي وَيَرْزُقُنِي وَلَا يَنْسَانِي، سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَۚ وَسَلَامٌ عَلَى الْمُرْسَلٖينَۚ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمٖينَ"
     ],
     "ok": "Subhanel-ebediýýil-ebed, subhanel-wahidil-ehad, subhanel-ferdis-samed, subhane rafiis-semai bi-gaýri amed, subhane men besetal-arda ala main jemed, subhane men halakal-halka fe-ahsahum adeda, subhane men kasemer-rizka we lem ýense bi-fadlihi ehada, subhanellezi lem ýettehyz sahybeten we la weleda, subhanellezi lem ýelid we lem ýuled we lem ýekun lehu kufuwen ehad. Subhane men ýerani we ýa'rifu mekani we ýesmeu kelami we ýerzukuni we la ýensani. Subhane Rabbike Rabbil-izzeti amma ýasifun, we selamun alel-murselin, wel-hamdu lillahi Rabbil-alemin.",
     "mn": "Ebedi bolan Allah päkdir. Ýeke-täk Wahid we Ehad Allah päkdir. Hiç zada mätäç bolmadyk Ferd we Samed Allah päkdir. Asmany sütünsiz göteren Allah päkdir. Ýeri doňan suwuň üstünde ýazan Allah päkdir. Ýaradylyşy ýaradyp, olaryň sanyny bir-birden hasaplan Allah päkdir. Rysgy paýlap, Öz merhemetinden hiç kimi unutmadyk Allah päkdir. Ne aýal, ne-de çaga tutunmadyk Allah päkdir. Dogurmadyk, dogulmadyk we hiç kim Oňa deň bolmadyk Allah päkdir. Meni görýän, ýerimi bilýän, sözümi eşidýän, maňa rysk berýän we meni unutmaýan Allah päkdir. Izzetiň Rabby bolan Rabbyň olaryň wasp edýän zatlaryndan päkdir. Resullara salam bolsun! Hamd älemleriň Rabby Allaha mahsusdyr."
@@ -2151,9 +2284,9 @@
   "Iftar": [
    {
     "ar": [
-     "يَا عَظ۪يمُ يَا عَظ۪يمُ! أَنْتَ إِلٰه۪ي لاَ إِلٰهَ غَيْرُكَ",
-     "اِغْفِرْ لِي الذَّنْبَ الْعَظ۪يمَ",
-     "فَإِنَّهُ لَا يَغْفِرُ الذَّنْبَ الْعَظ۪يمَ إِلَّا الْعَظ۪يمُ"
+     "يَا عَظٖيمُ يَا عَظٖيمُ! أَنْتَ إِلٰهٖي لاَ إِلٰهَ غَيْرُكَ",
+     "اِغْفِرْ لِي الذَّنْبَ الْعَظٖيمَ",
+     "فَإِنَّهُ لَا يَغْفِرُ الذَّنْبَ الْعَظٖيمَ إِلَّا الْعَظٖيمُ"
     ],
     "ok": "Ýä Azym, ýä Azym! Ente ilähi la ilähe gaýruk, igfir liz-zenbel-azym, fe innehu la ýagfiruz-zenbel-azyme illel-Azym.",
     "mn": "Eý Beýik Allah! Eý Beýik Allah! Meniň Ilähym diňe Sensiň, Senden başga hudaý ýokdur. Meniň uly günämi bagyşla, çünki uly günäni Beýikden (Senden) başga hiç kim bagyşlap bilmez."
@@ -2164,7 +2297,7 @@
     "mn": "Allahym! Palestinada we musulmanlaryň ýaşaýan ähli ýurtlarynda ejiz galan we zulum çekýän musulmanlara kömek et! Olaryň aýaklaryny berk et, kalplaryna güýç ber we kapyr kowma garşy olara kömek et! Eý islänini zor bilen etdirýän Allahym! Eý zalymlardan ar alýan Allahym! Eý älemleriň Rabby, doganlarymyza kömek et!"
    },
    {
-    "ar": "بِسْمِ اللّٰهِ ۞ وَالْحَمْدُ لِلّٰهِ ۞ اَللّٰهُمَّ لَكَ صُمْتُ ۞ وَعَلٰى رِزْقِكَ اَفْطَرْتُ ۞ وَعَلَيْكَ تَوَكَّلْتُ ۞ سُبْحَانَكَ وَبِحَمْدِكَ ۞ تَقَبَّلْ مِنّ۪ي ۞ اِنَّكَ اَنْتَ السَّم۪يعُ الْعَل۪يمُ ۞",
+    "ar": "بِسْمِ اللّٰهِ ۞ وَالْحَمْدُ لِلّٰهِ ۞ اَللّٰهُمَّ لَكَ صُمْتُ ۞ وَعَلٰى رِزْقِكَ اَفْطَرْتُ ۞ وَعَلَيْكَ تَوَكَّلْتُ ۞ سُبْحَانَكَ وَبِحَمْدِكَ ۞ تَقَبَّلْ مِنّٖي ۞ اِنَّكَ اَنْتَ السَّمٖيعُ الْعَلٖيمُ ۞",
     "ok": "Bismillahi wel-hamdu lillah. Allahumme leke sumtu we ala rizkyke eftartu, we aleýke tewekkeltu. Subhaneke we bi-hamdike, tekabbel minni, inneke entes-semiul-alim.",
     "mn": "Allahyň ady bilen, hamd Allaha mahsusdyr. Allahym! Seniň razylygyň üçin oraza tutdum, Seniň beren rysgyň bilen agzymy açdym we Saňa bil bagladym. Seni hamd bilen ähli kemçiliklerden päk tutýaryn. Orazamy kabul et! Hakykatdan-da, Sen hemme zady eşidýänsiň we bilýänsiň."
    }
@@ -2187,12 +2320,12 @@
   },
   {
    "eve": "2026-12-23",
-   "ad": "Istiftah gijesi",
-   "bel": "Rejebiň 15-nji gijesi",
+   "ad": "15-nji gije",
+   "bel": "",
    "gije": true,
-   "onden": null,
-   "tx": "",
-   "src": ""
+   "onden": 2,
+   "tx": "Şu gije Selmanyň (radyýallahu anh) rowaýat eden namazynyň aýyň ortasynda okalýan 10 rekagaty okalýar.",
+   "src": "el-Gunýe 1/329–330"
   },
   {
    "eve": "2026-12-24",
@@ -2226,14 +2359,14 @@
   "_bellik": "Günüň dogasy: Rejebiň N-nji güni → items[N-1] (soň aýlanýar). Arapça: kuran.diyanet.gov.tr (2026-12-12), harplar şrift üçin 06CC→064A/0649, 0656→06EA. Okalyşy we manysy (Diyanet mealinden türkmençä) — Claude, ulanyjy barlamaly.",
   "items": [
    {
-    "ar": "رَبَّنَا تَقَبَّلْ مِنَّاؕ اِنَّكَ اَنْتَ السَّم۪يعُ الْعَل۪يمُ ﴿١٢٧﴾",
+    "ar": "رَبَّنَا تَقَبَّلْ مِنَّاؕ اِنَّكَ اَنْتَ السَّمٖيعُ الْعَلٖيمُ ﴿١٢٧﴾",
     "ok": "Rabbena tekabbel minna, inneke entes-semiul-alim.",
     "mn": "Eý Rabbimiz! Bizden muny kabul et. Hakykatdan-da, Sen eşidýänsiň, bilýänsiň.",
     "src": "Bakara, 127",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَٓا اُمَّةً مُسْلِمَةً لَكَࣕ وَاَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَاۚ اِنَّكَ اَنْتَ التَّوَّابُ الرَّح۪يمُ ﴿١٢٨﴾",
+    "ar": "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَٓا اُمَّةً مُسْلِمَةً لَكَࣕ وَاَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَاۚ اِنَّكَ اَنْتَ التَّوَّابُ الرَّحٖيمُ ﴿١٢٨﴾",
     "ok": "Rabbena wej'alna muslimeýni leke we min zurriýýetina ummeten muslimeten lek, we erina menasikena we tub aleýna, inneke entet-tewwabur-rahim.",
     "mn": "Eý Rabbimiz! Bizi Saňa boýun egýänlerden et, nesilimizden hem Saňa boýun egýän bir ümmet çykar. Bize ybadat düzgünlerimizi görkez, tobamyzy kabul et. Hakykatdan-da, tobalary köp kabul edýän, örän rehimli diňe Sensiň.",
     "src": "Bakara, 128",
@@ -2247,28 +2380,28 @@
     "keep": 1
    },
    {
-    "ar": "رَبَّنَٓا اَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ اَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِر۪ينَؕ ﴿٢٥٠﴾",
+    "ar": "رَبَّنَٓا اَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ اَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرٖينَؕ ﴿٢٥٠﴾",
     "ok": "Rabbena efrig aleýna sabran we sebbit ekdamena wensurna alel-kawmil-kafirin.",
     "mn": "Eý Rabbimiz! Ýüregimizi sabyr bilen doldur, bize durnuklylyk ber, kapyr kowma garşy bize kömek et.",
     "src": "Bakara, 250",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَاۚ",
+    "ar": "رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَسٖينَٓا اَوْ اَخْطَاْنَاۚ",
     "ok": "Rabbena la tuahyzna in nesina ew ahta'na.",
     "mn": "Rabbimiz! Unutsak ýa-da ýalňyşsak, bizi jogapkär etme.",
     "src": "Bakara, 286",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَٓا اِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذ۪ينَ مِنْ قَبْلِنَاۚ",
+    "ar": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَٓا اِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذٖينَ مِنْ قَبْلِنَاۚ",
     "ok": "Rabbena we la tahmil aleýna ysran kema hameltehu alel-lezine min kablina.",
     "mn": "Eý Rabbimiz! Bizden öňkülere ýükleýşiň ýaly, bize-de agyr ýük ýükleme.",
     "src": "Bakara, 286",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِه۪ۚ وَاعْفُ عَنَّاࣞ وَاغْفِرْ لَنَاࣞ وَارْحَمْنَاࣞ اَنْتَ مَوْلٰينَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِر۪ينَ ﴿٢٨٦﴾",
+    "ar": "رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهٖۚ وَاعْفُ عَنَّاࣞ وَاغْفِرْ لَنَاࣞ وَارْحَمْنَاࣞ اَنْتَ مَوْلٰينَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرٖينَ ﴿٢٨٦﴾",
     "ok": "Rabbena we la tuhammilna ma la takate lena bih. Wa'fu anna, wagfir lena, warhamna. Ente mewlana fensurna alel-kawmil-kafirin.",
     "mn": "Eý Rabbimiz! Güýjümiziň ýetmejek zadyny-da bize ýükleme! Günälerimizden geç! Bizi bagyşla! Bize rehim et! Sen biziň Mewlamyzsyň. Kapyrlar toparyna garşy bize kömek et!",
     "src": "Bakara, 286",
@@ -2282,7 +2415,7 @@
     "keep": 1
    },
    {
-    "ar": "رَبَّنَٓا اِنَّكَ جَامِعُ النَّاسِ لِيَوْمٍ لَا رَيْبَ ف۪يهِؕ اِنَّ اللّٰهَ لَا يُخْلِفُ الْم۪يعَادَࣖ ﴿٩﴾",
+    "ar": "رَبَّنَٓا اِنَّكَ جَامِعُ النَّاسِ لِيَوْمٍ لَا رَيْبَ فٖيهِؕ اِنَّ اللّٰهَ لَا يُخْلِفُ الْمٖيعَادَࣖ ﴿٩﴾",
     "ok": "Rabbena inneke jamiun-nasi li-ýewmin la raýbe fih, innallahe la ýuhliful-miad.",
     "mn": "Rabbimiz! Gelmegine şübhe bolmadyk bir günde adamlary hökman jemleýän Sensiň. Allah hiç haçan wadasyndan dänmez.",
     "src": "Âl-i Imran, 9",
@@ -2296,14 +2429,14 @@
     "keep": 1
    },
    {
-    "ar": "رَبَّنَٓا اٰمَنَّا بِمَٓا اَنْزَلْتَ وَاتَّبَعْنَا الرَّسُولَ فَاكْتُبْنَا مَعَ الشَّاهِد۪ينَ ﴿٥٣﴾",
+    "ar": "رَبَّنَٓا اٰمَنَّا بِمَٓا اَنْزَلْتَ وَاتَّبَعْنَا الرَّسُولَ فَاكْتُبْنَا مَعَ الشَّاهِدٖينَ ﴿٥٣﴾",
     "ok": "Rabbena amenna bima enzelte wettebe'nar-resule faktubna meaş-şahidin.",
     "mn": "Rabbimiz! Iberen zadyňa iman getirdik we Pygambere eýerdik. Indi bizi şaýatlar bilen bile ýaz.",
     "src": "Âl-i Imran, 53",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَاِسْرَافَنَا ف۪ٓى اَمْرِنَا وَثَبِّتْ اَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِر۪ينَ ﴿١٤٧﴾",
+    "ar": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَاِسْرَافَنَا فٖٓى اَمْرِنَا وَثَبِّتْ اَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرٖينَ ﴿١٤٧﴾",
     "ok": "Rabbenagfir lena zunubena we israfena fi emrina we sebbit ekdamena wensurna alel-kawmil-kafirin.",
     "mn": "Eý Rabbimiz! Günälerimizi we işimizdäki çäkden aşmagymyzy bagyşla, aýaklarymyzy Seniň ýoluňda berk et, kapyrlar toparyna garşy bize ýeňiş ber!",
     "src": "Âl-i Imran, 147",
@@ -2317,63 +2450,63 @@
     "keep": 1
    },
    {
-    "ar": "رَبَّنَٓا اِنَّكَ مَنْ تُدْخِلِ النَّارَ فَقَدْ اَخْزَيْتَهُؕ وَمَا لِلظَّالِم۪ينَ مِنْ اَنْصَارٍ ﴿١٩٢﴾",
+    "ar": "رَبَّنَٓا اِنَّكَ مَنْ تُدْخِلِ النَّارَ فَقَدْ اَخْزَيْتَهُؕ وَمَا لِلظَّالِمٖينَ مِنْ اَنْصَارٍ ﴿١٩٢﴾",
     "ok": "Rabbena inneke men tudhylin-nare fekad ahzeýteh, we ma liz-zalimine min ensar.",
     "mn": "Eý Rabbimiz! Sen kimi dowzaha salsaň, hakykatdan-da, ony masgara edensiň. Zalymlaryň hiç kömekçisi ýokdur.",
     "src": "Âl-i Imran, 192",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَٓا اِنَّنَا سَمِعْنَا مُنَادِيًا يُنَاد۪ى لِلْا۪يمَانِ اَنْ اٰمِنُوا بِرَبِّكُمْ فَاٰمَنَّاࣗ رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَىِّـَٔاتِنَا وَتَوَفَّنَا مَعَ الْاَبْرَارِۚ ﴿١٩٣﴾",
+    "ar": "رَبَّنَٓا اِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادٖى لِلْاٖيمَانِ اَنْ اٰمِنُوا بِرَبِّكُمْ فَاٰمَنَّاࣗ رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَىِّـَٔاتِنَا وَتَوَفَّنَا مَعَ الْاَبْرَارِۚ ﴿١٩٣﴾",
     "ok": "Rabbena innena semi'na munadiýen ýunadi lil-imani en aminu bi-rabbikum fe-amenna. Rabbena fagfir lena zunubena we keffir anna seýýiatina we teweffena meal-ebrar.",
     "mn": "Eý Rabbimiz! Biz «Rabbiňize iman getiriň!» diýip imana çagyrýan bir çagyryjyny eşitdik we derrew iman getirdik. Eý Rabbimiz! Günälerimizi bagyşla, ýamanlyklarymyzy ört, janymyzy ýagşylar bilen bile al!",
     "src": "Âl-i Imran, 193",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا وَاٰتِنَا مَا وَعَدْتَنَا عَلٰى رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيٰمَةِؕ اِنَّكَ لَا تُخْلِفُ الْم۪يعَادَ ﴿١٩٤﴾",
+    "ar": "رَبَّنَا وَاٰتِنَا مَا وَعَدْتَنَا عَلٰى رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيٰمَةِؕ اِنَّكَ لَا تُخْلِفُ الْمٖيعَادَ ﴿١٩٤﴾",
     "ok": "Rabbena we atina ma weadtena ala rusulike we la tuhzina ýewmel-kyýameh, inneke la tuhliful-miad.",
     "mn": "Rabbimiz! Pygamberleriň arkaly wada beren zatlaryňy hem bize ber we kyýamat güni bizi masgara etme. Hakykatdan-da, Sen wadaňdan dänmersiň!",
     "src": "Âl-i Imran, 194",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَٓا اٰمَنَّا فَاكْتُبْنَا مَعَ الشَّاهِد۪ينَ ﴿٨٣﴾",
+    "ar": "رَبَّنَٓا اٰمَنَّا فَاكْتُبْنَا مَعَ الشَّاهِدٖينَ ﴿٨٣﴾",
     "ok": "Rabbena amenna faktubna meaş-şahidin.",
     "mn": "Rabbimiz! Iman getirdik, bizi hakykata şaýat bolanlar bilen bile ýaz.",
     "src": "Maide, 83",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا ظَلَمْنَٓا اَنْفُسَنَا وَاِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِر۪ينَ ﴿٢٣﴾",
+    "ar": "رَبَّنَا ظَلَمْنَٓا اَنْفُسَنَا وَاِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرٖينَ ﴿٢٣﴾",
     "ok": "Rabbena zalemna enfusena we in lem tagfir lena we terhamna lenekunenne minel-hasirin.",
     "mn": "Eý Rabbimiz! Biz özümize zulum etdik. Eger bizi bagyşlamasaň we bize rehim etmeseň, hökman zyýan çekenlerden bolarys.",
     "src": "A'raf, 23",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا لَا تَجْعَلْنَا مَعَ الْقَوْمِ الظَّالِم۪ينَࣖ ﴿٤٧﴾",
+    "ar": "رَبَّنَا لَا تَجْعَلْنَا مَعَ الْقَوْمِ الظَّالِمٖينَࣖ ﴿٤٧﴾",
     "ok": "Rabbena la tej'alna meal-kawmiz-zalimin.",
     "mn": "Eý Rabbimiz! Bizi zalymlar topary bilen bile etme!",
     "src": "A'raf, 47",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَٓا اَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِم۪ينَࣖ ﴿١٢٦﴾",
+    "ar": "رَبَّنَٓا اَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمٖينَࣖ ﴿١٢٦﴾",
     "ok": "Rabbena efrig aleýna sabran we teweffena muslimin.",
     "mn": "Eý Rabbimiz! Bize bol sabyr ber we janymyzy musulman hökmünde al!",
     "src": "A'raf, 126",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِلْقَوْمِ الظَّالِم۪ينَۙ ﴿٨٥﴾ وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِر۪ينَ ﴿٨٦﴾",
+    "ar": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِلْقَوْمِ الظَّالِمٖينَۙ ﴿٨٥﴾ وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِرٖينَ ﴿٨٦﴾",
     "ok": "Rabbena la tej'alna fitneten lil-kawmiz-zalimin. We nejjina bi-rahmetike minel-kawmil-kafirin.",
     "mn": "Eý Rabbimiz! Bizi zalymlar topary üçin synag serişdesi etme! Bizi Öz rehimiň bilen kapyrlar toparyndan halas et!",
     "src": "Ýunus, 85–86",
     "keep": 1
    },
    {
-    "ar": "رَبِّ اجْعَلْن۪ى مُق۪يمَ الصَّلٰوةِ وَمِنْ ذُرِّيَّت۪ىࣗ رَبَّنَا وَتَقَبَّلْ دُعَٓاءِ ﴿٤٠﴾ رَبَّنَا اغْفِرْ ل۪ى وَلِوَالِدَىَّ وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُࣖ ﴿٤١﴾",
+    "ar": "رَبِّ اجْعَلْنٖى مُقٖيمَ الصَّلٰوةِ وَمِنْ ذُرِّيَّتٖىࣗ رَبَّنَا وَتَقَبَّلْ دُعَٓاءِ ﴿٤٠﴾ رَبَّنَا اغْفِرْ لٖى وَلِوَالِدَىَّ وَلِلْمُؤْمِنٖينَ يَوْمَ يَقُومُ الْحِسَابُࣖ ﴿٤١﴾",
     "ok": "Rabbij'alni mukimes-salati we min zurriýýeti, Rabbena we tekabbel dua. Rabbenagfir li we li-walideýýe we lil-mu'minine ýewme ýekumul-hysab.",
     "mn": "Eý Rabbim! Meni we nesilimden geljekleri namazy yzygiderli okaýanlardan et. Eý Rabbimiz! Dogamy kabul et! Eý Rabbimiz! Hasap görüljek güni meni, ata-enemi we möminleri bagyşla!",
     "src": "Ibrahim, 40–41",
@@ -2387,7 +2520,7 @@
     "keep": 1
    },
    {
-    "ar": "رَبَّنَٓا اٰمَنَّا فَاغْفِرْ لَنَا وَارْحَمْنَا وَاَنْتَ خَيْرُ الرَّاحِم۪ينَۚ ﴿١٠٩﴾",
+    "ar": "رَبَّنَٓا اٰمَنَّا فَاغْفِرْ لَنَا وَارْحَمْنَا وَاَنْتَ خَيْرُ الرَّاحِمٖينَۚ ﴿١٠٩﴾",
     "ok": "Rabbena amenna fagfir lena warhamna we ente haýrur-rahimin.",
     "mn": "Rabbimiz! Biz iman getirdik, onda bizi bagyşla, bize rehim et! Sen rehim edýänleriň iň ýagşysysyň.",
     "src": "Mü'minun, 109",
@@ -2401,42 +2534,42 @@
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا هَبْ لَنَا مِنْ اَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ اَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّق۪ينَ اِمَامًا ﴿٧٤﴾",
+    "ar": "رَبَّنَا هَبْ لَنَا مِنْ اَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ اَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقٖينَ اِمَامًا ﴿٧٤﴾",
     "ok": "Rabbena heb lena min ezwajina we zurriýýatina kurrate a'ýunin wej'alna lil-muttakine imama.",
     "mn": "Rabbimiz! Bize gözümizi aýdyňlaşdyrjak ýanýoldaşlar we nesiller bagyşla we bizi takwalara öňbaşçy et!",
     "src": "Furkan, 74",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا وَسِعْتَ كُلَّ شَيْءٍ رَحْمَةً وَعِلْمًا فَاغْفِرْ لِلَّذ۪ينَ تَابُوا وَاتَّبَعُوا سَب۪يلَكَ وَقِهِمْ عَذَابَ الْجَح۪يمِ ﴿٧﴾ رَبَّنَا وَاَدْخِلْهُمْ جَنَّاتِ عَدْنٍࣙ الَّت۪ى وَعَدْتَهُمْ وَمَنْ صَلَحَ مِنْ اٰبَٓائِهِمْ وَاَزْوَاجِهِمْ وَذُرِّيَّاتِهِمْؕ اِنَّكَ اَنْتَ الْعَز۪يزُ الْحَك۪يمُۚ ﴿٨﴾",
+    "ar": "رَبَّنَا وَسِعْتَ كُلَّ شَيْءٍ رَحْمَةً وَعِلْمًا فَاغْفِرْ لِلَّذٖينَ تَابُوا وَاتَّبَعُوا سَبٖيلَكَ وَقِهِمْ عَذَابَ الْجَحٖيمِ ﴿٧﴾ رَبَّنَا وَاَدْخِلْهُمْ جَنَّاتِ عَدْنٍࣙ الَّتٖى وَعَدْتَهُمْ وَمَنْ صَلَحَ مِنْ اٰبَٓائِهِمْ وَاَزْوَاجِهِمْ وَذُرِّيَّاتِهِمْؕ اِنَّكَ اَنْتَ الْعَزٖيزُ الْحَكٖيمُۚ ﴿٨﴾",
     "ok": "Rabbena wesi'te kulle şeý'in rahmeten we ilmen fagfir lillezine tabu wettebeu sebileke we kyhim azabel-jahim. Rabbena we edhilhum jennati adninilleti weadtehum we men saleha min abaihim we ezwajihim we zurriýýatihim, inneke entel-azizul-hakim.",
     "mn": "Eý Rabbimiz! Seniň rehimiň we ylmyň ähli zady gurşap alýandyr. Onda toba edenleri we Seniň ýoluňa eýerenleri bagyşla, olary dowzah azabyndan gora! Rabbimiz! Olary hem, olaryň atalaryndan, ýanýoldaşlaryndan we nesillerinden ýagşy bolanlary hem wada beren Adn jennetleriňe giriz. Hakykatdan-da, Aziz we Hekim Sensiň!",
     "src": "Mü'min, 7–8",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا اغْفِرْ لَنَا وَلِاِخْوَانِنَا الَّذ۪ينَ سَبَقُونَا بِالْا۪يمَانِ وَلَا تَجْعَلْ ف۪ى قُلُوبِنَا غِلًّا لِلَّذ۪ينَ اٰمَنُوا رَبَّنَٓا اِنَّكَ رَؤُ𐻿فٌ رَح۪يمٌࣖ ﴿١٠﴾",
+    "ar": "رَبَّنَا اغْفِرْ لَنَا وَلِاِخْوَانِنَا الَّذٖينَ سَبَقُونَا بِالْاٖيمَانِ وَلَا تَجْعَلْ فٖى قُلُوبِنَا غِلًّا لِلَّذٖينَ اٰمَنُوا رَبَّنَٓا اِنَّكَ رَؤُ𐻿فٌ رَحٖيمٌࣖ ﴿١٠﴾",
     "ok": "Rabbenagfir lena we li-ihwaninellezine sebekuna bil-imani we la tej'al fi kulubina gyllan lillezine amenu, Rabbena inneke raufun rahim.",
     "mn": "Rabbimiz! Bizi we bizden öň iman bilen geçen doganlarymyzy bagyşla; kalplarymyzda iman getirenlere garşy hiç hili kine goýma! Rabbimiz! Hakykatdan-da, Sen örän şepagatly, örän rehimlisiň!",
     "src": "Haşr, 10",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَاِلَيْكَ اَنَبْنَا وَاِلَيْكَ الْمَص۪يرُ ﴿٤﴾ رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِلَّذ۪ينَ كَفَرُوا وَاغْفِرْ لَنَا رَبَّنَاۚ اِنَّكَ اَنْتَ الْعَز۪يزُ الْحَك۪يمُ ﴿٥﴾",
+    "ar": "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَاِلَيْكَ اَنَبْنَا وَاِلَيْكَ الْمَصٖيرُ ﴿٤﴾ رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِلَّذٖينَ كَفَرُوا وَاغْفِرْ لَنَا رَبَّنَاۚ اِنَّكَ اَنْتَ الْعَزٖيزُ الْحَكٖيمُ ﴿٥﴾",
     "ok": "Rabbena aleýke tewekkelna we ileýke enebna we ileýkel-masyr. Rabbena la tej'alna fitneten lillezine keferu wagfir lena Rabbena, inneke entel-azizul-hakim.",
     "mn": "Rabbimiz! Diňe Saňa bil bagladyk, Saňa ýüzlendik. Dolanyp barjak ýerimiz hem diňe Sensiň. Rabbimiz! Bizi inkär edýänler üçin synag serişdesi etme, bizi bagyşla! Eý Rabbimiz! Ýeke-täk ýeňiji we hikmet eýesi diňe Sensiň.",
     "src": "Mümtehine, 4–5",
     "keep": 1
    },
    {
-    "ar": "رَبَّنَٓا اَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَاۚ اِنَّكَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ ﴿٨﴾",
+    "ar": "رَبَّنَٓا اَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَاۚ اِنَّكَ عَلٰى كُلِّ شَيْءٍ قَدٖيرٌ ﴿٨﴾",
     "ok": "Rabbena etmim lena nurena wagfir lena, inneke ala kulli şeý'in kadir.",
     "mn": "Eý Rabbimiz! Nurumyzy biziň üçin tamamla, bizi bagyşla; çünki Sen ähli zada gadyrsyň.",
     "src": "Tahrim, 8",
     "keep": 1
    },
    {
-    "ar": "اَللّٰهُمَّ إِنّ۪ي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+    "ar": "اَللّٰهُمَّ إِنّٖي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
     "ok": "Allahumme inni es'eluke ilmen nafi'an, we rizkan taýýiben, we amelen mutekabbelen.",
     "mn": "Allahym! Senden peýdaly ylym, arassa we gowy rysk hem-de kabul edilen amal soraýaryn.",
     "src": "Ibn Maje, 925"

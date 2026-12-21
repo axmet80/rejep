@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0f4a3c">
 <style>.sec,.nt h1{font-variant-numeric:lining-nums!important}.prog{background:rgba(255,255,255,.08)!important}.cd{outline-color:rgba(201,162,39,.3)!important}.days i.now{outline-color:#fff!important}</style>
 <style>
-@font-face{font-family:"Scheherazade New";src:url(fonts/scheherazade-ar.woff2) format("woff2");font-weight:400 700;font-display:swap;size-adjust:88%}
+@font-face{font-family:"Amasya";src:url(fonts/amasya-ar.ttf) format("truetype");font-weight:400 700;font-display:swap;size-adjust:104%}
 @font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/ebg.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/ebg-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"EB Garamond";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/ebg-i.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -21,7 +21,7 @@
    IDEA   doga kitapçasy: evradimahmudiyye.com-yň bezegi, emma öz ýaşyl-altyn reňklerimiz
    PICTURE altyn goşa çarçuwaly kartoçkalar, burçlarda ✦, tegelek monjuklar
    COLOUR  ýaşyl #0f4a3c, altyn #c9a227, ak kartoçkalar
-   TYPE   EB Garamond (tekst), Cormorant Garamond (sözbaşy), Scheherazade New (arapça; ähli Kuran belgileri bar)
+   TYPE   EB Garamond (tekst), Cormorant Garamond (sözbaşy), Amasya (arapça; Diyanetiň Kuran şrifti, ähli belgileri bar)
    LAYOUT bir sütün, telefon üçin; giň ekranda ortada 640px */
 :root{color-scheme:dark;
 --bg:#0b3a2f;--card:#12523f;--ink:#f2f5f1;--mut:#bcd3c7;
@@ -86,7 +86,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .b.dg{width:48px;padding:0;border:1.5px solid var(--gold);color:var(--gold);display:inline-flex;align-items:center;justify-content:center}
 .b.dg svg{width:26px;height:26px}
 .fwn{text-align:center;margin:10px 0 4px;padding:8px 10px;border:1px solid var(--line);border-radius:12px}
-.fwa{font-family:"Scheherazade New",serif;font-size:calc(28px*var(--z,1));line-height:1.8;margin:0}
+.fwa{font-family:"Amasya",serif;font-size:calc(28px*var(--z,1));line-height:1.8;margin:0}
 .fwt{font-size:calc(19px*var(--z,1));font-weight:600;margin:0}.fwt b{color:var(--gold)}
 .b.dg.dn{background:var(--gold);color:var(--goldink)}
 
@@ -105,7 +105,7 @@ main{padding:4px max(14px,env(safe-area-inset-right)) max(40px,env(safe-area-ins
 .hd h3{font:600 19px/1.3 var(--serif);margin:0}
 .pill{flex:none;font:600 12px var(--sys);padding:3px 10px;border-radius:999px;border:1px solid var(--gold);color:var(--green2);white-space:nowrap}
 .note{font-size:15px;font-style:italic;color:var(--mut);margin:6px 0 0}
-.ar{font-family:"Scheherazade New",serif;direction:rtl;unicode-bidi:plaintext;text-align:justify;text-align-last:center;line-height:2.05;margin:10px 0 4px;padding:6px 10px;border:1px solid var(--line);border-radius:12px;font-size:calc(24.8px*var(--z,1))}
+.ar{font-family:"Amasya",serif;direction:rtl;unicode-bidi:plaintext;text-align:justify;text-align-last:center;line-height:2.05;margin:10px 0 4px;padding:6px 10px;border:1px solid var(--line);border-radius:12px;font-size:calc(24.8px*var(--z,1))}
 .ar span{display:inline}.ar span+span::before{content:" "}
 .ok{font-style:italic;margin:10px 0 4px;font-size:calc(18px*var(--z,1));line-height:1.6}
 body.okm .ar{display:none}body:not(.okm) .ok{display:none}
@@ -180,7 +180,7 @@ body:not(.okm) .ok.ok1{display:block}
 .tsd{display:flex;justify-content:center;gap:6px;margin:2px 0 4px}.tsd i{width:9px;height:9px;border-radius:9px;border:1px solid var(--gold)}.tsd i.on{background:var(--gold)}
 #tsb .ar>span{display:block;text-align:center;margin-bottom:6px}
 #tsb .ar{text-align:center}
-#tsb .eb{text-align:center;direction:rtl;font-family:"Scheherazade New",serif;font-size:calc(13.5px*var(--z,1));white-space:normal;color:var(--gold);opacity:.85;margin:0 0 2px;line-height:1.8}   /* Kurandan öň: Euzu-Besmele, kiçi harplar */
+#tsb .eb{text-align:center;direction:rtl;font-family:"Amasya",serif;font-size:calc(13.5px*var(--z,1));white-space:normal;color:var(--gold);opacity:.85;margin:0 0 2px;line-height:1.8}   /* Kurandan öň: Euzu-Besmele, kiçi harplar */
 .tsimg{display:block;width:100%;height:auto;border-radius:10px;margin:4px 0 8px}
 body.okm #tsb .ar.keep{display:block}
 #tsb{position:relative}.mdc{position:absolute;margin:0!important;color:#ff5a4e!important;pointer-events:none}
@@ -253,7 +253,7 @@ const WEEK=['Ýekşenbe','Duşenbe','Sişenbe','Çarşenbe','Penşenbe','Anna','
 const MONTHS=['Muharram','Sapar','Rebiulewwel','Rebiulahyr','Jumadelula','Jumadelahyr','Rejep','Şagban','Remezan','Şewwal','Zulkada','Zulhijje'];
 const $=id=>document.getElementById(id);
 const W=$('W'),DONE=$('done');
-let DATA=null,NI=0,S={},G={},ITEMS=[];const ZK=new Set(['MI','MA']);
+let DATA=null,NI=0,S={},G={},ITEMS=[];const ZK=new Set(['MI','MA','AZ']);
 const zk=k=>ZK.has(String(k).replace(/^o_/,''));   // "o_" — düýnden galan (Ýassa çenli) bölümler
 
 /* ---------- ýatda saklamak ---------- */
@@ -326,6 +326,9 @@ function fillDays(){
     store:m===7?'rejep'+y+'-gun'+(hd-1):'rejep'+y+'-'+pad(m)+'-gun'+hd,planTitle:'Günüň plany',secs:[],items:[]});
   }
  }
+ // upto: aýratyn gijäniň zady soňky günlerde hem (upto-njy güne çenli) birinji görkezilýär; once — bir gezek okalýar
+ raw.forEach(r=>(r.items||[]).filter(it=>it.upto).forEach(it=>{const s=(r.secs||[]).find(z=>z.k===it.sec);
+  out.forEach(p=>{if(p.hm!==r.hm||p.hd<=r.hd||p.hd>it.upto)return;p.items=[Object.assign({},it,{carry:1})].concat(p.items);if(s&&!p.secs.some(z=>z.k===s.k))p.secs=p.secs.concat(s)})}));
  DATA.nights=out;
 }
 function pickNight(){const te=todayEve();const i=DATA.nights.findIndex(n=>pd(n.eve)>=te);return i<0?DATA.nights.length-1:i}
@@ -376,6 +379,7 @@ function partH(it,p,k){
 function cardH(it){
  if(it.id==='zikr')return zikrH();
  let h='<article class="cd" id="c-'+it.id+'"><div class="hd"><h3>'+esc(it.t)+'</h3>'+(it.pill?'<span class="pill">'+esc(it.pill)+'</span>':'')+'</div>';
+ if(it.top)h+='<p class="note">'+esc(it.top)+'</p>';   // ady bilen fazilediň arasyndaky setir
  if(it.faz)h+='<p class="faz">'+esc(it.faz.t)+' <small>('+esc(it.faz.by||'Evrâd-ı Mahmûdiyye, '+it.faz.src)+')</small></p>';
  if(it.note)h+='<p class="note">'+esc(it.note)+'</p>';
  if(it.rk)h+=it.rk.map(([l,s])=>'<div class="rk"><b>'+esc(l)+'</b><div class="su">'+s.map(([n,c])=>'<span>'+esc(n)+' <i>×'+c+'</i></span>').join('')+'</div></div>').join('');
@@ -415,7 +419,8 @@ function baseSecs(n){const T=DT(n),bd=iso(dayD(n));
 function itemsOf(n){const T=DT(n),ks=baseSecs(n).map(s=>s.k),bd=iso(dayD(n));TK={};
  const tim=(T?T.items:[]).map(it=>{TK[it.id]={dk:bd,base:it.id};return it});
  const old=ks.some(k=>k.startsWith('o_'))?DT(DATA.nights[NI-1]).items.filter(i=>ks.includes('o_'+i.sec)).map(i=>{const id='o_'+i.id;TK[id]={dk:n.eve,base:i.id};return Object.assign({},i,{id,sec:'o_'+i.sec})}):[];
- return old.concat(tim,n.items).map((x,i)=>[x,i]).sort((a,b)=>ks.indexOf(a[0].sec)-ks.indexOf(b[0].sec)||a[1]-b[1]).map(a=>a[0])}
+ const own=n.items.filter(it=>{if(it.once)TK[it.id]={dk:'once-'+n.hy,base:it.once};return !(it.carry&&isDone(it))});
+ return old.concat(tim,own).map((x,i)=>[x,i]).sort((a,b)=>ks.indexOf(a[0].sec)-ks.indexOf(b[0].sec)||a[1]-b[1]).map(a=>a[0])}
 function secsOf(n){const s=baseSecs(n),Z=zikrInfo(),f=fwInfo();if(Z||f)s.unshift({k:'Z',label:'Gün dowamynda',w:'Gün dowamynda',p:[f?'Fatiha wirdi ×'+f.n:'',Z?'Günüň zikri ×100':'',Z&&Z.m.wird?'Günüň wirdi':''].filter(Boolean).join(' · ')});return s}
 const isDone=it=>st(it.id).d;
 /* ---------- namaz wagtlary: häzirki namaz, galan wagt, bölümleriň wagty ---------- */
@@ -494,7 +499,7 @@ function plan(){
   const ok=s.k==='Z'?zOk():its.every(isDone),W=secWin(s),tm=W?W.text:'';
   return '<button class="pr'+(ok?' ok':'')+(secNow(s)?' cur':'')+'" data-go="'+s.k+'"><span class="w">'+esc(s.w)+(tm?'<b>'+tm+'</b>':'')+'</span><span class="t">'+esc(s.p||'')+'</span><span class="ck">'+(ok?'✓':'○')+'</span></button>';
  };
- const all=secsOf(n).filter(s=>s.w),zs=['MI','Z','MA'].map(k=>all.find(s=>s.k===k)).filter(Boolean);
+ const all=secsOf(n).filter(s=>s.w),zs=['AZ','MI','Z','MA'].map(k=>all.find(s=>s.k===k)).filter(Boolean);
  const or=all.filter(s=>s.old).map(row).join(''),yr=TT(n.eve);
  const nr=all.filter(s=>s.k!=='Z'&&!s.old&&!zk(s.k)).map(row).join(''),zr=zs.map(row).join('');
  const rows=(or?'<div class="pold"><p class="pg">Düýnden galan · Ýassa çenli'+(yr?' ('+yr[5]+')':'')+'</p>'+or+'</div>':'')+(nr?'<p class="pg">Namazlar</p>'+nr:'')+(zr?'<p class="pg">Zikrler</p>'+zr:'');
@@ -543,7 +548,7 @@ function zsec(k){const s=secsOf(night()).find(z=>z.k===k);const its=ITEMS.filter
 // Rejebiň belli bir güni üçin doga (months.gun_doga, hd): bütin gün ýokarda durýar, düwme ýok
 function gunDoga(m){return (m.gun_doga||[]).filter(x=>x.hd===night().hd).map(x=>'<article class="cd"><div class="hd"><h3>'+esc(x.t)+'</h3></div>'+(x.sub?'<p class="note">'+esc(x.sub)+'</p>':'')+txt(x)+(x.src?'<p class="src">Çeşme: '+esc(x.src)+'</p>':'')+'</article>').join('')}
 function renderG(){
- const Z=zikrInfo(),m=MD(night().hy,night().hm)||{};let h=gunDoga(m)+zsec('o_MA')+zsec('MI');
+ const Z=zikrInfo(),m=MD(night().hy,night().hm)||{};let h=gunDoga(m)+zsec('o_MA')+zsec('AZ')+zsec('MI');
  const f=fwInfo();if(Z||f)h+='<div class="sec">Günüň zikri</div>'+(f?fwH(f):'')+(Z?zikrH():'');
  if(Z&&Z.m.wird)h+='<div class="sec">Günüň wirdi</div>'+wirdH(Z);
  h+=zsec('MA');
@@ -691,7 +696,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=51;
+const VER=53;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
@@ -744,7 +749,7 @@ function draw(top){
  if(!S.length){$('tsh').innerHTML='';$('tsb').innerHTML='<p class="tsno">Bu namaz üçin zikirler entek goşulmady.</p>';$('tsf').innerHTML='';return}
  const s=S[i],v=c[i]||0,last=i===S.length-1;
  $('tsh').innerHTML=S.length>1?'<div class="tsd">'+S.map((_,j)=>'<i class="'+(j<=i?'on':'')+'"></i>').join('')+'</div><p class="tsn">'+(i+1)+' / '+S.length+'</p>':'';
- const one=s=>(s.ar&&s.eb?'<p class="eb" lang="ar">'+(typeof s.eb==='string'?esc(s.eb):/^بِسْمِ/.test([].concat(s.ar)[0])?'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ ۞':'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ ۞ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ ۞')+'</p>':'')+(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'')+(s.src?'<p class="src">'+esc(s.src)+'</p>':'');   // bir tekst: Euzu-Besmele, arapça, okalyşy, manysy, çeşme
+ const one=s=>(s.ar&&s.eb?'<p class="eb" lang="ar">'+(typeof s.eb==='string'?esc(s.eb):/^بِسْمِ/.test([].concat(s.ar)[0])?'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجٖيمِ ۞':'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجٖيمِ ۞ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحٖيمِ ۞')+'</p>':'')+(s.ar?'<p class="ar'+(s.keep?' keep':'')+'" lang="ar">'+[].concat(s.ar).map(l=>'<span>'+esc(l)+'</span>').join('')+'</p>':'')+(s.ok?'<p class="ok">'+[].concat(s.ok).map(esc).join('<br>')+'</p>':'')+(s.mn?'<p class="mn">'+[].concat(s.mn).map(esc).join('<br>')+'</p>':'')+(s.src?'<p class="src">'+esc(s.src)+'</p>':'');   // bir tekst: Euzu-Besmele, arapça, okalyşy, manysy, çeşme
  $('tsb').innerHTML=(s.img?'<img class="tsimg" src="'+esc(s.img)+'" alt="'+esc(s.alt||'')+'">':'')+(s.parts?s.parts.map(one).join('<p class="forn">۞</p>'):one(s));
  if(top)$('tsb').scrollTop=0;requestAnimationFrame(refit);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(refit));
  $('tsf').innerHTML=(s.n?'<button class="cnt'+(v>=s.n?' full':'')+'" id="tsc">'+v+' <small>/ '+s.n+'</small></button>':'')+
