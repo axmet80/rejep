@@ -31,7 +31,7 @@
 
 **Впереди (сначала обсудить)**
 - Джума (плашка «Bu gün Juma», строка «Ijabat sagaty»): 17.12 пользователь сказал «отложим», срок не назвал.
-- С 21.12: 15-я ночь İstiftah (вечер 23.12). С 22.12: 15-й день (24.12) и 10 rekagat Сельмана.
+- 15-я ночь İstiftah (вечер 23.12): карточка Сельмана утверждена (см. запись 21.12), остальное обсуждаем. С 22.12: 15-й день (24.12).
 - С 2.01: Miraj (вечер 4.01, день 5.01). Около 6.01: последние 10 rekagat Сельмана.
 - При продолжении сайта на Şaban: перенести туда и салават четверга.
 - Şaban, Berat gijesi: дуа «haýyrly takdyr üçin» (то же, что на 10 Rejep, `gun_doga`) — 300 gezek; «her istediğini Allah yerine getirir» (Veliyüddîn er-Ruhâvî, Fezâilü’l-eyyâm, Reşid Efendi 156, v. 195). Сначала обсудить с пользователем.
@@ -51,6 +51,8 @@
 - Если какой-то сайт из облака не открывается, так и сказать и попросить пользователя прислать текст или снимок. По памяти не писать.
 
 ## Записи (новые сверху)
+
+- **21.12, дома:** 15-я ночь (вечер 23.12) — утверждена карточка (в код ещё не внесена, ждёт «делай»/«публикуй»): **Selmanyň (radyýallahu anh) rowaýat eden namazy · aýyň ortasynda okalýan 10 rekagat**, 5 salam; строка «Selmandan (radyýallahu anh) rowaýat edilen 30 rekagat: 10-sy aýyň başynda, 10-sy ortasynda, 10-sy ahyrynda. Bu gün — 2-nji 10.»; фазилет как хадис («Selmandan… Resulullah (sallallahu aleýhi we sellem) oňa şeýle buýurdy: «Eý Selman! …günälerini pozar… Jebraýyl maňa muny habar berdi we: „Ýa Muhammed! Bu namaz siz bilen müşrikleriň we münafyklaryň arasynda alamatdyr…“ diýdi.»», подпись «Abdulkadir Geýlany, el-Gunýe 1/329–330»); Fatiha 1 · Yhlas 3 · Kafirun 3; дуа «…lem ýettehiz sahybeten we la weleda» (источник cubbeliahmethoca.com.tr, статья о 30 rekagat), перед дуа «…soňra eller ýüze sürülýär», без manysy. Показ: первой в «Agşam namazyndan soň» с 15-й ночи до 20 Rejep (вечер 28.12), после «Dogany okadym» скрывается (нужна правка кода, v52). Последняя треть — так же, ближе к 21 Rejep. Дальше обсуждаем остальное на 15-ю ночь.
 
 - **21.12, дома:** решение пользователя: всё оставляем как есть (грамматических ошибок нет; «…آلِ مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَآلِهِ» и «فَأَصْلِحْ» не меняем).
 - **21.12, дома:** сверка 111 арабских текстов (не Коран) с evradimahmudiyye (vird v1–v32): ошибок в буквах нет, различия только в написании (اَللّٰهُمَّ/اللَّهُمَّ, хамза). У источника 2 опечатки (غِرَةٍ, وَلرُّكْنِ) — у нас верно. Под вопросом: «Günüň 2 rekagaty» конец салавата «…وَعَلٰى آلِ مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَآلِهِ» (آل дважды); Agşam 6/6 «فَأَصْلِحْ» (в хадисе обычно без فَ). Тексты без источника у evradimahmudiyye — список дан пользователю.
