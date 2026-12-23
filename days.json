@@ -2187,6 +2187,10 @@
     "bile": 1,
     "ar": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
     "ok": "Rabbij'alni mukimes-salati we min zurriýýeti, Rabbena we tekabbel dua."
+   },
+   {
+    "ar": "أَسْتَغْفِرُ اللّٰهَ الْعَظِيمَ الَّذِي لَا إِلٰهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ تَوْبَةَ عَبْدٍ ظَالِمٍ لِنَفْسِهِ لَا يَمْلِكُ لِنَفْسِهِ ضَرًّا وَلَا نَفْعًا وَلَا مَوْتًا وَلَا حَيَاةً وَلَا نُشُورًا",
+    "ok": "Estagfirullahel-azymel-lezi la ilahe illa huwel-haýýel-kaýýume we etubu ileýhi tewbete abdin zalimin li-nefsih, la ýemliku li-nefsihi darran we la nef'an we la mewten we la haýaten we la nuşura."
    }
   ],
   "Ikindi": [
@@ -2726,6 +2730,17 @@
     "Ýokarda aýdylan fazyletleriň mislisi bilen birlikde on esse sylag oňa ihsan edilýär. Bu kişi Allah Tagalanyň günälerini sogaplara öwürýän kişilerindendir.»"
    ],
    "src": "Receb risalesinden"
+  },
+  {
+   "id": "rejep-yasin",
+   "date": "2026-12-24",
+   "ad": "Rejepde Ýasin okamak",
+   "tx": [
+    "Äşeden (radyýallahu anha) rowaýat edilen hadys-y şerifde Resulullah (sallallahu aleýhi we sellem) şeýle buýurdy:",
+    "«Kim Rejep aýynda ertir namazyndan soň bir gezek Ýasin süresini okasa,",
+    "Allah Tagala ol adamyň elli ýyllyk günäsini bagyşlar we kabyr azabyny ondan sowar.»"
+   ],
+   "src": "Muhammed ibn Hatiruddin, el-Jewahirul-hams, sah. 55"
   }
  ],
  "_bellik_fazilet": "fazilet: ulanyjy iberýär (türkçe), Claude türkmençä terjime edýär. Her tekst bir gezek görkezilýär (date-den başlap, günde biri)."
