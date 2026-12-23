@@ -54,6 +54,7 @@
 
 ## Записи (новые сверху)
 
+- **23.12, дома:** план дня, решение пользователя: **порядок по хиджри — сначала ночь, потом день**. Макет показан, **в файлы не внесено**, ждёт «делай» (правка `index.html`, v55). Вместо «Namazlar»/«Zikrler»: «Şu gije» (Agşamdan soň, Gije) и «Gündiz · Penşenbe, 24 dekabr» (Irden, Işrak, Günüň 2 rekagaty, Gün dowamynda, Ikindiden soň, Agşam, Iftar). «Düýnden galan» сверху, но только пока есть неотмеченное (исправляет пустую рамку). В обычные дни без группы «Şu gije».
 - **23.12, дома:** фазилет **«Rejepde Ýasin okamak»** (картинка пользователя; выбрал вариант «окном Fazilet»). Показан, **не внесён**, ждёт «публикуй». `date` 2026-12-24 (до Agşam 24.12; если позже — сдвинуть), `id` rejep-yasin, `tx`: «Äşeden (radyýallahu anha) rowaýat edilen hadys-y şerifde Resulullah (sallallahu aleýhi we sellem) şeýle buýurdy:» / «Kim Rejep aýynda ertir namazyndan soň bir gezek Ýasin süresini okasa,» / «Allah Tagala ol adamyň elli ýyllyk günäsini bagyşlar we kabyr azabyny ondan sowar.» `src`: «Muhammed ibn Hatiruddin, el-Jewahirul-hams, sah. 55».
 - **23.12, дома:** найдено на снимке iPhone: когда в «Düýnden galan» всё отмечено, строки прячутся, а пустая рамка с заголовком остаётся. Не исправлено, предложено пользователю (правка `index.html`, нужна v55).
 - **23.12, дома:** «Öýle namazyndan soň», **карточка 5**, истигфар (картинка пользователя; Safûrî, Nüzhetü'l-mecâlis 1/140; читать между Öýle и Ikindi в Rejep, Şaban и Ramazan — после Рамазана убрать). Макет показан, **в файлы не внесено**, ждёт «делай»/«публикуй»:
