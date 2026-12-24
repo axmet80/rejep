@@ -133,8 +133,7 @@
       "k": "IS",
       "label": "Işrak",
       "w": "Işrak",
-      "p": "Işraga çenli zikrler",
-      "tes": "Işraga çenli zikrler",
+      "info": 1,
       "win": [
        "Gün+30",
        "Gün+30"
