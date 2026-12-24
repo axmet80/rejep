@@ -482,14 +482,17 @@ function tick(){if(!DATA||BG)return;
  if(hOf(add(todayEve(),1)).i!==CUR){const k=night().key,was=NI===TI;fillDays();TI=pickNight();const j=DATA.nights.findIndex(n=>n.key===k);show(was||j<0?TI:j);return}   // täze aý
  const ti=pickNight();if(TI!=null&&ti!==TI&&NI===TI){TI=ti;show(ti);return}   // Agşam geldi — täze gün
  TI=ti;const oo=oldOn();if(oo!==OO){OO=oo;render()}                         // Ýassy geldi — düýnki bölümler aýrylýar
- times();plan();document.querySelectorAll('.sec[id]').forEach(el=>{const s=secsOf(night()).find(z=>'s-'+z.k===el.id);el.classList.toggle('now',!!(s&&secNow(s)))})}
+ header();plan();document.querySelectorAll('.sec[id]').forEach(el=>{const s=secsOf(night()).find(z=>'s-'+z.k===el.id);el.classList.toggle('now',!!(s&&secNow(s)))})}
 setInterval(tick,30000);
+// aýratyn gijäniň gündizi: şu gün Ertirden Agşama çenli at «N-nji güni» bolýar
+const gunduz=n=>{if(n.plain||!/gijesi$/.test(n.title)||!isToday())return false;const D=dayD(n),t=TT(D);return !!t&&new Date()>=at(D,t[0])};
+const titleOf=n=>gunduz(n)?GEN[n.hm-1]+' '+ORD(n.hd)+' güni':n.title;
 function header(){
  const n=night(),p=DATA.nights[NI-1],x=DATA.nights[NI+1],e=pd(n.eve);
- $('nT').textContent=n.title;
+ $('nT').textContent=titleOf(n);
  const D=dayD(n);
- $('nS').textContent=n.plain?fmt(e)+' agşamy – '+WEEK[D.getDay()]+', '+fmt(D)+' · '+n.hd+' '+MONTHS[n.hm-1]:WEEK[e.getDay()]+', '+fmt(e)+' agşamy · '+n.hd+' '+MONTHS[n.hm-1];
- document.title=n.title;
+ $('nS').textContent=n.plain||gunduz(n)?fmt(e)+' agşamy – '+WEEK[D.getDay()]+', '+fmt(D)+' · '+n.hd+' '+MONTHS[n.hm-1]:WEEK[e.getDay()]+', '+fmt(e)+' agşamy · '+n.hd+' '+MONTHS[n.hm-1];
+ document.title=titleOf(n);
  $('pv').disabled=!p;$('nx').disabled=!x;
  const lb=z=>(z.plain?'':'<b class="sp">✦</b> ')+esc(z.short)+'<br>'+shortD(z.plain?dayD(z):pd(z.eve));
  $('pvl').innerHTML=p?lb(p):'';
@@ -520,14 +523,14 @@ function plan(){
  const grp=(g,t)=>{const r=all.filter(s=>!s.old&&secG(s)===g).sort((a,b)=>o(a)-o(b)).map(row).filter(Boolean);return r.length?'<div class="pgr'+(und(r)?'':' done')+'"><p class="pg">'+t+'</p>'+r.join('')+'</div>':''};
  const day=d=>'Gündiz · '+WEEK[d.getDay()]+', '+fmt(d);
  const rows=(und(or)?'<div class="pold"><p class="pg">Düýnden galan · Ýassa çenli'+(yr?' ('+yr[5]+')':'')+'</p>'+or.join('')+'</div>':'')+grp(0,day(e))+grp(1,fst?'Şu gije':'Gije')+grp(2,day(D));
- $('plan').hidden=!rows;$('plan').innerHTML='<h2>'+esc(n.planTitle||'Plan')+'</h2>'+rows;
+ $('plan').hidden=!rows;$('plan').innerHTML='<h2>'+esc(gunduz(n)?'Günüň plany':n.planTitle||'Plan')+'</h2>'+rows;
 }
 window.plan=()=>{try{plan()}catch(e){}};
 function zOk(){const Z=zikrInfo(),f=fwInfo();return (!Z||zv(Z.date)>=100&&(!Z.m.wird||wDone(Z.date)))&&(!f||zv(f.k)>=f.n)}
 function render(){
  const n=night(),secs=secsOf(n);ITEMS=itemsOf(n);let h='',last='';
  ITEMS.forEach(it=>{if(isDone(it)||zk(it.sec))return;if(it.sec!==last){const s=secs.find(z=>z.k===it.sec)||{label:it.sec};const W=s.win?secWin(s):null;h+='<div class="sec'+(s.big?' big':'')+(s.win&&secNow(s)?' now':'')+'" id="s-'+s.k+'"><span>'+esc(s.label)+(W?'<small class="tw">'+W.text+'</small>':'')+'</span></div>';last=it.sec}h+=cardH(it)});
- W.innerHTML=h||(ITEMS.some(i=>!zk(i.sec))?'':'<div class="cd empty">Bu gün üçin aýratyn namaz ýok.</div>')||(n.plain?'<div class="cd empty">Şu günüň hemmesi okaldy.<br>Allah kabul etsin.</div>':'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>');
+ W.innerHTML=h||(ITEMS.some(i=>!zk(i.sec))?'':'<div class="cd empty">Bu gün üçin aýratyn namaz ýok.</div>')||(n.plain||gunduz(n)?'<div class="cd empty">Şu günüň hemmesi okaldy.<br>Allah kabul etsin.</div>':'<div class="cd empty">Şu gijäniň hemmesi okaldy.<br>Allah kabul etsin.</div>');
  $('prog').style.display=ITEMS.length?'':'none';
  const dn=ITEMS.filter(isDone);
  $('ptxt').textContent=dn.length+' / '+ITEMS.length+' okaldy';
@@ -716,7 +719,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=57;
+const VER=58;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
