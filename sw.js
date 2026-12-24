@@ -1,5 +1,5 @@
 // Rejep sahypasy: internet ýok wagty hem açylmagy üçin
-const C='rejep-v61';
+const C='rejep-v62';
 const FILES=['./','./index.html','./fonts/amasya-ar.ttf','./fonts/ebg.woff2','./fonts/ebg-ext.woff2','./fonts/ebg-i.woff2','./fonts/ebg-i-ext.woff2','./fonts/corm-700.woff2','./fonts/corm-700-ext.woff2','./manifest.json','./icons/icon-180.png','./icons/icon-192.png','./icons/icon-512.png','./days.json','./masyn.html','./masyn.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});
