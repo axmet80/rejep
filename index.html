@@ -228,7 +228,7 @@ body:not(.okm) .ok.ok1{display:block}
 body.okm #tsb .ar.keep{display:block}
 #tsb{position:relative}.mdc{position:absolute;margin:0!important;color:#ff5a4e!important;pointer-events:none}
 #tsb .ar{font-size:calc(34px*var(--z,1)*var(--k,1))}#tsb .ok{font-size:calc(24px*var(--z,1)*var(--k,1))}#tsb .mn{font-size:calc(16px*var(--z,1)*var(--k,1))}
-.b.tsfz{flex:none;width:54px;height:54px;padding:0;border:1.5px solid var(--gold);border-radius:999px;color:var(--gold);display:inline-flex;align-items:center;justify-content:center}.tsfz svg{width:40px;height:34px}.tsfz text{font-family:"Amasya",serif}
+.b.tsfz{flex:none;width:54px;height:54px;padding:0;border:1.5px solid var(--gold);border-radius:999px;color:var(--gold);display:inline-flex;align-items:center;justify-content:center}.tsfz svg{width:40px;height:34px}#tbfz{position:absolute;top:12px;left:12px;z-index:2;width:50px;height:50px;min-height:0;background:var(--card)}#tbfz[hidden]{display:none}.tsfz text{font-family:"Amasya",serif}
 .fzt{font-size:14px;color:var(--gold)}.fzb p{margin:0 0 10px;font-size:calc(19px*var(--z,1));line-height:1.5}.fzb .fzn{text-align:center;font-style:italic;color:var(--gold)}.fzb .src{font-size:13px}.fzb .fzm{border-top:1px solid var(--line);padding-top:10px;color:var(--mut)}.fzm b{display:block;font:600 13px var(--sys);color:var(--gold)}
 .tsno{padding:24px 8px;text-align:center;font:15px var(--sys);color:var(--mut)}
 /* Tesbih — uly hasaplaýjy (tutuş ekran) */
@@ -828,7 +828,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=62;
+const VER=63;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
@@ -845,7 +845,7 @@ setInterval(()=>{if(document.visibilityState==='visible')fresh()},600000);
 <script data-goatcounter="https://rejep.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <div id="snt" hidden></div>
 <div class="fs" id="np" hidden role="dialog" aria-labelledby="npt"><div class="fcard"><button class="fsx" id="npx" aria-label="Ýap">✕</button><p id="npt"></p><div id="npn" aria-live="polite"></div><div id="npv"></div><div class="npk"><button data-np="1">1</button><button data-np="2">2</button><button data-np="3">3</button><button data-np="4">4</button><button data-np="5">5</button><button data-np="6">6</button><button data-np="7">7</button><button data-np="8">8</button><button data-np="9">9</button><button data-np="&lt;" aria-label="Poz">⌫</button><button data-np="0">0</button><button data-np="g" id="npg">+ Goş</button></div><label class="kzw" id="npc" hidden><input type="checkbox" id="npj">Diňe «Jemi» sanyna (öňki günlerde okanym)</label><button class="b gbig" data-np="u" id="npu">Yzyna al</button><button class="b gbig" data-np="a" id="npa">✓ Hemmesini okadym</button></div></div>
-<div class="fs" id="tb" hidden><div class="fcard"><button class="fsx" id="tbx" aria-label="Ýap">✕</button><p class="fttl">Tesbih</p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="tbb"></div><div id="tbf"></div></div></div>
+<div class="fs" id="tb" hidden><div class="fcard"><button class="fsx" id="tbx" aria-label="Ýap">✕</button><button class="b tsfz" id="tbfz" data-tb="fz" aria-label="Fazyleti we manysy" title="Fazyleti we manysy" hidden></button><p class="fttl">Tesbih</p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="tbb"></div><div id="tbf"></div></div></div>
 <div class="fs" id="kz" hidden><div class="fcard"><button class="fsx" id="kzx" aria-label="Ýap">✕</button><p class="fttl">Kaza namazlar</p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="kzb"></div><div id="kzf"></div></div></div>
 <div class="fs" id="ts" hidden><div class="fcard"><button class="fsx" id="tsx">✕</button><p class="fttl" id="tst"></p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="tsh"></div><div id="tsb"></div><div id="tsf"></div></div></div>
 <script>{
@@ -891,10 +891,11 @@ function draw(top){
  $('tsb').innerHTML=(s.ttl?'<p class="tst2">'+esc(s.ttl)+'</p>':'')+(s.img?'<img class="tsimg" src="'+esc(s.img)+'" alt="'+esc(s.alt||'')+'">':'')+(s.parts?s.parts.map(one).join('<p class="forn">۞</p>'):one(s));
  if(top)$('tsb').scrollTop=0;requestAnimationFrame(refit);document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(refit));
  $('tsf').innerHTML=(s.n?'<button class="cnt'+(v>=s.n?' full':'')+'" id="tsc">'+v+' <small>/ '+s.n+'</small></button>':'')+
- '<div class="row">'+(S.length>1?'<button class="b" id="tsp"'+(i?'':' disabled')+'>‹ Öňki</button>':'')+(fz.length?'<button class="b tsfz" id="tsfz" aria-label="Fazyleti we manysy" title="Fazyleti we manysy"><svg viewBox="0 0 56 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.900"><path d="M28 11C23 6.800 13 5.500 4.500 6.500v27.500c8.500-1 18.500.3 23.500 4.500 5-4.200 15-5.500 23.500-4.500V6.500C43 5.500 33 6.800 28 11z"/><path d="M28 11v27.500"/><path d="M1.500 11v28c9.500-1.300 19-.8 26.500 3.800 7.500-4.600 17-5.100 26.500-3.800V11"/></g><path stroke-width="1.700" d="M9.500 14c5-.3 10 .4 13.500 2M9.500 20.500c5-.3 10 .4 13.500 2M9.500 27c5-.3 10 .4 13.500 2"/><text x="39.800" y="24" font-size="7.600" text-anchor="middle" direction="rtl" fill="currentColor" stroke="currentColor" stroke-width=".35" transform="rotate(-4 39.800 21)">الفضيلة</text><path stroke-width="1.500" d="M33 14.300c4-1.300 8.500-1.700 13.500-1.500M33 31c4-1.300 8.500-1.700 13.500-1.500"/></svg></button>':'')+(last?'<button class="b" id="tsok" style="background:var(--gold);color:var(--goldink)">'+(s.btn?esc(s.btn):'✓ Okaldy')+'</button>':'<button class="b" id="tsn">Indiki ›</button>')+'</div>'}
-// fazileti we manysy — şol penjiräniň içinde
+ '<div class="row">'+(S.length>1?'<button class="b" id="tsp"'+(i?'':' disabled')+'>‹ Öňki</button>':'')+(fz.length?'<button class="b tsfz" id="tsfz" aria-label="Fazyleti we manysy" title="Fazyleti we manysy">'+FZI+'</button>':'')+(last?'<button class="b" id="tsok" style="background:var(--gold);color:var(--goldink)">'+(s.btn?esc(s.btn):'✓ Okaldy')+'</button>':'<button class="b" id="tsn">Indiki ›</button>')+'</div>'}
+// fazileti we manysy — şol penjiräniň içinde (nyşan we tekst Tesbih penjiresinde hem ulanylýar)
+const FZI=window.FZI='<svg viewBox="0 0 56 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.900"><path d="M28 11C23 6.800 13 5.500 4.500 6.500v27.500c8.500-1 18.500.3 23.500 4.500 5-4.200 15-5.500 23.500-4.500V6.500C43 5.500 33 6.800 28 11z"/><path d="M28 11v27.500"/><path d="M1.500 11v28c9.500-1.300 19-.8 26.500 3.800 7.500-4.600 17-5.100 26.500-3.800V11"/></g><path stroke-width="1.700" d="M9.500 14c5-.3 10 .4 13.500 2M9.500 20.500c5-.3 10 .4 13.500 2M9.500 27c5-.3 10 .4 13.500 2"/><text x="39.800" y="24" font-size="7.600" text-anchor="middle" direction="rtl" fill="currentColor" stroke="currentColor" stroke-width=".35" transform="rotate(-4 39.800 21)">الفضيلة</text><path stroke-width="1.500" d="M33 14.300c4-1.300 8.500-1.700 13.500-1.500M33 31c4-1.300 8.500-1.700 13.500-1.500"/></svg>',fzH=window.fzH=L=>L.map(x=>'<div class="fzb"><p class="fzn">'+esc([].concat(x.ok||'')[0].split(/\s+/).slice(0,4).join(' ').replace(/[,.]$/,''))+'…</p>'+[].concat(x.faz.tx).map(p=>'<p>'+esc(p)+'</p>').join('')+(x.faz.src?'<p class="src">'+esc(x.faz.src)+'</p>':'')+(x.faz.mn?'<p class="fzm"><b>Manysy</b>'+esc(x.faz.mn)+'</p>':'')+'</div>').join('<p class="forn">۞</p>');
 function fazDraw(L){$('tsh').innerHTML='<p class="tsn fzt">Fazyleti</p>';
- $('tsb').innerHTML=L.map(x=>'<div class="fzb"><p class="fzn">'+esc([].concat(x.ok||'')[0].split(/\s+/).slice(0,4).join(' ').replace(/[,.]$/,''))+'…</p>'+[].concat(x.faz.tx).map(p=>'<p>'+esc(p)+'</p>').join('')+(x.faz.src?'<p class="src">'+esc(x.faz.src)+'</p>':'')+(x.faz.mn?'<p class="fzm"><b>Manysy</b>'+esc(x.faz.mn)+'</p>':'')+'</div>').join('<p class="forn">۞</p>');
+ $('tsb').innerHTML=fzH(L);
  $('tsb').scrollTop=0;$('tsf').innerHTML='<div class="row"><button class="b" id="tsfb">‹ Zikre dolan</button></div>'}
 // ýapylan ýeri ýatda saklanýar (şol günüň dowamynda), okalandan soň pozulýar
 const OR='rejep-ort',ort=()=>{try{return JSON.parse(localStorage.getItem(OR)||'{}')||{}}catch(e){return {}}},ortS=o=>{try{localStorage.setItem(OR,JSON.stringify(o))}catch(e){}};
@@ -980,7 +981,7 @@ $('gyx').onclick=()=>{$('gyb').hidden=true;try{localStorage.setItem(K,'1')}catch
 <button class="ywg" id="ywg">Şol güne geç ›</button></div></div>
 <script>
 /* ---------- Tesbih: öz sanawyň we umumy san (diňe şu telefonda saklanýar) ---------- */
-(()=>{const E=id=>document.getElementById(id),KEY='rejep-tb',PRE=[],OLD=['ist','ist2','haw','yhl','sal','mum'];   // PRE — taýýar zikrler (24.12.2026 boşadyldy, soň goşular: {id,t,n,ar,ok}); OLD — v59–v60 zikrleri, olaryň sany ýatda saklanýar
+(()=>{const E=id=>document.getElementById(id),KEY='rejep-tb',PRE=[{"id": "slm", "t": "Pygamberimize salam", "n": 100, "ar": "اَلسَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ", "ok": "Esselamu aleýke eýýuhen-nebiýýu we rahmetullahi we berakatuh.", "faz": {"tx": ["Haberde şeýle gelýär: «Şübhesiz, Allah Tagala şeýle buýurýar: “Ýa Muhammed! Men saňa şu salam bilen salam berdim. Muny Menden ymmatyňa ýetir, olar hem saňa şu salam bilen salam bersinler.", "Olardan kim saňa şunuň bilen salam berse, Men ony dünýä belalaryndan we kyýametiň elhenç hallaryndan goraryn.", "Ony kabyr azabyndan we kyýamet gününiň azabyndan halas ederin, günälerinden geçerin we ony Hazyratul-Kudsda (mukaddes bag atly, Özüme degişli aýratyn makamda) ýerleşdirerin.”»", "(Muhammed Hakky en-Nazili, Nusratul-junud, sah. 189)", "Bu salamyň bu ýerde ýazyp bolmajak derejede köp aýratynlygy bar. Kim janynyň, maşgalasynyň, çagalarynyň we mallarynyň dünýä we ahyret apatlaryndan aman bolmagyny, gazanjynda, söwdasynda we ekerançylygynda rysk bollugyny we bereket islese;", "manewi keşfler, zahyry we batyny fetihler, Allahyň ýanynda ýakynlyk, halkyň ýanynda kabul we hormat gazanmak islese;", "ölüm sekeratynyň özüne aňsat bolmagyny we ruhunyň bedeninden ýagdan gyl çekilen ýaly çykmagyny arzuw etse, her gün ýüz gezek şu salamy aýtsyn.", "Imam Senusi (rahimehullah): «Bu wezipäni dowam etdiren käbir kişileriň namazyň sejdesinde ölendigini gördüm» diýipdir.", "(Käbir eserlerde aýdylyşyna görä, bu salamy günde ýüz gezek dowam etdiren kişi aňsat ölýändigi üçin nähili ölenini-de duýmaz.)"], "src": "Düğümleri Çözecek Kıymetli Salevât, sah. 65–66", "mn": "Eý Nebi! Allah Tagalanyň salamy, rahmeti we bereketleri seniň üstüňe bolsun."}}],OLD=['ist','ist2','haw','yhl','sal','mum'];   // PRE — taýýar zikrler ({id,t,n,ar,ok,faz:{tx,src,mn}}; faz bar bolsa, burçda «الفضيلة» düwmesi); OLD — v59–v60 zikrleri, olaryň sany ýatda saklanýar
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const load=()=>{try{const x=JSON.parse(localStorage.getItem(KEY))||{};return {own:x.own||[],n:x.n||{},c:x.c||{},cur:x.cur}}catch(e){return {own:[],n:{},c:{}}}};
@@ -990,7 +991,8 @@ const all=()=>PRE.concat(S.own),cur=()=>all().find(x=>x.id===S.cur)||all()[0],go
 const day=()=>iso(todayEve()),st=x=>{const c=S.c[x.id]||(S.c[x.id]={k:0,a:0,d:'',t:0});if(c.d!==day()){c.d=day();c.t=0}return c};
 const F=n=>String(n).replace(/\B(?=(\d{3})+$)/g,' '),num=v=>/^\d{1,7}$/.test(v.trim())?+v:0;
 const foot=h=>{E('tbf').innerHTML='<div class="tbf">'+h+'</div>'};
-function draw(){const x=cur(),c=x&&st(x),n=x&&goal(x),B=E('tbb');
+function draw(){const x=cur(),c=x&&st(x),n=x&&goal(x),B=E('tbb');E('tbfz').hidden=!(V==='c'&&x&&x.faz);
+ if(V==='fz'){B.innerHTML='<p class="tsn fzt">Fazyleti</p>'+window.fzH([x]);foot('<button class="b g" data-tb="c">‹ Zikre dolan</button>');return}
  if(V==='c'){const L=2*Math.PI*92,p=Math.min(1,c.k/n);
   B.innerHTML='<p class="tbt">'+esc(x.t)+'</p>'+(x.ar?'<p class="ar">'+x.ar+'</p>':'')+(x.ok?'<p class="ok">'+esc(x.ok)+'</p>':'')+
   '<button class="tbc" id="tbn"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="'+(p===1?'rgba(201,162,39,.25)':'rgba(0,0,0,.18)')+'" stroke="rgba(201,162,39,.28)" stroke-width="9"/><circle cx="100" cy="100" r="92" fill="none" stroke="#d9ac33" stroke-width="9" stroke-linecap="round" transform="rotate(-90 100 100)" stroke-dasharray="'+(L*p)+' '+L+'"'+(p?'':' opacity="0"')+'/></svg><b>'+F(c.k)+'</b><span>'+(p===1?'✓ ':'/ ')+F(n)+'</span></button>'+
@@ -1055,7 +1057,7 @@ function restore(){const old={};try{const now=dump();for(const k of Object.keys(
 const go=v=>{V=v;draw();E('tbb').scrollTop=0},err=t=>{E('tbz').textContent=t};
 const shut=()=>{E('tb').classList.remove('show');setTimeout(()=>{E('tb').hidden=true;document.body.classList.remove('fso')},300)};
 const open=v=>{S=load();V=v;draw();E('tb').hidden=false;document.body.classList.add('fso');requestAnimationFrame(()=>E('tb').classList.add('show'))};
-E('tbk').onclick=()=>open('l');E('tbx').onclick=shut;
+E('tbfz').innerHTML=window.FZI;E('tbk').onclick=()=>open('l');E('tbx').onclick=shut;
 try{if(sessionStorage.getItem('rejep-rk')){sessionStorage.removeItem('rejep-rk');open('rk')}}catch(e){}
 E('tb').addEventListener('click',e=>{if(e.target===E('tb'))return shut();const b=e.target.closest('button');if(!b)return;
  if(b.id==='tbn'){TU=null;const x=cur(),c=st(x),n=goal(x);if(c.k>=n)c.k=0;c.k++;c.a++;c.t++;save();if(c.k===n)flash();if(navigator.vibrate)navigator.vibrate(c.k===n?[80,60,80]:12);return draw()}
@@ -1063,6 +1065,7 @@ E('tb').addEventListener('click',e=>{if(e.target===E('tb'))return shut();const b
  if(b.dataset.tbv){E('tbw').value=b.dataset.tbv;return}
  if(b.dataset.tbd){ED=b.dataset.tbd;return go('ed')}
  const a=b.dataset.tb;if(!a)return;
+ if(a==='fz'||a==='c')return go(a);
  if(a==='pl'){shut();window.planGo();return}
  if(a==='sv')return void store();if(a==='op')return E('tbu').click();if(a==='rs!')return restore();
  if(a==='set'){const y=all().find(z=>z.id===ED),q=E('tbq'),n=num(E('tbw').value);if(q&&!q.value.trim())return err('Adyny ýazyň');if(!n)return err('Sany ýazyň');if(q){y.t=q.value.trim();y.n=n}else S.n[ED]=n;const c=st(y);c.k=Math.min(c.k,n);save();return go('l')}
