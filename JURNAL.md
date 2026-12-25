@@ -14,7 +14,7 @@
 На сайте v62 (дни по табличке `aylar` в `days.json`; новый месяц или год — дописать туда дату 1-го числа). Нижние списки держать свежими: сделанное убирать.
 
 **Открытые вопросы к пользователю**
-- **v63 готова только на домашнем компьютере, ждёт «публикуй»** (25.12): в Tesbih первый готовый зикр «Pygamberimize salam» (100, id `slm` в `PRE`), в левом углу счётчика кнопка-книга الفضيلة, открывает «Fazyleti» с manysy. Ждём от пользователя: сверку арабского, чтение, перевод и подпись источника «Düğümleri Çözecek Kıymetli Salevât, sah. 65–66». Из облака `index.html` и `sw.js` пока не менять.
+- **v63 готова только на домашнем компьютере, ждёт «публикуй»** (25.12): в Tesbih первый готовый зикр «Pygamberimize salam» (100, id `slm` в `PRE`), в левом углу счётчика кнопка-книга الفضيلة, открывает «Fazyleti» с manysy. Ждём от пользователя: сверку арабского, чтение, перевод и подпись источника «Düğümleri Çözecek Kıymetli Salevât, sah. 65–66». Полный текст — в черновике внизу журнала; арабский текст хадиса (sah. 65) не включён, название зикра дал Claude (в книге его нет). Из облака `index.html` и `sw.js` пока не менять.
 - **v62 опубликована 24.12 вечером, из дома**, ждём проверку на iPhone: кнопка «+ Goş» у всех зикров вкладки «Günlük zikrler», где больше 10, и в окне Tesbih: открывает окно с цифрами (вариант Б), повторное «+ Goş» прибавляет то же число ещё раз; там же «Yzyna al» и «✓ Hemmesini okadym». Во вкладке «Namazlar» не добавлять: так решил пользователь.
 - **v61 опубликована 24.12 вечером, из дома**, ждём проверку на iPhone: в окне Tesbih убран список «Taýýar zikrler» (пользователь: «очисти, потом добавим»; тексты есть в v60, счёт по ним в телефоне и в копии сохраняется); на не сегодняшнем дне под датой золотая кнопка «Şu güne gaýt».
 - Советы старшей модели (24.12): пользователь сказал «сделай все», внесено в v61: исправлены нажатие на арабский текст в Tesbih, нажатие на отмеченную строку плана (открывает список прочитанного), Ýassy после полуночи (пишется прошедшим днём); `sw.js` ждёт сеть 3 секунды, потом сохранённая копия; «namazyndan soň» помнит карточку (`rejep-ort`); строка «Bellikleriňiziň nusgasy entek ýok / Soňky nusga: N gün öň» с кнопкой, раз в 7 дней; золотая вспышка, когда счёт дошёл до конца; «Ertir» не нажимается, пока нет текстов («Gün» открывается, хотя пуст).
@@ -71,6 +71,7 @@
 
 ## Записи (новые сверху)
 
+- **25.12, дома:** вечерняя сверка: внизу журнала добавлен черновик текста v63 (salam и fazileti), чтобы сверить его можно было и из облака. Ответа пользователя по v63 пока нет.
 - 25.12, дома: пользователь прислал salam из книги (стр. 65–66) для Tesbih с фазилетом в углу окна; «делай» — внесено в v63, проверено на компьютере, не опубликовано.
 - **25.12, дома:** на Teyes часы-виджет: время идёт, а дата и хиджри остаются старыми до нажатия. APK 1.5 (versionCode 6): targetSdk 25 (чтобы слышать сигналы системы), обновление по смене даты, разблокировке, подключению питания + запасное каждые 15 мин. На магнитоле не проверено. Копия исходников 1.4: apk\src-1.4-bak.
 - 25.12, дома: пользователь попросил открыть новый домашний чат; прежний закончил на v62, неопубликованных правок нет.
@@ -200,3 +201,10 @@
 {"ar": "أَعُوذُ بِاللّٰهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ", "ok": "E'uzu billahil-azymi we bi-wejhihil-kerimi we sultanihil-kadimi mineş-şeýtanir-rajim.", "mn": "Kowlan şeýtandan beýik Allaha, Onuň gymmatly Jemalyna we başlangyjy bolmadyk Soltanlygyna sygynýaryn."}
 ```
 
+## Черновик v63 — Tesbih, «Pygamberimize salam» (не опубликован, ждёт сверки и «публикуй»)
+
+Арабский переписан с картинки пользователя; чтение и перевод сделал Claude. Уже внесено в `index.html` (`PRE`) на домашнем компьютере. После публикации удалить отсюда.
+
+```json
+{"id": "slm", "t": "Pygamberimize salam", "n": 100, "ar": "اَلسَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ", "ok": "Esselamu aleýke eýýuhen-nebiýýu we rahmetullahi we berakatuh.", "faz": {"tx": ["Haberde şeýle gelýär: «Şübhesiz, Allah Tagala şeýle buýurýar: “Ýa Muhammed! Men saňa şu salam bilen salam berdim. Muny Menden ymmatyňa ýetir, olar hem saňa şu salam bilen salam bersinler.", "Olardan kim saňa şunuň bilen salam berse, Men ony dünýä belalaryndan we kyýametiň elhenç hallaryndan goraryn.", "Ony kabyr azabyndan we kyýamet gününiň azabyndan halas ederin, günälerinden geçerin we ony Hazyratul-Kudsda (mukaddes bag atly, Özüme degişli aýratyn makamda) ýerleşdirerin.”»", "(Muhammed Hakky en-Nazili, Nusratul-junud, sah. 189)", "Bu salamyň bu ýerde ýazyp bolmajak derejede köp aýratynlygy bar. Kim janynyň, maşgalasynyň, çagalarynyň we mallarynyň dünýä we ahyret apatlaryndan aman bolmagyny, gazanjynda, söwdasynda we ekerançylygynda rysk bollugyny we bereket islese;", "manewi keşfler, zahyry we batyny fetihler, Allahyň ýanynda ýakynlyk, halkyň ýanynda kabul we hormat gazanmak islese;", "ölüm sekeratynyň özüne aňsat bolmagyny we ruhunyň bedeninden ýagdan gyl çekilen ýaly çykmagyny arzuw etse, her gün ýüz gezek şu salamy aýtsyn.", "Imam Senusi (rahimehullah): «Bu wezipäni dowam etdiren käbir kişileriň namazyň sejdesinde ölendigini gördüm» diýipdir.", "(Käbir eserlerde aýdylyşyna görä, bu salamy günde ýüz gezek dowam etdiren kişi aňsat ölýändigi üçin nähili ölenini-de duýmaz.)"], "src": "Düğümleri Çözecek Kıymetli Salevât, sah. 65–66", "mn": "Eý Nebi! Allah Tagalanyň salamy, rahmeti we bereketleri seniň üstüňe bolsun."}}
+```
