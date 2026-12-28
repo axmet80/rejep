@@ -304,7 +304,7 @@ const WEEK=['Ýekşenbe','Duşenbe','Sişenbe','Çarşenbe','Penşenbe','Anna','
 const MONTHS=['Muharram','Sapar','Rebiulewwel','Rebiulahyr','Jumadelula','Jumadelahyr','Rejep','Şagban','Remezan','Şewwal','Zulkada','Zulhijje'];
 const $=id=>document.getElementById(id);
 const W=$('W'),DONE=$('done');
-let DATA=null,NI=0,S={},G={},ITEMS=[];const ZK=new Set(['MI','MA','AZ','AN']);
+let DATA=null,NI=0,S={},G={},ITEMS=[];const ZK=new Set(['MI','MA','AZ','AN','AY']);
 const zk=k=>ZK.has(String(k).replace(/^o_/,''));   // "o_" — düýnden galan (Ýassa çenli) bölümler
 
 /* ---------- ýatda saklamak ---------- */
@@ -432,10 +432,10 @@ function cardH(it){
  if(it.id==='zikr')return zikrH();
  let h='<article class="cd" id="c-'+it.id+'"><div class="hd"><h3>'+esc(it.t)+'</h3>'+(it.pill?'<span class="pill">'+esc(it.pill)+'</span>':'')+'</div>';
  if(it.top)h+='<p class="note">'+esc(it.top)+'</p>';   // ady bilen fazilediň arasyndaky setir
- if(it.faz)h+='<p class="faz">'+esc(it.faz.t)+' <small>('+esc(it.faz.by||'Evrâd-ı Mahmûdiyye, '+it.faz.src)+')</small></p>';
+ if(it.faz)h+='<p class="faz">'+esc(it.faz.t).replace(/\n/g,'<br>')+' <small>('+esc(it.faz.by||'Evrâd-ı Mahmûdiyye, '+it.faz.src)+')</small></p>';
  if(it.note)h+='<p class="note">'+esc(it.note)+'</p>';
  if(it.rk)h+=it.rk.map(([l,s])=>'<div class="rk"><b>'+esc(l)+'</b><div class="su">'+s.map(([n,c])=>'<span>'+esc(n)+' <i>×'+c+'</i></span>').join('')+'</div></div>').join('');
- if(it.rk)h+='<p class="ykh">Bilmeýän süräňiziň ýerine Yhlas süresini okaň.</p>';
+ if(it.rk&&!it.ay)h+='<p class="ykh">Bilmeýän süräňiziň ýerine Yhlas süresini okaň.</p>';
  if(it.sal)h+='<div class="sal"><b>Salawat (öňünden we soňundan):</b>'+txt(it.sal)+'</div>';
  h+=txt(it);
  (it.info||[]).forEach(b=>{h+=box(b)});
@@ -500,9 +500,12 @@ const crossA=s=>!!s.win&&(s.win[1]==='Ýassy'||s.win[0]==='Agşam');
 function oldOn(){if(NI<1||!isToday())return false;const n=night();if(!DT(DATA.nights[NI-1]))return false;const r=TT(n.eve);return !!r&&new Date()<at(pd(n.eve),r[5])}
 // Hijri gün gije bilen başlanýar: 0 — Agşamdan öňki aýratyn bölüm, 1 — gije, 2 — gündiz (senesi bar: base)
 const secG=s=>s.base||s.k==='Z'?2:secO(s)<secO({win:['Agşam']})?0:1;
+// aýlyk zikr (DATA.aylyk): hijri aýyň ilkinji dow gününden (basla: şol aý üçin başga gün) aýyň ahyryna çenli durýar, bir gezek okalandan soň indiki aýa çenli görünmeýär
+function aylyk(n){if(n.hd<1)return [];const k=n.hy+'-'+pad(n.hm),s=ms(MI(n.hy,n.hm));
+ return (DATA.aylyk||[]).filter(x=>n.hd>=((x.basla||{})[k]||(x.dow-s.getDay()+7)%7+1)).map(x=>Object.assign({},x,{sec:'AY',ay:1,dk:'ay-'+k}))}
 function baseSecs(n){const T=DT(n),bd=iso(dayD(n));
  const wk=T&&T.hepde?T.hepde.filter(x=>x.dow===dayD(n).getDay()):[];   // hepdelik setirler (dow: 0 — ýekşenbe … 6 — şenbe)
- const s=(T?T.secs.concat(wk).map(x=>Object.assign({},x,{base:bd})):[]).concat(n.secs);
+ const s=(T?T.secs.concat(wk).map(x=>Object.assign({},x,{base:bd})):[]).concat(n.secs,aylyk(n).length?[{k:'AY',label:'Aýlyk zikr'}]:[]);
  const out=s.map((x,i)=>[x,i]).sort((a,b)=>secG(a[0])-secG(b[0])||secO(a[0])-secO(b[0])||a[1]-b[1]).map(a=>a[0]);
  if(n!==night()||!oldOn())return out;
  const o=DT(DATA.nights[NI-1]).secs.filter(crossA).map(x=>Object.assign({},x,{k:'o_'+x.k,label:'Düýnden galan · '+x.label,base:n.eve,old:1}));
@@ -512,7 +515,8 @@ function itemsOf(n){const T=DT(n),ks=baseSecs(n).map(s=>s.k),bd=iso(dayD(n));TK=
  const tim=(T?T.items.concat((T.hepde||[]).filter(x=>x.item&&x.dow===dayD(n).getDay()).map(x=>Object.assign({sec:x.k},x.item))):[]).map(it=>{TK[it.id]={dk:bd,base:it.id};return it});
  const old=ks.some(k=>k.startsWith('o_'))?DT(DATA.nights[NI-1]).items.filter(i=>ks.includes('o_'+i.sec)).map(i=>{const id='o_'+i.id;TK[id]={dk:n.eve,base:i.id};return Object.assign({},i,{id,sec:'o_'+i.sec})}):[];
  const own=n.items.filter(it=>{if(it.once)TK[it.id]={dk:'once-'+n.hy,base:it.once};return !(it.carry&&isDone(it))});
- return old.concat(tim,own).map((x,i)=>[x,i]).sort((a,b)=>ks.indexOf(a[0].sec)-ks.indexOf(b[0].sec)||a[1]-b[1]).map(a=>a[0])}
+ const ay=aylyk(n).filter(it=>{TK[it.id]={dk:it.dk,base:it.id};return !(isDone(it)&&st(it.id).t!==iso(todayEve()))});   // okalan güni «okaldy» sanawynda durýar (Gaýtar)
+ return old.concat(tim,own,ay).map((x,i)=>[x,i]).sort((a,b)=>ks.indexOf(a[0].sec)-ks.indexOf(b[0].sec)||a[1]-b[1]).map(a=>a[0])}
 function secsOf(n){const s=baseSecs(n),Z=zikrInfo(),f=fwInfo();if(Z||f)s.unshift({k:'Z',label:'Gün dowamynda',w:'Gün dowamynda',p:[f?'Fatiha wirdi ×'+f.n:'',Z?'Günüň zikri ×100':'',Z&&Z.m.wird?'Günüň wirdi':''].filter(Boolean).join(' · ')});return s}
 const isDone=it=>st(it.id).d;
 /* ---------- namaz wagtlary: häzirki namaz, galan wagt, bölümleriň wagty ---------- */
@@ -653,7 +657,7 @@ function renderG(){
  const Z=zikrInfo(),m=MD(night().hy,night().hm)||{};const D=dayD(night());let h=GB?'<div class="gdb"><div><b>'+esc(GEN[night().hm-1])+' '+ORD(night().hd)+' güni</b><small>'+WEEK[D.getDay()]+', '+fmt(D)+'</small></div><button class="b" id="gdb">Şu güne gaýt</button></div>':'';
  const f=GB?null:fwInfo();if(Z||f)h+='<div class="sec">Günüň zikri</div>'+(Z?zikrH():'')+(f?fwH(f):'');   // hemişe iň ýokarda
  if(!GB)h+=gunDoga(m)+zsec('o_MA')+zsec('AZ')+zsec('MI');
- if(!GB)h+=zsec('AN');   // hepdelik zikr (hepde.item): anna güni 100 Yhlas
+ if(!GB)h+=zsec('AN')+zsec('AY');   // hepdelik zikr (hepde.item): anna güni 100 Yhlas; aýlyk zikr (aylyk)
  if(Z&&Z.m.wird)h+='<div class="sec">Günüň wirdi</div>'+wirdH(Z);
  if(!GB)h+=zsec('MA');
  if(!GB&&m.reminders&&m.reminders.length)h+='<div class="sec">Ýatlatmalar</div><div class="cd">'+m.reminders.map(r=>'<p class="rem">'+esc(r)+'</p>').join('')+'</div>';
@@ -662,7 +666,7 @@ function renderG(){
 function tab(w){W.hidden=!w;$('GD').hidden=w;$('tabW').classList.toggle('on',w);$('tabG').classList.toggle('on',!w)}
 function full(it){const s=st(it.id);const ok=(p,k)=>p.t==='x'?!!s.p[k]:(s.p[k]||0)>=p.n;return it.any?it.parts.some(ok):it.parts.every(ok)}
 function out(id,fn){const c=$('c-'+id);if(c)c.classList.add('out');setTimeout(fn,280)}
-function check(it){if(full(it))out(it.id,()=>{if(full(it))st(it.id).d=true;save();render()})}
+function check(it){if(full(it))out(it.id,()=>{if(full(it)){st(it.id).d=true;if(it.ay)st(it.id).t=iso(todayEve())}save();render()})}
 const byId=id=>ITEMS.find(i=>i.id===id);
 function show(i){NI=i;if(night().key!==GB)GB='';S=load(night().store);OO=oldOn();DONE.hidden=true;tab(true);header();render()}
 function go(k){const a=$('s-'+k);if(!a)return;window.scrollTo(0,a.getBoundingClientRect().top+scrollY-60);const c=a.nextElementSibling;if(c&&c.classList.contains('cd')){c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),900)}}
@@ -828,7 +832,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=63;
+const VER=64;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}

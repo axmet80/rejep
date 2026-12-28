@@ -2736,6 +2736,50 @@
    }
   ]
  },
+ "_bellik_aylyk": "Aýlyk zikr: hijri aýyň ilkinji dow gününden (5 — anna) bir gezek okalýança durýar. basla — şol aý üçin aýratyn başlanýan gün. Aýda bir gezek — ulanyjynyň karary, çeşmede «ömürde bir gezek hem bolsa».",
+ "aylyk": [
+  {
+   "id": "husnul",
+   "dow": 5,
+   "basla": {
+    "1448-07": 23
+   },
+   "t": "Ömürde bir gezek hem bolsa okana husnul-hatyma",
+   "faz": {
+    "t": "Ymam Attasyň (rahimehullah) nakyl etmegine görä, käbir maşaýyhlar şeýle diýipdirler: «Kim Fatiha, Aýatul-Kürsi we Amener-rasuluny bir gezekden, Yhlas süresini hem on bir gezek bir oturyşda okasa, Allahu Tagala oňa hökman husnul-hatyma (iman bilen ölmek, gowy soňlanma) nesip eder. Soňunyň gowy bolmagyny isleýän kişi ömründe bir gezek hem bolsa bulary okasyn.»\nYmam Newewi (rahimehullah) şeýle diýipdir: «Fazyletli amallardan bir rowaýat özüne ýeten kişi ömründe bir gezek hem bolsa onuň bilen amal etsin, şeýdip onuň ehlinden sanalyp bilsin. Fazyletli bir zikri hiç okaman terk etmek dogry däldir. Gaýtam, güýjüniň ýetdiginçe okalmalydyr.»",
+    "by": "Aly ibn Hasan el-Attas, el-Kyrtas, 2/459–460 («Lalegül» žurnaly)"
+   },
+   "rk": [
+    [
+     "Bir oturyşda",
+     [
+      [
+       "Fatiha",
+       1
+      ],
+      [
+       "Aýatul-Kürsi",
+       1
+      ],
+      [
+       "Amener-rasulu",
+       1
+      ],
+      [
+       "Yhlas",
+       11
+      ]
+     ]
+    ]
+   ],
+   "parts": [
+    {
+     "t": "x",
+     "lab": "Okadym"
+    }
+   ]
+  }
+ ],
  "fatiha": {
   "_bellik": "Fatiha wirdi: ulanyjynyň iberen habaryndan (2026-12-13). start = hijri aýyň ilkinji ýekşenbesi.",
   "start": "2026-12-13",
