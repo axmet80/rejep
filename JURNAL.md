@@ -11,7 +11,7 @@
 
 ## Сейчас
 
-На сайте v62 (дни по табличке `aylar` в `days.json`; новый месяц или год — дописать туда дату 1-го числа). Нижние списки держать свежими: сделанное убирать.
+На сайте v63 (дни по табличке `aylar` в `days.json`; новый месяц или год — дописать туда дату 1-го числа). Нижние списки держать свежими: сделанное убирать.
 
 **Открытые вопросы к пользователю**
 - **v63 опубликована 25.12, из дома**, ждём проверку на iPhone: в Tesbih первый готовый зикр «Pygamberimize salam» (100, id `slm` в `PRE`), в левом углу счётчика кнопка-книга الفضيلة, открывает «Fazyleti» с manysy. Тексты показаны пользователю перед «публикуй».
@@ -35,7 +35,7 @@
 - Страница для машины `masyn.html` (магнитола Teyes CC4, Android): вариант «А» на весь экран — полумесяц, дата Rejep, отсчёт с секундами до следующего намаза, 6 плашек; времена из `days.json`. Выложена в v44: https://axmet80.github.io/rejep/masyn.html (в кэше sw.js, работает без интернета после первого открытия). KWGT не подошёл: импорт готового виджета только в платной версии; своё APK пользователь не выбрал.
 
 **Ждём от пользователя**
-- Тексты: «Işraga çenli zikrler» (окно «Gün»), зикры для пустого списка Tesbih, дуа перед сном и после пробуждения.
+- Тексты: «Işraga çenli zikrler» (окно «Gün»), другие зикры для списка Tesbih (пока там один, «Pygamberimize salam»), дуа перед сном и после пробуждения.
 - Проверка v59 на iPhone: «Ýatda sakla» (окно «Поделиться»), «Dikelt» (выбор файла), ввод чисел в «Kaza», полосы сверху. Туркменские надписи новых окон составил Claude, пользователь ещё не подтвердил. Вопрос: добавлять ли план дня в календарь `rejep.ics`.
 - Проверка v58 на iPhone: днём «güni» в заголовке особой ночи, 100 Yhlas в пятницу, медальон دعاء, бледные строки с ✓, план «ночь, потом день», пунктирные кружки пропущенных дней, пять карточек Öýle. Арабский в карточках Öýle 1, 2, 4 и 5 переписан с картинок: пользователь сверку ещё не подтвердил; чтение в 1, 2, 5 и «Ihdinas-syratal-mustakym» составил Claude.
 - Фазилеты «на сейчас»; дуа в очередь с 32-го; правки по 30 дуа.
@@ -50,7 +50,7 @@
 - Дуа перед сном и после пробуждения (просьба 24.12).
 - Джума (плашка «Bu gün Juma», строка «Ijabat sagaty»): 17.12 пользователь сказал «отложим», срок не назвал.
 - Кнопка фазилета в карточках «namazyndan soň»: отложено 24.12 («пока не надо»). Рисунок выбран: книга со словом الفضيلة; код уже в `index.html`, нужны только поля `faz` в `days.json` (тексты в записях 22–24.12).
-- Последние 10 rekagat Сельмана (21–30 Rejep, с вечера 29.12): вернуться за пару дней, около 27.12.
+- Последние 10 rekagat Сельмана (21–30 Rejep, с вечера 29.12): срок подошёл. 25.12 домашний чат предложил сначала показать текст и вид, пользователь ещё не ответил; черновика нет.
 - Miraj (вечер 4.01, день 5.01): начать за 5 дней, 30.12.
 - При продолжении сайта на Şaban: перенести туда и салават четверга.
 - Şaban, Berat gijesi: дуа «haýyrly takdyr üçin» (то же, что на 10 Rejep, `gun_doga`) — 300 gezek; «her istediğini Allah yerine getirir» (Veliyüddîn er-Ruhâvî, Fezâilü’l-eyyâm, Reşid Efendi 156, v. 195). Сначала обсудить с пользователем.
@@ -71,6 +71,7 @@
 
 ## Записи (новые сверху)
 
+- **28.12, дома:** сверка журнала (за 27.12, прошла утром 28.12): после публикации v63 (25.12 вечером, пользователь написал «публикуй») новых решений и правок сайта не было. 28.12 утром пользователь сказал, что откроет новый домашний чат.
 - **25.12, дома:** вечерняя сверка: внизу журнала добавлен черновик текста v63 (salam и fazileti), чтобы сверить его можно было и из облака. Ответа пользователя по v63 пока нет.
 - 25.12, дома: пользователь прислал salam из книги (стр. 65–66) для Tesbih с фазилетом в углу окна; «делай» — **опубликована v63**, проверено на компьютере, на iPhone ещё нет.
 - **25.12, дома:** на Teyes часы-виджет: время идёт, а дата и хиджри остаются старыми до нажатия. APK 1.5 (versionCode 6): targetSdk 25 (чтобы слышать сигналы системы), обновление по смене даты, разблокировке, подключению питания + запасное каждые 15 мин. На магнитоле не проверено. Копия исходников 1.4: apk\src-1.4-bak.
@@ -199,12 +200,4 @@
 
 ```json
 {"ar": "أَعُوذُ بِاللّٰهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ", "ok": "E'uzu billahil-azymi we bi-wejhihil-kerimi we sultanihil-kadimi mineş-şeýtanir-rajim.", "mn": "Kowlan şeýtandan beýik Allaha, Onuň gymmatly Jemalyna we başlangyjy bolmadyk Soltanlygyna sygynýaryn."}
-```
-
-## Черновик v63 — Tesbih, «Pygamberimize salam» (не опубликован, ждёт сверки и «публикуй»)
-
-Арабский переписан с картинки пользователя; чтение и перевод сделал Claude. Уже внесено в `index.html` (`PRE`) на домашнем компьютере. После публикации удалить отсюда.
-
-```json
-{"id": "slm", "t": "Pygamberimize salam", "n": 100, "ar": "اَلسَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ", "ok": "Esselamu aleýke eýýuhen-nebiýýu we rahmetullahi we berakatuh.", "faz": {"tx": ["Haberde şeýle gelýär: «Şübhesiz, Allah Tagala şeýle buýurýar: “Ýa Muhammed! Men saňa şu salam bilen salam berdim. Muny Menden ymmatyňa ýetir, olar hem saňa şu salam bilen salam bersinler.", "Olardan kim saňa şunuň bilen salam berse, Men ony dünýä belalaryndan we kyýametiň elhenç hallaryndan goraryn.", "Ony kabyr azabyndan we kyýamet gününiň azabyndan halas ederin, günälerinden geçerin we ony Hazyratul-Kudsda (mukaddes bag atly, Özüme degişli aýratyn makamda) ýerleşdirerin.”»", "(Muhammed Hakky en-Nazili, Nusratul-junud, sah. 189)", "Bu salamyň bu ýerde ýazyp bolmajak derejede köp aýratynlygy bar. Kim janynyň, maşgalasynyň, çagalarynyň we mallarynyň dünýä we ahyret apatlaryndan aman bolmagyny, gazanjynda, söwdasynda we ekerançylygynda rysk bollugyny we bereket islese;", "manewi keşfler, zahyry we batyny fetihler, Allahyň ýanynda ýakynlyk, halkyň ýanynda kabul we hormat gazanmak islese;", "ölüm sekeratynyň özüne aňsat bolmagyny we ruhunyň bedeninden ýagdan gyl çekilen ýaly çykmagyny arzuw etse, her gün ýüz gezek şu salamy aýtsyn.", "Imam Senusi (rahimehullah): «Bu wezipäni dowam etdiren käbir kişileriň namazyň sejdesinde ölendigini gördüm» diýipdir.", "(Käbir eserlerde aýdylyşyna görä, bu salamy günde ýüz gezek dowam etdiren kişi aňsat ölýändigi üçin nähili ölenini-de duýmaz.)"], "src": "Düğümleri Çözecek Kıymetli Salevât, sah. 65–66", "mn": "Eý Nebi! Allah Tagalanyň salamy, rahmeti we bereketleri seniň üstüňe bolsun."}}
 ```
