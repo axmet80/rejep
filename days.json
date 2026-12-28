@@ -1255,6 +1255,87 @@
      ]
     }
    ]
+  },
+  {
+   "key": "1448-07-21",
+   "eve": "2026-12-29",
+   "hy": 1448,
+   "hm": 7,
+   "hd": 21,
+   "plain": true,
+   "title": "Rejebiň 21-nji güni",
+   "short": "21-nji gün",
+   "store": "rejep1448-gun20",
+   "planTitle": "Günüň plany",
+   "secs": [
+    {
+     "k": "A1",
+     "label": "Agşam namazyndan soň",
+     "big": true,
+     "w": "Agşamdan soň",
+     "p": "Selmanyň rowaýat eden namazy · 10 rekagat",
+     "at": "Agşam",
+     "win": [
+      "Agşam",
+      "Ýassy"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "selman3",
+     "sec": "A1",
+     "once": "selman3",
+     "upto": 30,
+     "t": "Selmanyň (radyýallahu anh) rowaýat eden namazy · aýyň ahyrynda okalýan 10 rekagat",
+     "pill": "5 salam",
+     "faz": {
+      "t": "Selmandan (radyýallahu anh) rowaýat edilişine görä, Rejebiň hilaly görnende Resulullah (sallallahu aleýhi we sellem) oňa şeýle buýurdy: «Eý Selman! Haýsy bir mömin aýal ýa-da erkek bu aýda otuz rekagat okap, her rekagatda bir Fatiha, üç Yhlas we üç Kafirun okasa, Allah onuň günälerini pozar, oňa tutuş aý oraza tutan ýaly sogap berer we indiki ýyla çenli namaz okaýanlardan bolar. Jebraýyl maňa muny habar berdi we: „Ýa Muhammed! Bu namaz siz bilen müşrikleriň we münafyklaryň arasynda alamatdyr, sebäbi münafyklar ony okap bilmezler“ diýdi.»",
+      "by": "Abdulkadir Geýlany, el-Gunýe 1/329–330"
+     },
+     "top": "Selmandan (radyýallahu anh) rowaýat edilen 30 rekagat: 10-sy aýyň başynda, 10-sy ortasynda, 10-sy ahyrynda. Bu gün — 3-nji 10.",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         3
+        ],
+        [
+         "Kafirun",
+         3
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 5,
+       "lab": "Her salamdan soň basyň"
+      },
+      {
+       "t": "x",
+       "lab": "Dogany okadym",
+       "head": "Soňky salamdan soň eller galdyrylyp okalýar, soňra dileg edilýär:",
+       "ar": [
+        "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرٖيكَ لَهُ",
+        "لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيٖي وَيُمٖيتُ",
+        "وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ",
+        "وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدٖيرٌ",
+        "وَصَلَّى اللّٰهُ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِهِ الطَّاهِرٖينَ",
+        "وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ"
+       ],
+       "ok": "La ilähe illallahu wahdehu la şerike leh, lehul-mulku we lehul-hamdu, ýuhýi we ýumitu, we huwe haýýun la ýemutu, bi ýedihil-haýru, we huwe ala kulli şeýin kadir, we sallallahu ala seýýidina Muhammedin we ala älihit-tahirine, we la hawle we la kuwwete illa billahil-aliýýil-azym."
+      }
+     ]
+    }
+   ]
   }
  ],
  "times": {
@@ -2405,6 +2486,15 @@
    "onden": null,
    "tx": "",
    "src": ""
+  },
+  {
+   "eve": "2026-12-29",
+   "ad": "Selmanyň namazy · soňky 10 rekagat",
+   "bel": "",
+   "gije": true,
+   "onden": 2,
+   "tx": "Şu gijeden başlap 30 Rejebe çenli Selmanyň (radyýallahu anh) rowaýat eden namazynyň aýyň ahyrynda okalýan 10 rekagaty okalýar.",
+   "src": "el-Gunýe 1/329–330"
   },
   {
    "eve": "2027-01-04",
