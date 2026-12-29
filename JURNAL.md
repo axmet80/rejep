@@ -72,6 +72,7 @@
 
 ## Записи (новые сверху)
 
+- **29.12, дома:** Miraj начат. Пользователь прислал страницу-артефакт «Cübbeli Hoca Sevenleri» и решил: брать её **как подсказку**, а тексты и арабский — из статей cubbeliahmethoca.com.tr. Переведены 5 намазов и пост, черновик ниже («Черновик Miraç»); ждём, какие намазы поставить. Ещё нет на сайте: 4 rekagat Джумы 1.01 и 8.01 (у нас только первая Джума), hajat 12 rekagat (23–25 Rejep, дни ходжа назвал «насколько помню»), последние три дня Rejep, Şaban.
 - **28.12, дома:** вечерняя сверка: Miraj сейчас не начинаем, пользователь сказал «позже»; вернуться 30.12. Остальное за день уже записано ниже.
 - **29.12, дома:** пользователь попросил карточку husnul-hatyma в виде «Her günüň wirdi». Сделано в v65 (`index.html`, `sw.js`, `days.json`), **опубликовано 29.12** («публикуй»): кнопки Fatiha / Aýatul-Kürsi / Amener-rasulu («Her biri 1 gezek») и кружки 1–11 для Yhlas; всё отмечено — карточка исчезает, кнопки «Okadym» больше нет.
 - **28.12, дома:** пользователь прислал текст про husnul-hatyma (Fatiha, Aýatul-Kürsi, Amener-rasulu по 1, Yhlas 11; Attas, el-Kyrtas 2/459–460, «Lalegül»). Решил: **не фазилет, а зикр в «Günlük zikrler»** без времени, один раз прочитал — исчез, каждый месяц с первой Джумы; «ömürde bir gezek hem bolsa» в тексте оставить, повторять можно. Сделано в v64 (`index.html`, `sw.js`, `days.json` раздел `aylyk`), **опубликовано 28.12** («публикуй»), файлы на сайте совпали. В Rejep первая Джума прошла, поэтому с 1.01 (вечер 31.12), дальше Şaban 15.01.
@@ -196,6 +197,58 @@
 - **16.12, дома:** добавлены `CLAUDE.md` (правила) и этот журнал, чтобы работать и из облака.
 - **15.12, дома:** фазилет «Rejepde 7 gün oraza» опубликован на 16.12.
 - **15.12, дома:** фазилет «Rejepde 6 gün oraza» на 15.12; 31-е дуа (Ibn Maje, 925) в очередь.
+
+## Черновик Miraç (не опубликован, ждёт выбора пользователя)
+
+Источник: cubbeliahmethoca.com.tr, статьи «Mi‘râc Gecesi Namazları» и «Yirmi Yedinci Gün Orucu». Арабский взят из статьи; чтение и перевод составил Claude, на проверке. Ночь: 4.01 с Agşam, день: 5.01.
+
+**1. 12 rekagat we 100 tesbih**
+- Fazileti: Enes ibn Mälikden (radyýallahu anh) rowaýat edilen hadys-y şerifde Resulullah (sallallahu aleýhi we sellem) şeýle buýurdy: «Rejepde bir gije bar, şonda amal edene ýüz ýyllyk sogap ýazylýar. Ol Rejebiň gutarmagyna üç gije galandadyr.» Kim şu namazy okap, zikrlerini aýdyp, dünýä ýa-da ahyret üçin dileg etse we ertesi oraza niýet etse, günä iş üçin dileg etmedik bolsa, Allahu Tagala ähli dogalaryny kabul edýär.
+- Okalyşy: 12 rekagat, her 2 rekagatda salam. Her rekagatda: Fatiha 1, Kurandan bir süre 1.
+- Soň: tesbih 100, istigfar 100, salawat 100, soňra dileg.
+- سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ.
+- Okalyşy: Subhanallahi wel-hamdu lillahi we la ilahe illallahu wallahu ekber.
+- Manysy: Allah ähli kemçiliklerden päkdir, hamd Allaha mahsusdyr, Allahdan başga ilah ýokdur, Allah iň beýikdir.
+- Çeşme: Beýhaky, Fezailul-ewkat, 12; Şuabul-iman, 3531.
+
+**2. 12 rekagat, her rekagatda 100 Yhlas**
+- Fazileti: Ibn Apbas (radyýallahu anhuma) aýdýar: «Bu gije amal edeniň sogaby on müň ýyl ybadat ýalydyr. Ol Nebiniň (sallallahu aleýhi we sellem) Miraja çykarylan gijesidir.» Kim gündizini oraza tutup, gijesinde bu namazy okasa, oňa on müň ýyllyk ybadatyň sogaby ýazylýar, on ýyllyk günäleri öçürilýär we uly günälerden saklandygyça otdan azatlyk ýazylýar.
+- Okalyşy: 12 rekagat. Her rekagatda: Fatiha 1, Yhlas 100.
+- Soň oturyp: Allaha hamd, salawat, ähli möminler üçin istigfar, Fatiha 4, Yhlas 4, soňra:
+- اَللّٰهُ رَبّٖي لَا أُشْرِكُ بِهِ شَيْئًا.
+- Okalyşy: Allahu rabbi la uşriku bihi şeý'a.
+- Manysy: Meniň Rabbim diňe Allahdyr, men Oňa hiç zady şärik goşmaýaryn.
+- Soňra 400 gezek (başga rowaýatda 4 gezek):
+- سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ.
+- Okalyşy: Subhanallahi wel-hamdu lillahi we la ilahe illallahu wallahu ekber, we la hawle we la kuwwete illa billah.
+- Manysy: Allah ähli kemçiliklerden päkdir, hamd Allaha mahsusdyr, Allahdan başga ilah ýokdur, Allah iň beýikdir. Güýç-kuwwat diňe Allahdandyr.
+- Soňra dileg edilýär.
+- Çeşme: Omar en-Nesefi, Kitabul-ýewakyt, 87a–87b; el-Hekkäri, Fezailul-agmal, 94b.
+
+**3. 30 rekagat**
+- Okalyşy: ikiden 30 rekagat. 1-nji rekagatda: Fatiha 1, Zilzal 1. 2-nji rekagatda: Fatiha 1, Yhlas 1.
+- Soň: Fatiha 4, Yhlas 4, 1-nji namazdaky tesbih 7 gezek, «Allahu rabbi…» 1 gezek, salawat, möminler üçin istigfar, soňra dileg.
+- Çeşme: Şeýhul-Yslam el-Hekkäri, Fezailul-agmal, 95b–96a.
+
+**4. 2 rekagat (iň gysgasy)**
+- Fazileti: Kim bu namazy okap, şu dogany aýtsa, Allahu Tagala dogasyny kabul edýär, şanyny beýgeldýär, ýalbaryşyna rehim edýär we kalplar ölen gününde onuň kalbyny diri saklaýar.
+- Okalyşy: 2 rekagat. Her rekagatda: Fatiha 1, Yhlas 20. Salamdan soň salawat 10, soňra:
+- اَللّٰهُمَّ إِنّٖي أَسْأَلُكَ بِمُشَاهَدَةِ أَسْرَارِ الْمُحِبّٖينَ وَبِالْخَلْوَةِ الَّتٖي خَصَّصْتَ بِهَا سَيِّدَ الْمُرْسَلٖينَ حٖينَ أَسْرَيْتَ بِهِ لَيْلَةَ السَّابِعِ وَالْعِشْرٖينَ أَنْ تَرْحَمَ قَلْبِيَ الْحَزٖينَ وَتُجٖيبَ دَعْوَتٖي يَا أَكْرَمَ الْأَكْرَمٖينَ!
+- Okalyşy: Allahumme inni es'eluke bi-muşahedeti esraril-muhibbine we bil-halwetilleti hassaste biha seýýidel-murseline hine esraýte bihi leýletes-sabigi wel-yşrine en terhame kalbiýel-hazine we tujibe dagweti ýa ekremel-ekremin.
+- Manysy: Eý Allah! Eý keremlileriň iň keremlisi! Senden aşyklaryň syrlaryny müşahede etmegiň hormatyna we ýigrimi ýedinji gije Miraja çykaranyňda pygamberleriň Seýýidine aýratyn beren halwetiň hormatyna gamgyn kalbyma rehim etmegiňi we dogamy kabul etmegiňi dileýärin.
+- Çeşme: es-Safuri, Nuzhetul-mejalis, 1/141, 2/90.
+
+**5. 12 rekagat we sejdede dileg**
+- Okalyşy: Ýassydan soň 12 rekagat, Kurandan aňsat geleni okalýar. Rowaýatda 4 rekagatda bir salam; makalada: 2 rekagatda salam bermek esasdyr.
+- Soň: şu zikr 100, istigfar 100, salawat 100, soňra sejdä baryp dileg:
+- سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ.
+- Okalyşy: Subhanallahi wel-hamdu lillahi we la ilahe illallahu wallahu ekber, we la hawle we la kuwwete illa billahil-aliýýil-azym.
+- Manysy: Allah ähli kemçiliklerden päkdir, hamd Allaha mahsusdyr, Allahdan başga ilah ýokdur, Allah iň beýikdir. Güýç-kuwwat diňe Beýik we Uly Allahdandyr.
+- Çeşme: Muhammed ibn Hatyruddin, el-Jewahirul-hams, 57.
+
+**27-nji gün orazasy (5.01)**
+- Selman Farisiden (radyýallahu anh): «Rejepde bir gün we bir gije bar. Şol güni oraza tutup, gijesini ybadat bilen geçiren kişi ýüz ýyl oraza tutup, ýüz ýyl gije ybadat eden ýaly bolýar.» (Beýhaky, Şuabul-iman, 3530; el-Gunýe 1/332)
+- Ebu Hureýreden (radyýallahu anh): «Rejebiň ýigrimi ýedinji güni oraza tutana altmyş aýyň orazasynyň sogaby ýazylýar.» (el-Gunýe 1/332)
 
 ## Черновик Ýassy (не опубликован, ждёт утверждения)
 
