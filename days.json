@@ -2247,6 +2247,21 @@
    ]
   }
  },
+ "_bellik_hepde": "hepde: hepdelik okalýan zatlar, aýa bagly däl — ýylyň 12 aýynda-da görkezilýär (dow: 0 — ýekşenbe … 6 — şenbe). Diňe bir aýa degişlisi months[aý].timed.hepde içinde.",
+ "hepde": [
+  {
+   "k": "SL",
+   "dow": 2,
+   "label": "Sişenbe · ikindiden soň",
+   "w": "Ikindiden soň",
+   "p": "Beladan goranmak dogasy · 3 gezek",
+   "tes": "Sişenbe ikindiden soň okalýan doga",
+   "win": [
+    "Ikindi",
+    "Agşam"
+   ]
+  }
+ ],
  "tesbih": {
   "Öýle": [
    {
@@ -2462,6 +2477,25 @@
      "Ibn Weddahdan (radyýallahu anh) rowaýat edilýär: Kim Penşenbe güni ikindiden soň (Anna gijesini garşylamak üçin) şeýle diýse, Allah (jelle jelaluhu) hökman bir perişdäni wezipelendirer; ol: «Pylany ogly pylany Saňa salam aýdýar» diýip, bu salamy Resulullaha (sallallahu aleýhi we sellem) ýetirer."
     ],
     "src": "Ibn Beşkuwal, Kitabul-Kurbe, №109, sah. 123; Sehawi, el-Kawlul-Bedi', №286"
+   }
+  ],
+  "Sişenbe ikindiden soň okalýan doga": [
+   {
+    "n": 3,
+    "ar": [
+     "اَللّٰهُمَّ يَا كَافِىَ الْبَلَاءِ اِكْفِنَا الْبَلَاءَ قَبْلَ نُزُولِهِ مِنَ السَّمَاءِ",
+     "يَا اَللّٰهُ يَا اَللّٰهُ يَا اَللّٰهُ يَا اَللّٰهُ يَا اَللّٰهُ يَا اَللّٰهُ يَا اَللّٰهُ"
+    ],
+    "ok": [
+     "Allahumme ýa kafiýel-bela'i, ikfinel-bela'e kable nuzulihi mines-sema'i.",
+     "Ýa Allah, ýa Allah, ýa Allah, ýa Allah, ýa Allah, ýa Allah, ýa Allah."
+    ],
+    "mn": "Eý, Allahym! Eý, belalara garşy ýeterlik bolan Zat! Bela entek asmandan inmezden öň oňa garşy bize ýeterlik bol. Ýa Allah (7 gezek).",
+    "faz": {
+     "tx": "«Müsnedül-Firdews» atly eserde getirilen hadys-y şerife görä, kim sişenbe güni (ikindiden soň) bu dogany üç gezek okasa, bir sişenbeden beýleki sişenbä çenli goralar.",
+     "src": "Ebu Bekr el-Attas, et-Tezkirul-Mustafa, 158 sah.; Arifan Dergisi, ýanwar 2010, 56 sah.",
+     "mn": "Eý, Allahym! Eý, belalara garşy ýeterlik bolan Zat! Bela entek asmandan inmezden öň oňa garşy bize ýeterlik bol. Ýa Allah (7 gezek)."
+    }
    }
   ]
  },
