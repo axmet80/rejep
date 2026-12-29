@@ -199,7 +199,7 @@ body.fso{overflow:hidden}
 .sec.now .tw{color:var(--gold)}.sec.now .tw::after{content:" · häzir"}
 .pr.cur{border-left:3px solid var(--gold)!important;padding-left:6px}
 .faz{margin:8px 0 2px;padding:6px 10px;border-left:2px solid var(--gold);background:rgba(201,162,39,.08);font-size:15.5px;line-height:1.45;font-style:italic;color:var(--ink)}.faz small{font:11.5px var(--sys);font-style:normal;color:var(--mut)}
-.sura{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}.bead.sb{aspect-ratio:auto;max-height:none;min-height:44px;border-radius:999px;font:600 14px var(--serif)}
+.sura{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}.bead.sb{aspect-ratio:auto;max-height:none;min-height:44px;border-radius:999px;font:600 14px var(--serif)}.bead.sb:last-child:nth-child(odd){grid-column:1/-1}
 .src{font:11.5px var(--sys);color:var(--mut);margin:8px 0 0;text-align:center}
 body:not(.okm) .ok.ok1{display:block}
 .sp{color:var(--gold);font-weight:400}
@@ -435,11 +435,14 @@ function cardH(it){
  if(it.faz)h+='<p class="faz">'+esc(it.faz.t).replace(/\n/g,'<br>')+' <small>('+esc(it.faz.by||'Evrâd-ı Mahmûdiyye, '+it.faz.src)+')</small></p>';
  if(it.note)h+='<p class="note">'+esc(it.note)+'</p>';
  if(it.rk)h+=it.rk.map(([l,s])=>'<div class="rk"><b>'+esc(l)+'</b><div class="su">'+s.map(([n,c])=>'<span>'+esc(n)+' <i>×'+c+'</i></span>').join('')+'</div></div>').join('');
- if(it.rk&&!it.ay)h+='<p class="ykh">Bilmeýän süräňiziň ýerine Yhlas süresini okaň.</p>';
+ if(it.rk)h+='<p class="ykh">Bilmeýän süräňiziň ýerine Yhlas süresini okaň.</p>';
  if(it.sal)h+='<div class="sal"><b>Salawat (öňünden we soňundan):</b>'+txt(it.sal)+'</div>';
  h+=txt(it);
  (it.info||[]).forEach(b=>{h+=box(b)});
- it.parts.forEach((p,k)=>{h+=partH(it,p,k)});
+ it.parts.forEach((p,k)=>{if(!p.sb){h+=partH(it,p,k);return}   // sb — süre düwmeleri bir topar bolup (her günüň wirdi ýaly)
+  if(!k||!it.parts[k-1].sb)h+='<div class="part">'+(p.head?'<p class="plab">'+esc(p.head)+'</p>':'')+'<div class="sura">';
+  h+='<button class="bead sb'+(st(it.id).p[k]?' on':'')+'" data-i="'+it.id+'" data-k="'+k+'" data-x="1">'+esc(p.lab)+'</button>';
+  if(!(it.parts[k+1]||{}).sb)h+='</div></div>'});
  return h+'</article>';
 }
 const OPEN={};
@@ -832,7 +835,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=64;
+const VER=65;
 /* Täzele: GitHub keşini aýlanyp geçmek üçin salga wagt belgisi goşulýar; 2 sekuntdan soň her halda täzelenýär */
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';let done=false;const go=()=>{if(done)return;done=true;location.replace(location.pathname+'?t='+Date.now())};setTimeout(go,2000);try{navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).then(go,go)}catch(x){go()}}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
