@@ -1376,6 +1376,9 @@
      "sec": "A1",
      "once": "selman3",
      "upto": 30,
+     "gec": [
+      27
+     ],
      "t": "Selmanyň (radyýallahu anh) rowaýat eden namazy · aýyň ahyrynda okalýan 10 rekagat",
      "pill": "5 salam",
      "faz": {
@@ -1421,6 +1424,303 @@
         "وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ"
        ],
        "ok": "La ilähe illallahu wahdehu la şerike leh, lehul-mulku we lehul-hamdu, ýuhýi we ýumitu, we huwe haýýun la ýemutu, bi ýedihil-haýru, we huwe ala kulli şeýin kadir, we sallallahu ala seýýidina Muhammedin we ala älihit-tahirine, we la hawle we la kuwwete illa billahil-aliýýil-azym."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "1448-07-27",
+   "eve": "2027-01-04",
+   "hy": 1448,
+   "hm": 7,
+   "hd": 27,
+   "title": "Miraç gijesi",
+   "short": "Miraç",
+   "store": "rejep1448-gun26",
+   "special": true,
+   "planTitle": "Gijäniň plany",
+   "secs": [
+    {
+     "k": "G",
+     "o": 4.5,
+     "label": "Gije dowamynda",
+     "big": true,
+     "w": "Gije",
+     "p": "Miraç namazlary · 12 we 2 rekagat",
+     "win": [
+      "Agşam",
+      "05:30+"
+     ]
+    },
+    {
+     "k": "Y",
+     "label": "Ýassy namazyndan soň",
+     "big": true,
+     "w": "Ýassydan soň",
+     "p": "Miraç namazlary · 12 we 30 rekagat",
+     "at": "Ýassy",
+     "win": [
+      "Ýassy",
+      "05:30+"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "mir12",
+     "sec": "G",
+     "t": "12 rekagat · Miraç gijesi",
+     "pill": "6 salam",
+     "faz": {
+      "t": "Enes ibn Mälikden (radyýallahu anh) rowaýat edilen hadys-y şerifde Resulullah (sallallahu aleýhi we sellem) şeýle buýurdy: «Rejepde bir gije bardyr, şonda amal edene ýüz ýyllyk sogap ýazylar. Ol Rejebiň gutarmagyna üç gije galandadyr. Kim şol gije on iki rekagat okap, zikrlerini aýdyp, soňra dünýä ýa-da ahyret üçin özi hakda islän zadyny dilese we ertesi oraza niýet etse, günä iş dilemese, hakykatdan-da, Allahu Tagala onuň ähli dogalaryny kabul edýär.»",
+      "by": "Beýhaky, Fezailul-ewkat, 12; Şuabul-iman, 3531; Ibn Asakir, el-Emali, 6 sah."
+     },
+     "note": "Her 2 rekagatda oturyp, Ettehiýýatu, Allahumme salli we Allahumme barik okalýar, soň salam berilýär.",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Kurandan bir süre",
+         1
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 6,
+       "lab": "Her salamdan soň basyň"
+      },
+      {
+       "t": "c",
+       "n": 100,
+       "head": "Namazdan soň 100 gezek",
+       "ar": "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ",
+       "ok": "Subhanallahi wel-hamdu lillahi we la ilahe illallahu wallahu ekber.",
+       "mn": "Allah ähli kemçiliklerden päkdir, hamd Allaha mahsusdyr, Allahdan başga ilah ýokdur, Allah iň beýikdir."
+      },
+      {
+       "t": "c",
+       "n": 100,
+       "head": "Istigfar 100 gezek",
+       "ar": "أَسْتَغْفِرُ اللّٰهَ",
+       "ok": "Estagfirullah.",
+       "mn": "Allahdan bagyşlanmak dileýärin."
+      },
+      {
+       "t": "c",
+       "n": 100,
+       "head": "Salawat 100 gezek",
+       "ar": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِهٖ وَسَلِّمْ",
+       "ok": "Allahumme salli ala seýýidina Muhammedin we ala alihi we sellim.",
+       "mn": "Allahym! Seýýidimiz Muhammede we onuň maşgalasyna salat we salam eýle."
+      },
+      {
+       "t": "x",
+       "head": "Soňra dünýä we ahyret üçin dileg edilýär, ertesi oraza niýet edilýär.",
+       "lab": "Dileg etdim"
+      }
+     ]
+    },
+    {
+     "id": "mir2",
+     "sec": "G",
+     "t": "2 rekagat · Miraç gijesi",
+     "pill": "1 salam",
+     "faz": {
+      "t": "Merfug habarda şeýle gelýär: «Kim Rejebiň ýigrimi ýedinji gijesi bu namazy okap, şu dogany aýtsa, Allahu Tagala elbetde onuň dogasyny kabul edýär, şanyny beýgeldýär, ýalbaryşyna rehim edýär we kalplar ölen gününde onuň kalbyny diri saklaýar.»",
+      "by": "es-Safuri, Nuzhetul-mejalis, 1/141, 2/90; el-Hajje Dürriýýe Halil el-Hurfan, el-Fewaidul-Ilahiýýe, 93 sah."
+     },
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         20
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 1,
+       "lab": "Salamdan soň basyň"
+      },
+      {
+       "t": "c",
+       "n": 10,
+       "head": "Salawat 10 gezek",
+       "ar": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِهٖ وَسَلِّمْ",
+       "ok": "Allahumme salli ala seýýidina Muhammedin we ala alihi we sellim.",
+       "mn": "Allahym! Seýýidimiz Muhammede we onuň maşgalasyna salat we salam eýle."
+      },
+      {
+       "t": "x",
+       "lab": "Okadym",
+       "head": "Soňra şu doga okalýar:",
+       "ar": "اَللّٰهُمَّ إِنّٖي أَسْأَلُكَ بِمُشَاهَدَةِ أَسْرَارِ الْمُحِبّٖينَ وَبِالْخَلْوَةِ الَّتٖي خَصَّصْتَ بِهَا سَيِّدَ الْمُرْسَلٖينَ حٖينَ أَسْرَيْتَ بِهِ لَيْلَةَ السَّابِعِ وَالْعِشْرٖينَ أَنْ تَرْحَمَ قَلْبِيَ الْحَزٖينَ وَتُجٖيبَ دَعْوَتٖي يَا أَكْرَمَ الْأَكْرَمٖينَ!",
+       "ok": "Allahumme inni es'eluke bi-muşahedeti esraril-muhibbine we bil-halwetilleti hassaste biha seýýidel-murseline hine esraýte bihi leýletes-sabigi wel-yşrine en terhame kalbiýel-hazine we tujibe dagweti ýa ekremel-ekremin.",
+       "mn": "Eý Allah! Eý keremlileriň iň keremlisi! Hakykatdan-da, men Senden aşyklaryň syrlaryny müşahede etmegiň bereketine we ýigrimi ýedinji gije Miraja çykaranyňda pygamberleriň Seýýidine aýratyn beren halwetiň hormatyna gamgyn kalbyma rehim etmegiňi we dogamy kabul etmegiňi dileýärin."
+      }
+     ]
+    },
+    {
+     "id": "mir12y",
+     "sec": "Y",
+     "t": "12 rekagat · Miraç gijesi",
+     "pill": "3 salam",
+     "faz": {
+      "t": "Kim muny edip, soňra sejdä baryp Allahu Tagaladan bir hajatyny dilese, Allahu Tagala onuň hajatyny bitirýär.",
+      "by": "Muhammed ibn Hatyruddin, el-Jewahirul-hams, 57 sah."
+     },
+     "note": "Ýassy namazyndan soň. On iki rekagat üç salam bilen: her dört rekagatda bir salam.",
+     "rk": [
+      [
+       "Her rekagatda",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Kurandan aňsat geleni",
+         1
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 3,
+       "lab": "Her salamdan soň basyň"
+      },
+      {
+       "t": "c",
+       "n": 100,
+       "head": "Namazdan soň 100 gezek",
+       "ar": "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ",
+       "ok": "Subhanallahi wel-hamdu lillahi we la ilahe illallahu wallahu ekber, we la hawle we la kuwwete illa billahil-aliýýil-azym.",
+       "mn": "Allah ähli kemçiliklerden päkdir, hamd Allaha mahsusdyr, Allahdan başga ilah ýokdur, Allah iň beýikdir. Beýik we Uly Allahyň kömegi bolmasa, günäden gaýtmaga-da, ybadat etmäge-de güýç ýokdur."
+      },
+      {
+       "t": "c",
+       "n": 100,
+       "head": "Istigfar 100 gezek",
+       "ar": "أَسْتَغْفِرُ اللّٰهَ",
+       "ok": "Estagfirullah.",
+       "mn": "Allahdan bagyşlanmak dileýärin."
+      },
+      {
+       "t": "c",
+       "n": 100,
+       "head": "Salawat 100 gezek",
+       "ar": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِهٖ وَسَلِّمْ",
+       "ok": "Allahumme salli ala seýýidina Muhammedin we ala alihi we sellim.",
+       "mn": "Allahym! Seýýidimiz Muhammede we onuň maşgalasyna salat we salam eýle."
+      },
+      {
+       "t": "x",
+       "head": "Soňra sejdä baryp, Allahdan hajatyňy dile.",
+       "lab": "Dileg etdim"
+      }
+     ]
+    },
+    {
+     "id": "mir30",
+     "sec": "Y",
+     "t": "30 rekagat · Miraç gijesi",
+     "pill": "15 salam",
+     "faz": {
+      "t": "Şeýhul-Yslam Hekkäri (rahimehullah) şeýle diýipdir: Rejebiň ýigrimi ýedinji gijesi otuz rekagat okalýar. Kim bu namazy we zikrlerini tamamlap, soňra Allahu Tagaladan hajatyny dilese, Allahu Tagala oňa myradyny ihsan edýär.",
+      "by": "Ebul-Hasan Aly el-Kuraşy el-Hekkäri, Fezailul-agmal, 95b–96a"
+     },
+     "note": "Ýassy namazyndan soň. Her 2 rekagatda salam berilýär.",
+     "rk": [
+      [
+       "1-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Zilzal",
+         1
+        ]
+       ]
+      ],
+      [
+       "2-nji rekagat",
+       [
+        [
+         "Fatiha",
+         1
+        ],
+        [
+         "Yhlas",
+         1
+        ]
+       ]
+      ]
+     ],
+     "parts": [
+      {
+       "t": "b",
+       "n": 15,
+       "lab": "Her salamdan soň basyň"
+      },
+      {
+       "t": "b",
+       "n": 4,
+       "lab": "Namazdan soň Fatiha 4 gezek"
+      },
+      {
+       "t": "b",
+       "n": 4,
+       "lab": "Yhlas 4 gezek"
+      },
+      {
+       "t": "c",
+       "n": 7,
+       "head": "Soňra 7 gezek",
+       "ar": "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ",
+       "ok": "Subhanallahi wel-hamdu lillahi we la ilahe illallahu wallahu ekber.",
+       "mn": "Allah ähli kemçiliklerden päkdir, hamd Allaha mahsusdyr, Allahdan başga ilah ýokdur, Allah iň beýikdir."
+      },
+      {
+       "t": "x",
+       "lab": "Okadym",
+       "head": "Soňra:",
+       "ar": "اَللّٰهُ رَبّٖي لَا أُشْرِكُ بِهِ شَيْئًا",
+       "ok": "Allahu rabbi la uşriku bihi şeý'a.",
+       "mn": "Meniň Rabbim diňe Allahdyr, men Oňa hiç zady şärik goşmaýaryn."
+      },
+      {
+       "t": "x",
+       "lab": "Salawat okadym",
+       "head": "Salawat:",
+       "ar": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِهٖ وَسَلِّمْ",
+       "ok": "Allahumme salli ala seýýidina Muhammedin we ala alihi we sellim.",
+       "mn": "Allahym! Seýýidimiz Muhammede we onuň maşgalasyna salat we salam eýle."
+      },
+      {
+       "t": "x",
+       "lab": "Dileg etdim",
+       "head": "Soňra mömin erkekler we aýallar üçin istigfar et, soň Allahdan hajatyňy dile."
       }
      ]
     }
