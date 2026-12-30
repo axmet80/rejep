@@ -14,7 +14,7 @@
 На сайте v67 (дни по табличке `aylar` в `days.json`; новый месяц или год — дописать туда дату 1-го числа). Нижние списки держать свежими: сделанное убирать.
 
 **Открытые вопросы к пользователю**
-- **Срочно, до четверга 31.12:** ставить ли намаз 4 rekagat (между Öýle и Ikindi) и на Джуму 1.01 (и 8.01)? На сайте он только для первой Джумы Rejep. Claude спросил 29.12, ответа нет, не делалось.
+- **Срочно, до четверга 31.12:** делать ли карточку намаза 4 rekagat «Rejebiň anna güni» (между Öýle и Ikindi) на Джуму 1.01 и 8.01? 30.12 Claude показал текст (раздел «Черновик: намаз Джумы Rejep» внизу), пользователь попросил источник и спросил, достоверный ли он, когда и как читать; ответ дан, «делай» ещё не было. На сайте ничего не менялось: там только намаз первой Джумы, он другой.
 - **v67 опубликована 29.12, из дома**, ждём проверку на iPhone (ближайший показ 5.01 после Ikindi): дуа вторника после Ikindi («Beladan goranmak dogasy», 3 раза) — полоса, строка плана, фазилет; весь год (`hepde` в корне `days.json`). Чтение и перевод составил Claude, показаны перед «публикуй»; первое дуа из книги (3 раза утром и вечером) пользователь решил не ставить.
 - **Правило пользователя (29.12):** зикр «каждый вторник» (по дню недели) или без времени ставить на все 12 месяцев, не только на Rejep.
 - **Времена намазов в `days.json` только до 31.03.2027:** с апреля еженедельные зикры видны в плане без часов и без полосы. Нужны времена на остальной год.
@@ -77,6 +77,7 @@
 
 ## Записи (новые сверху)
 
+- **30.12, дома:** обсуждали намаз 4 rekagat Джумы Rejep (1.01 и 8.01): текст, источник, время и порядок показаны, решения пользователя пока нет; черновик внизу. Публикаций за день не было. После этого Claude предложил вернуться к Miraj (вечер 4.01): советует намаз 2 rekagat и 12 rekagat с тесбихами, пользователь не выбрал.
 - **30.12, дома:** сверка журнала (за 29.12, прошла утром 30.12): в «Сейчас» добавлен вопрос без ответа о 4 rekagat на Джуму 1.01 и обновлена строка Miraj. Остальное за 29.12 уже было записано.
 - **29.12, дома:** дуа вторника после Ikindi («Allahumme ýa kafiýel-bela'i…», 3 раза) с фазилетом с картинки (Müsnedül-Firdews; et-Tezkirul-Mustafa 158; Arifan 01.2010, 56). Новый общий список `hepde` в корне `days.json` — на все 12 месяцев; функция `HEP` в `index.html`. v67, **опубликовано 29.12** («публикуй»).
 - **29.12, дома:** второй готовый зикр в Tesbih — «Istigfar» (id `istk` в `PRE`), 100 раз; арабский переписан с картинки пользователя («…el-azymel-kerimel-lezi…»), написание приведено к виду сайта. Фазилет нашёл Claude: Ebu Dawud, Witr 26 / Tirmizi, Dagawat 118 / Hakim 1/511; Ibn Ebi Şeýbe 30060 (5 раз); Muslim 2702 (100 раз в день, про тобу вообще). В хадисах слова короче, без «el-Kerim». Сделано в v66 (`index.html`, `sw.js`), **опубликовано 29.12** («публикуй»).
@@ -267,3 +268,30 @@
 ```json
 {"ar": "أَعُوذُ بِاللّٰهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ", "ok": "E'uzu billahil-azymi we bi-wejhihil-kerimi we sultanihil-kadimi mineş-şeýtanir-rajim.", "mn": "Kowlan şeýtandan beýik Allaha, Onuň gymmatly Jemalyna we başlangyjy bolmadyk Soltanlygyna sygynýaryn."}
 ```
+
+## Черновик: намаз Джумы Rejep (30.12, не опубликовано)
+
+Ждёт «делай», потом «публикуй». Статья: https://cubbeliahmethoca.com.tr/receb-i-serif-in-cuma-gunu-kilinan-dort-rekat-namazin-fazileti (24.12.2026). Арабский скопирован из статьи в домашнем чате, перед публикацией сверить с ней; чтение, перевод и сокращение фазилета — Claude, пользователь ещё не подтвердил.
+
+**4 rekagat · Rejebiň anna güni** — между Öýle и Ikindi (1.01 до 16:30, 8.01 до 16:36). В статье «любая Джума Rejep», назван 1 января; 8.01 (30 Rejep) добавил Claude. Достаточно одной Джумы.
+
+Her rekagatda: Fatiha 1, Aýatul-Kürsi 5, Yhlas 7, Felak 5, Nas 5. Один салам после 4-го — так понял Claude, прямо в статье не сказано.
+
+Salamdan soň:
+
+1. **25 gezek:** لَا إِلٰهَ إِلَّا اللّٰهُ الْكَبٖيرُ الْمُتَعَالْ
+   - La ilahe illallahul-kebirul-muteal.
+   - Beýik we Iň Ýokary Allahdan başga ilah ýokdur.
+2. **25 gezek:** لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ الْكَبٖيرِ الْمُتَعَالْ
+   - La hawle we la kuwwete illa billahil-aliýýil-azymil-kebiril-muteal.
+   - Güýç-kuwwat diňe Beýik, Uly, Iň Uly we Iň Ýokary Allahdandyr.
+3. **5 gezek:** اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِهٖ وَسَلِّمْ
+   - Allahumme salli ala seýýidina Muhammedin we ala alihi we sellim.
+   - Allahym! Seýýidimiz Muhammede we onuň maşgalasyna salat we salam eýle.
+4. **25 gezek:** أَسْتَغْفِرُ اللّٰهَ الْعَظٖيمَ الْحَيَّ الْقَيُّومَ وَأَسْأَلُهُ التَّوْبَةَ
+   - Estagfirullahel-azymel-haýýel-kaýýume we es'eluhut-tewbe.
+   - Diri we hemme zady dolandyryjy Beýik Allahdan bagyşlanmak dileýärin we Ondan toba soraýaryn.
+
+Fazilet (gysgaça): Ebud-Derdadan (radyýallahu anh) rowaýat edilýär: kim Rejebiň islendik anna gününde bu namazy okap, zikrlerini aýtsa, oňa geçen günäleriniň bagyşlanandygy habar berilýär, kyýamat güni ol pygamberler topary bilen jennete girizilýär.
+
+Çeşme: Omar el-Mewsili, Wesiletül-müteabbidin, 5/154–155; Hazinetül-esrar, 67 sah. Сами книги не открывали, только статью; силу хадиса статья не указывает.
