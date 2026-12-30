@@ -163,6 +163,95 @@
     ],
     "hepde": [
      {
+      "k": "RC",
+      "bir": 1,
+      "dow": 5,
+      "label": "Rejebiň anna güni",
+      "big": true,
+      "w": "Öýleden soň",
+      "p": "Rejebiň anna namazy · 4 rekagat",
+      "win": [
+       "Öýle",
+       "Ikindi"
+      ],
+      "item": {
+       "id": "g-rejep-anna4",
+       "t": "4 rekagat · Rejebiň anna güni",
+       "pill": "1 salam",
+       "faz": {
+        "t": "Ebud-Derdadan (radyýallahu anh) rowaýat edilýär: kim Rejebiň islendik anna gününde bu namazy okap, zikrlerini aýtsa, oňa geçen günäleriniň bagyşlanandygy habar berilýär, kyýamat güni ol pygamberler topary bilen jennete girizilýär.",
+        "by": "Omar el-Mewsili, Wesiletül-müteabbidin, 5/154–155; Hazinetül-esrar, 67 sah."
+       },
+       "note": "Öýle bilen ikindiniň arasynda. Dört rekagat bir salam bilen. Rejebiň islendik anna gününde bir gezek okalýar.",
+       "rk": [
+        [
+         "Her rekagatda",
+         [
+          [
+           "Fatiha",
+           1
+          ],
+          [
+           "Aýatul-Kürsi",
+           5
+          ],
+          [
+           "Yhlas",
+           7
+          ],
+          [
+           "Felak",
+           5
+          ],
+          [
+           "Nas",
+           5
+          ]
+         ]
+        ]
+       ],
+       "parts": [
+        {
+         "t": "b",
+         "n": 1,
+         "lab": "Salamdan soň basyň"
+        },
+        {
+         "t": "c",
+         "n": 25,
+         "head": "Salam berenden soň 25 gezek",
+         "ar": "لَا إِلٰهَ إِلَّا اللّٰهُ الْكَبٖيرُ الْمُتَعَالْ",
+         "ok": "La ilahe illallahul-kebirul-muteal.",
+         "mn": "Beýik we Iň Ýokary Allahdan başga ilah ýokdur."
+        },
+        {
+         "t": "c",
+         "n": 25,
+         "head": "Soňra 25 gezek",
+         "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظٖيمِ الْكَبٖيرِ الْمُتَعَالْ",
+         "ok": "La hawle we la kuwwete illa billahil-aliýýil-azymil-kebiril-muteal.",
+         "mn": "Güýç-kuwwat diňe Beýik, Uly, Iň Uly we Iň Ýokary Allahdandyr."
+        },
+        {
+         "t": "c",
+         "n": 5,
+         "head": "Salawat 5 gezek",
+         "ar": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِهٖ وَسَلِّمْ",
+         "ok": "Allahumme salli ala seýýidina Muhammedin we ala alihi we sellim.",
+         "mn": "Allahym! Seýýidimiz Muhammede we onuň maşgalasyna salat we salam eýle."
+        },
+        {
+         "t": "c",
+         "n": 25,
+         "head": "Istigfar 25 gezek",
+         "ar": "أَسْتَغْفِرُ اللّٰهَ الْعَظٖيمَ الْحَيَّ الْقَيُّومَ وَأَسْأَلُهُ التَّوْبَةَ",
+         "ok": "Estagfirullahel-azymel-haýýel-kaýýume we es'eluhut-tewbe.",
+         "mn": "Diri we hemme zady dolandyryjy Beýik Allahdan bagyşlanmak dileýärin we Ondan toba soraýaryn."
+        }
+       ]
+      }
+     },
+     {
       "k": "PS",
       "dow": 4,
       "label": "Penşenbe · ikindiden soň",
