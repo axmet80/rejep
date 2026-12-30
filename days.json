@@ -929,6 +929,11 @@
     },
     {
      "id": "n27b",
+     "gun": 2,
+     "gunP": [
+      "2 rekagat",
+      "Regaib 12 rekagat"
+     ],
      "sec": "A1",
      "t": "2 rekagat · ikinji gije",
      "pill": "1 salam",
@@ -2924,18 +2929,18 @@
    "ad": "Miraç gijesi",
    "bel": "Rejebiň 27-nji gijesi",
    "gije": true,
-   "onden": null,
-   "tx": "",
+   "onden": 2,
+   "tx": "Şu gije Miraç namazlary okalýar: 12 rekagat, 2 rekagat, Ýassydan soň 12 we 30 rekagat.\n\nErtesi gün, 27 Rejepde, oraza tutulýar. Oraza gijesinden niýet ediň.",
    "src": ""
   },
   {
    "eve": "2027-01-05",
-   "ad": "Miraç güni",
+   "ad": "Miraç güni · oraza",
    "bel": "Rejebiň 27-nji güni",
    "gije": false,
-   "onden": null,
-   "tx": "",
-   "src": ""
+   "onden": 2,
+   "tx": "Miraç güni oraza tutulýar. Oraza gijesinden niýet ediň.\n\nEbu Hureýreden (radyýallahu anh) rowaýat edilýär: «Rejebiň ýigrimi ýedinji güni oraza tutana altmyş aýyň orazasynyň sogaby ýazylýar.»",
+   "src": "el-Gunýe, 1/332"
   }
  ],
  "doga": {
