@@ -845,33 +845,39 @@ document.addEventListener('click',e=>{
  if(e.target===w||e.target.closest('#ywc'))yatClose();
  else if(e.target.closest('#ywg')){const i=DATA.nights.findIndex(n=>n.eve===YT.p);yatClose();if(i>=0){show(i);window.scrollTo(0,0)}}
 });
-fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};window.REJEP_UZ=d.tesbih_uzyn||{};ayInit();fillDays();tdMigrate();TI=pickNight();show(TI);yat();setTimeout(faz,700)})
+fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};window.REJEP_UZ=d.tesbih_uzyn||{};ayInit();fillDays();tdMigrate();TI=pickNight();show(TI);upBack();yat();setTimeout(faz,700)})
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=74;
+const VER=75;
 /* Täzelenme öz-özünden: täze wersiýa yzda doly ýüklenýär (sw.js), soň sahypa bir gezek täzelenýär.
-   Adam okap otyr (basdy, süýşürdi ýa-da penjire açyk) bolsa — bökdelmeýär: ýokarda zolak çykýar, programma gaýtadan açylanda özi täzelenýär. */
-let UPR=false,UPT=false,UPW=0;const SWC='serviceWorker' in navigator?navigator.serviceWorker:null;
+   Adam okap otyr (4 sekunt içinde basdy ýa-da süýşürdi, penjire açyk, ☀ ýanyk) bolsa — garaşylýar, soň özi täzelenýär we şol ýerine gaýdyp barýar.
+   1 minutda bolmasa — ýokarda zolak hem çykýar. */
+let UPR=false,UPL=0,UPW=0,UPI=0,UPS=0;const SWC='serviceWorker' in navigator?navigator.serviceWorker:null;
 const upBar=()=>{const b=document.getElementById('up');if(b)b.hidden=false};
 const upOpen=()=>[...document.querySelectorAll('.fs,.bc')].some(e=>!e.hidden);
-const upNow=()=>location.replace(location.pathname+'?t='+Date.now());
-function upTry(){if(UPT||upOpen())upBar();else upNow()}
-['pointerdown','keydown','wheel','touchmove'].forEach(t=>window.addEventListener(t,()=>{UPT=true},{passive:true,capture:true}));
+const upNow=()=>{clearInterval(UPI);UPI=0;try{sessionStorage.setItem('rejep-yer',JSON.stringify({t:Date.now(),k:NI===TI?null:night().key,g:!$('GD').hidden,d:!DONE.hidden,o:OPEN,y:scrollY}))}catch(e){}location.replace(location.pathname+'?t='+Date.now())};
+const upBusy=()=>document.hidden||upOpen()||$('wake').classList.contains('on')||Date.now()-UPL<4000;
+function upTry(){if(!UPS)UPS=Date.now();if(!upBusy()){upNow();return}if(Date.now()-UPS>60000)upBar();if(!UPI)UPI=setInterval(upTry,1000)}
+// täzelenenden soň: öňki gije, bölüm we ýeri
+function upBack(){try{const b=JSON.parse(sessionStorage.getItem('rejep-yer'));sessionStorage.removeItem('rejep-yer');if(!b||Date.now()-b.t>60000)return;
+  Object.assign(OPEN,b.o);const i=b.k===null?-1:DATA.nights.findIndex(n=>n.key===b.k);show(i<0?TI:i);if(b.g)tab(false);if(b.d){DONE.hidden=false;$('prog').setAttribute('aria-expanded','true')}
+  const f=()=>{if(!UPL)window.scrollTo(0,b.y)};f();document.fonts&&document.fonts.ready.then(()=>requestAnimationFrame(f))}catch(e){}}
+['pointerdown','keydown','wheel','touchmove'].forEach(t=>window.addEventListener(t,()=>{UPL=Date.now()},{passive:true,capture:true}));
 if(SWC){let had=!!SWC.controller;SWC.addEventListener('controllerchange',()=>{if(!had){had=true;return}UPR=true;UPW?upNow():upTry()})}
 const upAsk=()=>SWC?SWC.getRegistration().then(r=>r&&r.update()).catch(()=>{}):Promise.resolve();
 function upGo(){const b=document.querySelector('#up .upb');if(b)b.textContent='Täzelenýär…';if(UPR||!SWC||!SWC.controller){upNow();return}UPW=1;upAsk();setTimeout(upNow,20000)}
 try{if(/[?&]t=\d/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)}catch(x){}
-function verCheck(){if(navigator.onLine===false)return;fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(s=>{const m=/rejep-v(\d+)/.exec(s);if(!m||!(+m[1]>VER))return;if(!SWC||!SWC.controller){upBar();return}
+function verCheck(){if(UPR||navigator.onLine===false)return;fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(s=>{const m=/rejep-v(\d+)/.exec(s);if(!m||!(+m[1]>VER))return;if(!SWC||!SWC.controller){upBar();return}
  // täze sw.js eýýäm işleýän bolsa — diňe sahypa köne: bir gezek özi täzelenýär; ýogsam ýüklenmegine garaşylýar
  caches.has('rejep-v'+m[1]).then(h=>SWC.getRegistration().then(g=>{if(h&&g&&g.active&&!g.installing&&!g.waiting){let k=null;try{k=sessionStorage.getItem('rejep-up');sessionStorage.setItem('rejep-up',m[1])}catch(e){}if(k===m[1])upBar();else{UPR=true;upTry()}}
-  else{upAsk();setTimeout(upBar,30000)}}))}).catch(()=>{})}
+  else{upAsk();setTimeout(()=>{if(!UPR)upBar()},60000)}}))}).catch(()=>{})}
 setTimeout(verCheck,2500);
 /* internet gelende / sahypa ekrana çykanda / her 10 minutda: täze wersiýa we şu günüň fazileti */
 function fazFetch(){if(navigator.onLine===false||!DATA)return;fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{if(d&&d.fazilet){DATA.fazilet=d.fazilet;faz()}}).catch(()=>{})}
 function fresh(){verCheck();fazFetch()}
 window.addEventListener('online',()=>setTimeout(fresh,1500));
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')return;UPT=false;if(UPR)upTry();else fresh()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')return;UPL=0;if(!UPR)fresh();else if(upOpen())upTry();else upNow()});
 setInterval(()=>{if(document.visibilityState==='visible')fresh()},600000);
 }
 </script>

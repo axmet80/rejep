@@ -1,5 +1,5 @@
 // Rejep sahypasy: internet ýok wagty hem açylmagy üçin
-const C='rejep-v74';
+const C='rejep-v75';
 const FILES=['./','./index.html','./fonts/amasya-ar.ttf','./fonts/ebg.woff2','./fonts/ebg-ext.woff2','./fonts/ebg-i.woff2','./fonts/ebg-i-ext.woff2','./fonts/corm-700.woff2','./fonts/corm-700-ext.woff2','./manifest.json','./icons/icon-180.png','./icons/icon-192.png','./icons/icon-512.png','./days.json','./masyn.html','./masyn.webmanifest'];
 // Hemme faýl täze alynýar; sahypa şu wersiýa däl bolsa (serwer entek köne nusgany berýär) — gurnalmaýar, soň gaýtalanýar
 const get=f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(f);return r});
