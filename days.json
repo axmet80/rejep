@@ -2641,7 +2641,7 @@
    ]
   }
  },
- "_bellik_hepde": "hepde: hepdelik okalýan zatlar, aýa bagly däl — ýylyň 12 aýynda-da görkezilýär (dow: 0 — ýekşenbe … 6 — şenbe). Diňe bir aýa degişlisi months[aý].timed.hepde içinde.",
+ "_bellik_hepde": "hepde: hepdelik okalýan zatlar, aýa bagly däl — ýylyň 12 aýynda-da görkezilýär (dow: 0 — ýekşenbe … 6 — şenbe). Diňe bir aýa degişlisi months[aý].timed.hepde içinde. gunler (dow ýerine): hijri aý → [gün, namaz], aýda bir gezek şol namazdan soň; Agşam we Ýassy — şol günüň gijesi. gysga: 1 — diňe gysga zikirde.",
  "hepde": [
   {
    "k": "SL",
@@ -2654,6 +2654,27 @@
     "Ikindi",
     "Agşam"
    ]
+  },
+  {
+   "k": "KS",
+   "label": "Aýratyn kelime-i şehadet",
+   "p": "Aýratyn kelime-i şehadet · 1 gezek",
+   "tes": "Aýratyn kelime-i şehadet",
+   "gysga": 1,
+   "gunler": {
+    "1": [18, "Öýle"],
+    "2": [5, "Agşam"],
+    "3": [24, "Ýassy"],
+    "4": [4, "Ýassy"],
+    "5": [8, "Agşam"],
+    "6": [23, "Ýassy"],
+    "7": [28, "Ikindi"],
+    "8": [25, "Agşam"],
+    "9": [26, "Agşam"],
+    "10": [11, "Öýle"],
+    "11": [25, "Agşam"],
+    "12": [26, "Öýle"]
+   }
   }
  ],
  "tesbih_uzyn": {
@@ -2919,6 +2940,21 @@
      "tx": "«Müsnedül-Firdews» atly eserde getirilen hadys-y şerife görä, kim sişenbe güni (ikindiden soň) bu dogany üç gezek okasa, bir sişenbeden beýleki sişenbä çenli goralar.",
      "src": "Ebu Bekr el-Attas, et-Tezkirul-Mustafa, 158 sah.; Arifan Dergisi, ýanwar 2010, 56 sah.",
      "mn": "Eý, Allahym! Eý, belalara garşy ýeterlik bolan Zat! Bela entek asmandan inmezden öň oňa garşy bize ýeterlik bol. Ýa Allah (7 gezek)."
+    }
+   }
+  ],
+  "Aýratyn kelime-i şehadet": [
+   {
+    "ar": "أَشْهَدُ اَنْ لاَ اِلٰهَ اِلاَّ اللّٰهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَاَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ وَاَنَّ عِيسٰى عَبْدُ اللّٰهِ وَرَسُولُهُ وَكَلِمَتُهُ أَلْقَاهَا اِلٰى مَرْيَمَ وَرُوحٌ مِنْهُ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ",
+    "ok": "Eşhedu en la ilahe illallahu wahdehu la şerike leh, we enne Muhammeden abduhu we resuluh, we enne Isa abdullahi we resuluhu we kelimetuhu elkaha ila Merýeme we ruhun minh, wel-jennetu hakkun, wen-naru hakk.",
+    "mn": "Şaýatlyk edýärin: Allahdan başga ilah ýokdur, Ol ýekedir, şärigi ýokdur. Muhammet Onuň guly we resulydyr. Isa hem Allahyň guly we resuly, Merýeme goýberen kelimesi we Ondan bir ruhdur. Jennet hakdyr, jähennem hakdyr.",
+    "faz": {
+     "tx": [
+      "Ubadeden (radyýallahu anh) rowaýat edilýär. Resulullah (sallallahu aleýhi we sellem) şeýle buýurdy: «Kim: Allahdan başga ilah ýokdur, Ol ýekedir, hiç şärigi ýokdur; Muhammet Onuň guly we resulydyr; Isa hem Allahyň guly we resuly, Merýeme goýberen kelimesi we Ondan bir ruhdur; jennet hakdyr, jähennem hem hakdyr diýip şaýatlyk etse, Allah ony, nähili amal üstünde bolsa-da, jennete girizer.»",
+      "Başga bir rowaýatda: «Jennetiň sekiz gapysynyň isläninden girer.»"
+     ],
+     "src": "Buhari, Enbiýa: 48, №3252, 3/1267; Muslim, Iman: 10, №28, 1/57; Ahmed ibn Hanbel, el-Müsned, №22738, 8/394",
+     "mn": "Şaýatlyk edýärin: Allahdan başga ilah ýokdur, Ol ýekedir, şärigi ýokdur. Muhammet Onuň guly we resulydyr. Isa hem Allahyň guly we resuly, Merýeme goýberen kelimesi we Ondan bir ruhdur. Jennet hakdyr, jähennem hakdyr."
     }
    }
   ]
