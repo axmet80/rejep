@@ -849,7 +849,7 @@ fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.R
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=73;
+const VER=74;
 /* Täzelenme öz-özünden: täze wersiýa yzda doly ýüklenýär (sw.js), soň sahypa bir gezek täzelenýär.
    Adam okap otyr (basdy, süýşürdi ýa-da penjire açyk) bolsa — bökdelmeýär: ýokarda zolak çykýar, programma gaýtadan açylanda özi täzelenýär. */
 let UPR=false,UPT=false,UPW=0;const SWC='serviceWorker' in navigator?navigator.serviceWorker:null;
@@ -1125,7 +1125,7 @@ const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Stri
 const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n),F=n=>String(n).replace(/\B(?=(\d{3})+$)/g,' '),num=v=>/^\d{1,6}$/.test(String(v).trim())?+v:null;
 const load=()=>{let x=null;try{x=JSON.parse(localStorage.getItem(KEY))}catch(e){}return x&&typeof x==='object'?{...x,d:x.d||{}}:{d:{}}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(K))}catch(e){}};
-let K=load(),V='m',U='w';
+let K=load(),V='m',U='w',N=6;
 const L=()=>NM.filter(x=>K.w||x[0]!=='wit'),today=()=>add(todayEve(),1);           // gün Agşamda başlanýar
 const dn=(k,id)=>(K.d[k]&&K.d[k][id])||0,all=id=>Object.keys(K.d).reduce((s,k)=>s+dn(k,id),0),gal=id=>Math.max(0,(K.v[id]||0)-all(id));
 const day=k=>L().reduce((s,x)=>s+dn(k,x[0]),0),galA=()=>L().reduce((s,x)=>s+gal(x[0]),0);
@@ -1137,13 +1137,13 @@ function per(a,n){let d=0,c=0;for(let i=0;i<n;i++){const k=iso(add(a,i));d+=day(
 const GR=['ýanwar','fewral','mart','aprel','maý','iýun','iýul','awgust','sentýabr','oktýabr','noýabr','dekabr'],T0=()=>iso(wk()),pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const raw=(a,ad)=>{let d=0,c=0;for(let i=0;i<7;i++){const k=iso(add(a,i));d+=day(k);if(!K.s||k>=K.s)c++}return {d,p:Math.min(Math.round(conv(K.p,7)*c/7)+ad,d+galA())}};
 function roll(){const t=T0();if(!K.q||K.q.w>t)K.q={w:t,add:0,r:K.q?K.q.r:0};const q=K.q,o=q.w;
- while(q.w<t&&!q.ask){const x=raw(pd(q.w),q.add),nd=x.p-x.d;if(nd<=0){q.r-=nd;q.add=0}else if(q.r>0){q.ask={d:x.d,p:x.p};break}else q.add=nd;q.w=iso(add(pd(q.w),7))}
+ while(q.w<t&&!q.ask){const x=raw(pd(q.w),q.add-(q.u||0)),nd=x.p-x.d;if(nd<=0){q.r-=nd;q.add=0}else if(q.r>0){q.ask={d:x.d,p:x.p};break}else q.add=nd;q.u=0;q.w=iso(add(pd(q.w),7))}
  if(q.w!==o||q.ask)save()}
-function ans(y){const q=K.q,nd=q.ask.p-q.ask.d,g=y?Math.min(q.r,nd):0;q.r-=g;q.add=nd-g;q.ask=null;q.w=iso(add(pd(q.w),7));save()}
-const ad=()=>K.q&&K.q.w===T0()?K.q.add:0,wq=()=>raw(wk(),ad()),res=()=>{const x=wq();return (K.q?K.q.r:0)+Math.max(0,x.d-x.p)};
-const qn=()=>{const b=wq().p-ad();return (ad()?'<p class="kzs" style="margin:-4px 0 10px">'+F(b)+' + <b>'+F(ad())+'</b> geçen hepdeden · <button class="kzl" data-k="rst">Täzeden '+F(b)+'</button></p>':'')};
+function ans(y){const q=K.q,nd=q.ask.p-q.ask.d,g=y?Math.min(q.r,nd):0;q.r-=g;q.add=nd-g;q.u=0;q.ask=null;q.w=iso(add(pd(q.w),7));save()}
+const ad=()=>K.q&&K.q.w===T0()?K.q.add:0,us=()=>K.q&&K.q.w===T0()?K.q.u||0:0,wq=()=>raw(wk(),ad()-us()),can=()=>{const x=wq();return K.q&&!K.q.ask?Math.max(0,Math.min(K.q.r,x.p-x.d)):0},res=()=>{const x=wq();return (K.q?K.q.r:0)+Math.max(0,x.d-x.p)};
+const qn=()=>{const b=wq().p-ad()+us();return (us()?'<p class="kzs" style="margin:-4px 0 10px"><b>'+F(us())+'</b> namaz ätiýaçdan alyndy · <button class="kzl" data-k="back">Yzyna gaýtar</button></p>':'')+(ad()?'<p class="kzs" style="margin:-4px 0 10px">'+F(b)+' + <b>'+F(ad())+'</b> geçen hepdeden · <button class="kzl" data-k="rst">Täzeden '+F(b)+'</button></p>':'')};
 // şu günüň paýy: günlük plan — ýazylan san; hepdelik/aýlyk — galanyny galan günlere bölýär
-function tod(){const t=today(),d=day(iso(t));let p=K.p.n;if(K.p.u!=='d'){const m=mo(),a=K.p.u==='w'?wk():m.a,n=K.p.u==='w'?7:m.n,q=K.p.u==='w'?wq():per(a,n),l=Math.round((add(a,n)-t)/864e5);p=Math.max(0,Math.ceil((q.p-q.d+d)/l))}else if(ad()){const w=wq(),l=Math.round((add(wk(),7)-t)/864e5);p=Math.max(p,Math.ceil((w.p-w.d+d)/l))}return {d,p:Math.min(p,d+galA())}}
+function tod(){const t=today(),d=day(iso(t));let p=K.p.n;if(K.p.u!=='d'){const m=mo(),a=K.p.u==='w'?wk():m.a,n=K.p.u==='w'?7:m.n,q=K.p.u==='w'?wq():per(a,n),l=Math.round((add(a,n)-t)/864e5);p=Math.max(0,Math.ceil((q.p-q.d+d)/l))}else if(ad()||us()){const w=wq(),l=Math.round((add(wk(),7)-t)/864e5);{const z=Math.max(0,Math.ceil((w.p-w.d+d)/l));p=us()?Math.min(p,z):Math.max(p,z)}}return {d,p:Math.min(p,d+galA())}}
 const wk=()=>{const t=today();return add(t,-((t.getDay()+6)%7))},mo=()=>{const t=today(),h=hijM(t);return {a:add(t,1-h.d),n:h.n,m:h.m}};
 const bar=(t,q)=>'<div class="kzp"><div><span>'+t+'</span><span><b>'+F(q.d)+'</b>'+(q.p?' / '+F(q.p):'')+(q.d>=q.p?' ✓':'')+'</span></div><i><u style="width:'+(q.p?Math.min(100,q.d/q.p*100):100)+'%"></u></i></div>';
 const foot=h=>{E('kzf').innerHTML=h?'<div class="tbf">'+h+'</div>':''},err=t=>{E('kzz').textContent=t};
@@ -1161,8 +1161,9 @@ function draw(){const B=E('kzb');if(!K.v&&V!=='set')V='set0';if(K.v){roll();if(K
  if(V==='rst'){B.innerHTML='<p class="tbt">Goşundy aýrylsynmy?</p><p class="kzs" style="margin-bottom:12px">Geçen hepdeden goşulan <b>'+F(ad())+'</b> namaz şu hepdäniň planyndan aýrylýar. Galan kaza sany we ätiýaç üýtgemeýär.</p>';foot('<button class="b" data-k="m">‹ Yza</button><button class="b g" data-k="rst1">Hawa, aýyr</button>')}
  if(V==='m'){const t=iso(today()),m=mo(),l=L().filter(x=>gal(x[0]));
   B.innerHTML=bar('Şu gün',tod())+bar('Bu hepde',wq())+qn()+bar('Bu aý · '+AYS[m.m-1],per(m.a,m.n))+
-  nob()+'<div class="kzg2"><button class="b all" data-k="all"'+(l.length?'':' disabled')+'>✓ 1 gün ('+l.length+' namaz)</button><button class="b" data-k="un"'+(H().length?'':' disabled')+'><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path d="M9 14 4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>Yzyna al</button></div><p class="kzs">'+planT()+'Ätiýaç: <b>'+F(res())+'</b> namaz<br>'+srok()+'</p>';
+  nob()+'<div class="kzg2"><button class="b all" data-k="all"'+(l.length?'':' disabled')+'>✓ 1 gün ('+l.length+' namaz)</button><button class="b" data-k="un"'+(H().length?'':' disabled')+'><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path d="M9 14 4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>Yzyna al</button></div>'+(can()?'<button class="b" data-k="use" style="width:100%;margin-top:10px">Ätiýaçdan al · '+F(K.q.r)+' bar</button>':'')+'<p class="kzs">'+planT()+'Ätiýaç: <b>'+F(res())+'</b> namaz<br>'+srok()+'</p>';
   foot('<button class="b" data-k="pl">Plan</button><button class="b" data-k="set">Üýtget</button>')}
+ if(V==='use'){const x=wq(),c=can();N=Math.min(Math.max(1,N),c);B.innerHTML='<p class="tbt">Ätiýaçdan näçe namaz alynsyn?</p><p class="kzs" style="margin:0 0 12px">Ätiýaçda <b>'+F(K.q.r)+'</b> namaz bar.<br>Bu hepde ýene <b>'+F(x.p-x.d)+'</b> namaz galdy.</p><div style="display:flex;align-items:center;justify-content:center;gap:18px;margin:6px 0 14px"><button class="b" data-un="-1" aria-label="Azalt" style="width:58px;font-size:24px"'+(N>1?'':' disabled')+'>−</button><b style="font-size:40px;min-width:70px;text-align:center">'+F(N)+'</b><button class="b" data-un="1" aria-label="Köpelt" style="width:58px;font-size:24px"'+(N<c?'':' disabled')+'>+</button></div>'+(c>=L().length?'<div class="kzg2"><button class="b" data-ua="'+L().length+'">1 gün ('+L().length+')</button><button class="b" data-ua="'+c+'">Iň köp ('+F(c)+')</button></div>':'')+'<p class="kzs">Bu hepdäniň plany <b>'+F(x.p)+'</b> → <b>'+F(x.p-N)+'</b><br>Ätiýaçda <b>'+F(K.q.r-N)+'</b> galar. Umumy kaza sany üýtgemeýär.</p>';foot('<button class="b" data-k="m">‹ Yza</button><button class="b g" data-k="use1">Al</button>')}
  if(V==='pl'){const w=wk(),m=mo();
   B.innerHTML=bar('Bu hepde',wq())+qn()+'<div class="kzd">'+WD.map((_,i)=>dot(w,i,WD)).join('')+'</div>'+bar(AYS[m.m-1]+' aýy',per(m.a,m.n))+'<div class="kzd">'+Array.from({length:m.n},(_,i)=>dot(m.a,i)).join('')+'</div><p class="kzs">'+planT()+srok()+'</p>';
   foot('<button class="b g" data-k="m">‹ Yza</button>')}
@@ -1192,6 +1193,9 @@ E('kz').addEventListener('click',e=>{if(e.target===E('kz'))return shut();const b
  if(s.k==='ok'){const w=E('kzwt').checked,g=num(E('kzb').querySelector('[data-u='+U+']').value),v={};let bad=false,sm=0;E('kzb').querySelectorAll('[data-kv]').forEach(i=>{const id=i.dataset.kv,n=num(i.value||0);if(n===null)bad=true;v[id]=(n||0)+all(id);if(w||id!=='wit')sm+=n||0});
   if(bad)return err('Diňe san ýazyň');if(!K.v&&!sm)return err('Namaz sanyny ýazyň');if(!g)return err('Plany ýazyň: näçe namaz okajak?');K.v=v;K.w=w;K.p={u:U,n:g};K.s=K.s||t;save();return go('m')}
  if(s.k==='yes'||s.k==='no'){ans(s.k==='yes');return go('m')}
+ if(s.un){N+=+s.un;return draw()}if(s.ua){N=+s.ua;return draw()}if(s.k==='use'){N=6}
+ if(s.k==='use1'){const n=Math.min(N,can());if(n>0){K.q.r-=n;K.q.u=us()+n;save()}return go('m')}
+ if(s.k==='back'){K.q.r+=us();K.q.u=0;save();return go('m')}
  if(s.k==='rst1'){if(K.q.w===T0())K.q.add=0;save();return go('m')}
  if(s.k)go(s.k)});
 })();
