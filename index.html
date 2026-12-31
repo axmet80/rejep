@@ -192,6 +192,7 @@ body.okm .ar{display:none}body:not(.okm) .ok:not(.pr){display:none}
 .fcard .ar{border:0;padding:0;margin:0;font-size:calc(34px*var(--z,1));line-height:2.2;cursor:default}
 .fcard .ok{display:block;font-size:calc(24px*var(--z,1));text-align:center}
 .fsx{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:999px;border:1px solid var(--gold);background:var(--card);color:var(--gold);font-size:17px;z-index:2;cursor:pointer}
+#tsuz{right:auto;left:12px;padding:0;display:flex;align-items:center;justify-content:center}#tsuz[hidden]{display:none}#tsuz svg{width:25px;height:22px}#tsuz.on{background:var(--gold);color:var(--goldink)}
 body.fso{overflow:hidden}
 .tnow{margin:7px 0 0;text-align:center;font:13px/1.35 var(--sys);color:#fff}.tnow b{color:var(--gold);font-weight:600}
 .times .on{background:var(--gold);border-radius:8px}.times .on span,.times .on b{color:var(--goldink)!important}
@@ -840,11 +841,11 @@ document.addEventListener('click',e=>{
  if(e.target===w||e.target.closest('#ywc'))yatClose();
  else if(e.target.closest('#ywg')){const i=DATA.nights.findIndex(n=>n.eve===YT.p);yatClose();if(i>=0){show(i);window.scrollTo(0,0)}}
 });
-fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};ayInit();fillDays();tdMigrate();TI=pickNight();show(TI);yat();setTimeout(faz,700)})
+fetch('days.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;window.REJEP_TES=d.tesbih||{};window.REJEP_UZ=d.tesbih_uzyn||{};ayInit();fillDays();tdMigrate();TI=pickNight();show(TI);yat();setTimeout(faz,700)})
  .catch(()=>{W.innerHTML='<div class="cd empty">Maglumat ýüklenmedi. Internete birigip, sahypany täzeläň.</div>'});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(x){}
 /* täze wersiýa: sw.js-däki belgi şu sahypanyňkydan uly bolsa — ýokarda zolak */
-const VER=71;
+const VER=72;
 /* Täzelenme öz-özünden: täze wersiýa yzda doly ýüklenýär (sw.js), soň sahypa bir gezek täzelenýär.
    Adam okap otyr (basdy, süýşürdi ýa-da penjire açyk) bolsa — bökdelmeýär: ýokarda zolak çykýar, programma gaýtadan açylanda özi täzelenýär. */
 let UPR=false,UPT=false,UPW=0;const SWC='serviceWorker' in navigator?navigator.serviceWorker:null;
@@ -875,12 +876,12 @@ setInterval(()=>{if(document.visibilityState==='visible')fresh()},600000);
 <div class="fs" id="np" hidden role="dialog" aria-labelledby="npt"><div class="fcard"><button class="fsx" id="npx" aria-label="Ýap">✕</button><p id="npt"></p><div id="npn" aria-live="polite"></div><div id="npv"></div><div class="npk"><button data-np="1">1</button><button data-np="2">2</button><button data-np="3">3</button><button data-np="4">4</button><button data-np="5">5</button><button data-np="6">6</button><button data-np="7">7</button><button data-np="8">8</button><button data-np="9">9</button><button data-np="&lt;" aria-label="Poz">⌫</button><button data-np="0">0</button><button data-np="g" id="npg">+ Goş</button></div><label class="kzw" id="npc" hidden><input type="checkbox" id="npj">Diňe «Jemi» sanyna (öňki günlerde okanym)</label><button class="b gbig" data-np="u" id="npu">Yzyna al</button><button class="b gbig" data-np="a" id="npa">✓ Hemmesini okadym</button></div></div>
 <div class="fs" id="tb" hidden><div class="fcard"><button class="fsx" id="tbx" aria-label="Ýap">✕</button><button class="b tsfz" id="tbfz" data-tb="fz" aria-label="Fazyleti we manysy" title="Fazyleti we manysy" hidden></button><p class="fttl">Tesbih</p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="tbb"></div><div id="tbf"></div></div></div>
 <div class="fs" id="kz" hidden><div class="fcard"><button class="fsx" id="kzx" aria-label="Ýap">✕</button><p class="fttl">Kaza namazlar</p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="kzb"></div><div id="kzf"></div></div></div>
-<div class="fs" id="ts" hidden><div class="fcard"><button class="fsx" id="tsx">✕</button><p class="fttl" id="tst"></p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="tsh"></div><div id="tsb"></div><div id="tsf"></div></div></div>
+<div class="fs" id="ts" hidden><div class="fcard"><button class="fsx" id="tsuz" hidden><svg viewBox="0 0 32 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 6C13 3.800 8 3.200 3 3.800V22c5-.5 10 .2 13 2.400 3-2.200 8-2.900 13-2.400V3.800C24 3.200 19 3.800 16 6zM16 6v18.400M7 9c2.200-.1 4 .1 5.500.7M7 13c2.200-.1 4 .1 5.500.7M7 17c2.200-.1 4 .1 5.500.7"/><path fill="currentColor" d="M20.500 4.600v9l2.300-1.800 2.300 1.700V3.700"/></svg></button><button class="fsx" id="tsx">✕</button><p class="fttl" id="tst"></p><p class="forn">✦ ─── ✦ ─── ✦</p><div id="tsh"></div><div id="tsb"></div><div id="tsf"></div></div></div>
 <script>{
-const TES=()=>window.REJEP_TES||{};
+const TES=()=>window.REJEP_TES||{},UZL=()=>window.REJEP_UZ||{};   // UZL — uzyn zikir (kitap düwmesi)
 const P=['Ertir','Öýle','Ikindi','Agşam','Ýassy'],GN={'Gün':'Işraga çenli zikrler'};   // «Gün» öz penjiresini açýar
 const K='rejep1448-tesbih',ld=()=>{try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return {}}};
-let D=ld(),cur=null,S=[],i=0,c=[],FV=false;   // FV — «Fazyleti» görkezilýär
+let D=ld(),cur=null,S=[],i=0,c=[],FV=false,UZ=false;   // UZ — uzyn zikir açyk; FV — «Fazyleti» görkezilýär
 const day=()=>document.getElementById('times').dataset.d||'';
 const dday=()=>document.getElementById('times').dataset.dd||day();   // Günüň dogasy — sahypanyň gündizi boýunça
 const mk=nm=>nm==='Günüň dogasy'?dday():nm==='Ýassy'&&day()?yasKey(day()):day();
@@ -900,7 +901,7 @@ function madd1(a){const b=$('tsb');
   const r=document.createRange();r.setStart(n,i-1);r.setEnd(n,i);const q=r.getBoundingClientRect();if(!q.width)continue;
   const x0=q.left-ar.left-fs*0.12,x1=q.right-ar.left+fs*0.12,y0=q.top-ar.top,y1=q.top-ar.top+(q.height*0.36);
   R.push('M'+x0+' '+y0+'H'+x1+'V'+y1+'H'+x0+'Z')}}
- if(!R.length)return;const c=a.cloneNode(true);c.classList.add('mdc');c.style.left=a.offsetLeft+'px';c.style.top=a.offsetTop+'px';c.style.width=a.offsetWidth+'px';
+ if(!R.length)return;const c=a.cloneNode(true);c.classList.add('mdc');c.style.left=a.offsetLeft+'px';c.style.top=a.offsetTop+'px';c.style.width=(ar.width+.5)+'px';
  c.style.clipPath=c.style.webkitClipPath="path('"+R.join('')+"')";b.appendChild(c)}
 function fit(){const b=$('tsb');b.style.setProperty('--k',1);if($('ts').hidden)return;
  const z=parseFloat(getComputedStyle(document.body).getPropertyValue('--z'))||1,kmin=Math.min(1,Math.max(.45,19/(34*z)));
@@ -927,19 +928,22 @@ function fazDraw(L){$('tsh').innerHTML='<p class="tsn fzt">Fazyleti</p>';
  $('tsb').scrollTop=0;$('tsf').innerHTML='<div class="row"><button class="b" id="tsfb">‹ Zikre dolan</button></div>'}
 // ýapylan ýeri ýatda saklanýar (şol günüň dowamynda), okalandan soň pozulýar
 const OR='rejep-ort',ort=()=>{try{return JSON.parse(localStorage.getItem(OR)||'{}')||{}}catch(e){return {}}},ortS=o=>{try{localStorage.setItem(OR,JSON.stringify(o))}catch(e){}};
-function keep(){if(S.length<2)return;const o=ort();o[cur]={k:mk(cur),n:S.length,i,c};ortS(o)}
+const okk=()=>UZ?cur+' · uzyn':cur,UK='rejep-uzyn',uzL=()=>{try{return JSON.parse(localStorage.getItem(UK)||'{}')||{}}catch(e){return {}}};
+function keep(){if(S.length<2)return;const o=ort();o[okk()]={k:mk(cur),n:S.length,i,c};ortS(o)}
 // bile:1 — öňki kartoçka bilen bir kartoçkada görkezilýär
 const grp=L=>{const o=[];L.forEach(x=>{const p=o[o.length-1];if(x.bile&&p){if(!p.parts)o[o.length-1]={parts:[p]};o[o.length-1].parts.push(x)}else o.push(x)});return o};
-function open(nm){cur=nm;S=grp((TES()[nm]||[]).concat(P.includes(nm)&&day()?hepL(day()).filter(x=>x.win[0]===nm).flatMap(x=>(TES()[x.tes]||[]).map(y=>({...y,ttl:x.p,hk:x.tes}))):[]));i=0;c=[];FV=false;const o=ort()[nm];if(o&&o.k===mk(nm)&&o.n===S.length&&S.length>1&&S[o.i]){i=o.i;c=Array.isArray(o.c)?o.c:[]}$('tst').textContent=P.includes(nm)?nm+' namazyndan soň':nm;draw(true);const t=$('ts');t.hidden=false;document.body.classList.add('fso');requestAnimationFrame(()=>{t.classList.add('show');refit()})}
+function load(){const nm=cur;S=grp(((UZ?UZL():TES())[nm]||[]).concat(P.includes(nm)&&day()?hepL(day()).filter(x=>x.win[0]===nm).flatMap(x=>(TES()[x.tes]||[]).map(y=>({...y,ttl:x.p,hk:x.tes}))):[]));i=0;c=[];FV=false;const o=ort()[okk()];if(o&&o.k===mk(nm)&&o.n===S.length&&S.length>1&&S[o.i]){i=o.i;c=Array.isArray(o.c)?o.c:[]}const u=$('tsuz'),h=!!(UZL()[nm]||[]).length;u.hidden=!h;u.classList.toggle('on',UZ);u.setAttribute('aria-pressed',UZ);u.setAttribute('aria-label',UZ?'Gysga zikre dolan':'Uzyn zikir');draw(true)}
+function open(nm){cur=nm;UZ=!!(uzL()[nm]&&(UZL()[nm]||[]).length);load();$('tst').textContent=P.includes(nm)?nm+' namazyndan soň':nm;const t=$('ts');t.hidden=false;document.body.classList.add('fso');requestAnimationFrame(()=>{t.classList.add('show');refit()})}
 function close(){const t=$('ts');t.classList.remove('show');setTimeout(()=>{t.hidden=true;document.body.classList.remove('fso')},300)}
 document.addEventListener('click',e=>{
  const cell=e.target.closest('#times .times>div.tp');if(cell){const nm=cell.querySelector('span').textContent;open(GN[nm]||nm);return}
  if(!e.target.closest('#ts'))return;e.stopPropagation();const id=e.target.closest('button')?.id;
  if(id==='tsx'||e.target.id==='ts')close();
+ else if(id==='tsuz'){UZ=!UZ;const o=uzL();if(UZ)o[cur]=1;else delete o[cur];try{localStorage.setItem(UK,JSON.stringify(o))}catch(x){}load()}
  else if(id==='tsfz'){FV=true;draw(true)}else if(id==='tsfb'){FV=false;draw(true)}
  else if(id==='tsc'){const s=S[i];c[i]=Math.min(s.n,(c[i]||0)+1);if(c[i]>=s.n){vib(60);draw();if(i<S.length-1)setTimeout(()=>{i++;draw(true)},350)}else{vib(8);draw()}}
  else if(id==='tsn'){i++;draw(true)}else if(id==='tsp'){i--;draw(true)}
- else if(id==='tsok'){(D[mk(cur)]=D[mk(cur)]||{})[cur]=true;S.forEach(s=>{if(s.hk)D[mk(cur)][s.hk]=true});localStorage.setItem(K,JSON.stringify(D));const o=ort();delete o[cur];ortS(o);close();deco();window.plan&&window.plan()}
+ else if(id==='tsok'){(D[mk(cur)]=D[mk(cur)]||{})[cur]=true;S.forEach(s=>{if(s.hk)D[mk(cur)][s.hk]=true});localStorage.setItem(K,JSON.stringify(D));const o=ort();delete o[cur];delete o[cur+' · uzyn'];ortS(o);close();deco();window.plan&&window.plan()}
 },true);
 }</script>
 <style>
