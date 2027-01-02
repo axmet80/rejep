@@ -163,6 +163,124 @@
     ],
     "hepde": [
      {
+      "k": "HJ",
+      "bir": 1,
+      "hd": [
+       3,
+       4,
+       5,
+       13,
+       14,
+       15,
+       23,
+       24,
+       25
+      ],
+      "label": "Işrakdan soň",
+      "big": true,
+      "w": "Işrakdan soň",
+      "p": "Hajat namazy · 12 rekagat",
+      "win": [
+       "Gün+30",
+       "Öýle-45"
+      ],
+      "item": {
+       "id": "g-rejep-hajat",
+       "t": "12 rekagat · Hajat namazy",
+       "pill": "3 salam",
+       "faz": {
+        "t": "Hezreti Alydan (kerremallahu wejheh) rowaýat edilýän bu namaz «Weýsel Karanynyň (radyýallahu anh) namazy» diýlip tanalýar. Kim ony okap, soňra sejdede hajatyny dilese, hajaty näme bolsa-da, Allahu Tagalanyň lutfy-keremi bilen ol myrady hasyl bolýar.",
+        "by": "Muhammed ibn Hatyruddin, el-Jewahirul-hams, 55–56 sah.; Abdylhaý el-Leknewi, el-Asarul-merfuga, 111–112 sah."
+       },
+       "note": "Rejebiň 3, 4, 5, ýa-da 13, 14, 15, ýa-da 23, 24, 25-nji günleriniň birinde okalýar. Agşamdan oraza niýet edilýär, şol üç günüň üçüsinde-de oraza tutulýar. Işrakdan soň gusül alynýar, hiç kim bilen gürleşilmeýär. Her 4 rekagatda bir salam.",
+       "rk": [
+        [
+         "1-nji 4 rekagat",
+         [
+          [
+           "Fatiha",
+           1
+          ],
+          [
+           "Kurandan aňsat geleni",
+           1
+          ]
+         ]
+        ],
+        [
+         "2-nji 4 rekagat",
+         [
+          [
+           "Fatiha",
+           1
+          ],
+          [
+           "Nasr",
+           3
+          ]
+         ]
+        ],
+        [
+         "3-nji 4 rekagat",
+         [
+          [
+           "Fatiha",
+           1
+          ],
+          [
+           "Yhlas",
+           3
+          ]
+         ]
+        ]
+       ],
+       "parts": [
+        {
+         "t": "b",
+         "n": 1,
+         "lab": "1-nji 4 rekagatyň salamyndan soň basyň"
+        },
+        {
+         "t": "c",
+         "n": 70,
+         "head": "Soňra 70 gezek",
+         "ar": "لَا إِلٰهَ إِلَّا اللّٰهُ الْمَلِكُ الْحَقُّ الْمُبٖينُ، لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمٖيعُ الْبَصٖيرُ",
+         "ok": "La ilahe illallahul-melikul-hakkul-mubin, leýse kemislihi şeý'un we huwes-semi'ul-basyr.",
+         "mn": "Hak we aýan-açyk Patyşa bolan Allahdan başga ilah ýokdur. Oňa meňzeş hiç zat ýokdur, Ol hemme zady Eşidýändir, Görýändir."
+        },
+        {
+         "t": "b",
+         "n": 1,
+         "lab": "2-nji 4 rekagatyň salamyndan soň basyň"
+        },
+        {
+         "t": "c",
+         "n": 70,
+         "head": "Soňra 70 gezek",
+         "ar": "إِنَّكَ أَقْوٰى مُعٖينٍ وَأَهْدٰى دَلٖيلٍ بِحَقِّ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعٖينُ",
+         "ok": "Inneke akwa mu'inin we ehda delilin bi-hakky iýýake na'budu we iýýake nesta'in.",
+         "mn": "Hakykatdan-da, Sen iň güýçli kömekçi we iň dogry ýol görkezijisiň! «Diňe Saňa ybadat edýäris we diňe Senden kömek dileýäris» aýatynyň hormatyna dogamy kabul et."
+        },
+        {
+         "t": "b",
+         "n": 1,
+         "lab": "3-nji 4 rekagatyň salamyndan soň basyň"
+        },
+        {
+         "t": "c",
+         "n": 70,
+         "head": "Soňra Inşirah süresi (94), 1–8 · 70 gezek",
+         "ar": "اَلَمْ نَشْرَحْ لَكَ صَدْرَكَۙ﴿١﴾ وَوَضَعْنَا عَنْكَ وِزْرَكَۙ﴿٢﴾ اَلَّـذٖٓی اَنْقَضَ ظَهْرَكَۙ﴿٣﴾ وَرَفَعْنَا لَكَ ذِكْرَكَؕ﴿٤﴾ فَاِنَّ مَعَ الْعُسْرِ یُسْرًاۙ﴿٥﴾ اِنَّ مَعَ الْعُسْرِ یُسْرًاؕ﴿٦﴾ فَاِذَا فَرَغْتَ فَانْصَبْۙ﴿٧﴾ وَاِلٰى رَبِّكَ فَارْغَبْ﴿٨﴾"
+        },
+        {
+         "t": "x",
+         "lab": "Dileg etdim",
+         "head": "Soňra sag eliňi göwsüňe sypa, sejdä bar we hajatyňy Allahu Tagaladan dile."
+        }
+       ]
+      }
+     },
+     {
       "k": "RC",
       "bir": 1,
       "dow": 5,
